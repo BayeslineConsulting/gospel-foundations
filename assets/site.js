@@ -86,3 +86,4 @@
       if(done===qs.length&&score){score.textContent=right+' of '+qs.length+'. '+(right===qs.length?'You have it.':'Worth a second look.')}
     })})});
 })();
+(function(){var b=document.getElementById('timer');if(!b)return;function s(){try{document.documentElement.style.setProperty('--tbh',b.offsetHeight+'px')}catch(e){}}s();window.addEventListener('resize',s);window.addEventListener('load',s);if(window.ResizeObserver)new ResizeObserver(s).observe(b);})();

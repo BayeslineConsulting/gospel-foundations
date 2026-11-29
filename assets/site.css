@@ -180,3 +180,4 @@ body.present .photo{width:340px}body.present .photo img{height:230px}body.presen
 .lessonjump label{font-size:13px;color:var(--soft);white-space:nowrap}
 .lessonjump select{flex:1;max-width:340px;font:inherit;font-family:var(--sans);font-size:15px;padding:8px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
 .lessonjump select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (min-width:561px){.timerbar{position:fixed;top:0;left:0;right:0}body{padding-top:var(--tbh,66px)}[id]{scroll-margin-top:calc(var(--tbh,66px) + 12px)}}
