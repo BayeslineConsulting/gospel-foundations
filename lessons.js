@@ -255,7 +255,7 @@ const LESSONS=[
   ["Dale G. Renlund, Choose You This Day (Oct 2018)","https://www.churchofjesuschrist.org/study/general-conference/2018/10/choose-you-this-day?lang=eng"],
   ["David A. Bednar, Always Retain a Remission of Your Sins (Apr 2016)","https://www.churchofjesuschrist.org/study/general-conference/2016/04/always-retain-a-remission-of-your-sins?lang=eng"]],
  quiz:[["In the sacrament prayer on the bread, what do we witness we are willing to do?",["Take upon us His name, always remember Him, keep His commandments","Fast, pray, and pay tithing","Attend the temple monthly"],0,"Moroni 4:3; D&C 20:77."],
-  ["What does Exodus 31:13 call the Sabbath?",["A rest","A sign","A feast"],1,"\"It is a sign between me and you\" (Exodus 31:13)."],
+  ["Exodus 31:13 calls the Sabbath more than a day of rest. What does it call it?",["A burden","A sign","A feast"],1,"Verse 13 calls it \"a sign between me and you.\" It is also a day of rest: two verses later the same chapter calls it \"the sabbath of rest, holy to the Lord\" (Exodus 31:15). God rested on the seventh day (Genesis 2:2–3), the commandment forbids work on it (Exodus 20:8–11), and the Lord calls it \"a day appointed unto you to rest from your labors\" (D&C 59:10). The rest is real; the sign is what the rest points to."],
   ["D&C 82:10 says the Lord is bound when we do what?",["Believe","Pray","Do what He says"],2,"\"I, the Lord, am bound when ye do what I say\" (D&C 82:10)."],
   ["According to Mark 2:27, what does Jesus say about the Sabbath?",["It was made for man, and not man for the Sabbath","It must never be discussed on the day itself","It applies only to priests, not ordinary people"],0,"\"The sabbath was made for man, and not man for the sabbath\" (Mark 2:27)."]]},
 
