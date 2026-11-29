@@ -590,30 +590,7 @@ module.exports={
 <p class="src">Sources: "Sacrament Meetings," Church History Topics; Joseph Smith Papers, historical introduction to D&C 27; Church History Library, "The Sacrament of the Lord's Supper and the Influenza Epidemic of 1918"; Church News and First Presidency letters, 2018 and 2020.</p>`)+deep('General Authorities on what the sacrament is',`<p><strong>Elder Jeffrey R. Holland, "Behold the Lamb of God" (April 2019).</strong> Given right after the switch to two-hour church. He explains that the shorter schedule exists to make the sacrament the sacred, acknowledged focal point of weekly worship, and walks through the Last Supper and the cost of the emblems.</p>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4c64Ty5KHWg" title="Jeffrey R. Holland, Behold the Lamb of God" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe><a href="https://www.youtube.com/watch?v=4c64Ty5KHWg" target="_blank" rel="noopener">Open on YouTube</a></div>
 <p style="margin-top:16px"><strong>Elder Gerrit W. Gong, "Always Remember Him" (April 2016).</strong> Takes the middle promise in the bread prayer and asks what it actually looks like to remember Christ at all times, in all things, and in all places.</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3SpwzyxkpNo" title="Gerrit W. Gong, Always Remember Him" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe><a href="https://www.youtube.com/watch?v=3SpwzyxkpNo" target="_blank" rel="noopener">Open on YouTube</a></div>`)+deep('Listen and discuss: Elder Bednar, "Always Retain a Remission of Your Sins" (April 2016)',`<p>Elder David A. Bednar's clearest teaching on what the sacrament does and does not do. The talk runs 15:20. The five stops below follow the talk's own section headings: play, pause where noted, discuss. If time is short, Stop 3 carries today's question on its own.</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/y0rr5rRF6kQ" title="David A. Bednar, Always Retain a Remission of Your Sins" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe><a href="https://www.youtube.com/watch?v=y0rr5rRF6kQ" target="_blank" rel="noopener">Open on YouTube</a></div>
-<h4>Stop 1. Opening and "Spiritual Rebirth"</h4>
-<p>He starts from King Benjamin's phrase "always retain a remission of your sins" (Mosiah 4:12), then moves to being born again (John 3:3; Mosiah 27:25; 2 Corinthians 5:17).</p>
-<p><em>Pause when he says</em> we should live so we can "stand spotless before [the Lord] at the last day."</p>
-<p><strong>Discuss:</strong> King Benjamin's people had already been forgiven. Why would they need to worry about keeping it?</p>
-<h4>Stop 2. "The Holy Ghost and Priesthood Ordinances"</h4>
-<p>He quotes Joseph Smith on why ordinances matter, describes the Holy Ghost as a sanctifier, and cites D&C 84:19 to 21: in the ordinances the power of godliness is made manifest.</p>
-<p><em>Pause when he says</em> ordinances received and honored with integrity are essential to obtaining the power of godliness.</p>
-<p><strong>Discuss:</strong> Why would God tie His power to ordinances done by authority instead of to sincere feelings alone? How does that answer "does it matter who blesses the bread?"</p>
-<h4>Stop 3. "Obtaining and Retaining a Remission of Sins through Ordinances"</h4>
-<p>The center of the talk. Baptism, the gift of the Holy Ghost, and the sacrament are one connected pattern, and he uses a farmer sowing and reaping to show it. He reads both sacrament prayers (D&C 20:77, 79) and D&C 59:9 to 12. Listen for two lines:</p>
-<blockquote>"The ordinance of the sacrament is a holy and repeated invitation to repent sincerely and to be renewed spiritually."<span class="by">David A. Bednar, April 2016</span></blockquote>
-<blockquote>"The act of partaking of the sacrament, in and of itself, does not remit sins."<span class="by">David A. Bednar, April 2016</span></blockquote>
-<p><em>Pause when he says</em> we are blessed each week by the opportunity to evaluate our lives through the ordinance of the sacrament.</p>
-<p><strong>Discuss:</strong> If eating the bread does not remit sins, what does? (His answer: the sanctifying power of the Holy Ghost, promised when we keep the covenant we renew.) Where does that put the bread, compared with the Catholic and Protestant views we just looked at?</p>
-<h4>Stop 4. "Baptized Again"</h4>
-<p>Some members wish they could be rebaptized to feel that clean again. He answers that baptism is a starting point, not a moment to repeat, and that each ordinance builds on the one before.</p>
-<p><em>Pause when he says</em> the Father's plan, the Savior's Atonement, and the ordinances provide the grace we need.</p>
-<p><strong>Discuss:</strong> Have you ever wanted a do-over baptism? What does he say you get instead, every Sunday?</p>
-<h4>Stop 5. Promise and testimony, to the end</h4>
-<p>He promises increased faith in the Savior and greater spiritual assurance as we seek to retain a remission of our sins and stand spotless before the Lord.</p>
-<p><strong>Discuss:</strong> What one thing could you do in the ten minutes before the sacrament next week to make it the renewal he describes?</p>
-<p class="src">Full text: <a href="https://www.churchofjesuschrist.org/study/general-conference/2016/04/always-retain-a-remission-of-your-sins?lang=eng" target="_blank" rel="noopener">Always Retain a Remission of Your Sins</a>.</p>`)+deep('In their own words',`<p>King Benjamin's people, answering for themselves:</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3SpwzyxkpNo" title="Gerrit W. Gong, Always Remember Him" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe><a href="https://www.youtube.com/watch?v=3SpwzyxkpNo" target="_blank" rel="noopener">Open on YouTube</a></div>`)+deep('In their own words',`<p>King Benjamin's people, answering for themselves:</p>
 <blockquote>"We are willing to enter into a covenant with our God to do his will."<span class="by">Mosiah 5:5</span></blockquote>
 <p>The sacrament prayer on the bread, given by revelation and still used today:</p>
 <blockquote>"That they may eat in remembrance of the body of thy Son, and witness unto thee, O God, the Eternal Father, that they are willing to take upon them the name of thy Son."<span class="by">Moroni 4:3; D&C 20:77</span></blockquote>
@@ -630,6 +607,56 @@ module.exports={
  testify:`<p>Consider arriving a few minutes before the sacrament this Sunday and reading Moroni 4 and 5 before it is passed, slowly, as if for the first time.</p>
 <p>That they may always have His Spirit to be with them (D&C 20:77). That promise is renewed to you every week, on the same terms King Benjamin's people first spoke.</p>
 <p>The bread stays bread. What changes is you, if you actually mean the words being witnessed on your behalf. That is the whole difference between eating and covenanting.</p>`+deep('If a friend pushes on this',`<p>The natural pushback: "So nothing actually happens to the bread? Isn't that less than what we believe?" Reframe gently. Try: "Nothing happens to the bread, but something is meant to happen to me. The ordinary elements are a covenant marker, not the point. What matters is whether I actually renew what I promised at baptism, every single week." That keeps the focus where the sacrament prayer itself puts it: on the person, not the object.</p>`),
+ listen:`<div class="listen" data-vid="y0rr5rRF6kQ">
+<p class="listen-kicker">Listen and discuss</p>
+<h3 class="listen-title">Elder David A. Bednar, "Always Retain a Remission of Your Sins"</h3>
+<p class="listen-meta">April 2016 general conference, 15:20, five parts</p>
+<p>His clearest teaching on what the sacrament does and does not do. For each part: ask the question, play, pause on the line shown, then follow up. If time is short, Part 3 answers today's question on its own.</p>
+<div class="video listen-player"><iframe id="bednarPlayer" src="https://www.youtube-nocookie.com/embed/y0rr5rRF6kQ?enablejsapi=1&rel=0" title="David A. Bednar, Always Retain a Remission of Your Sins" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<div class="lpart" data-start="" data-end="">
+<p class="lnum">Part 1 of 5</p><h4>Spiritual rebirth</h4>
+<p class="lask"><span>Ask first</span>Can you be forgiven and then lose it? What would it take to keep it?</p>
+<p class="lfor"><span>Listen for</span>King Benjamin's phrase "always retain a remission of your sins" (Mosiah 4:12), and what it means to be born again (John 3:3; Mosiah 27:25; 2 Corinthians 5:17).</p>
+<button class="lplay" type="button">Play Part 1</button>
+<p class="lstop"><span>Pause when he says</span>we should live so we can "stand spotless before [the Lord] at the last day."</p>
+<p class="lafter"><span>Then ask</span>King Benjamin's people had already been forgiven. Why would they need to worry about keeping it?</p>
+</div>
+<div class="lpart" data-start="" data-end="">
+<p class="lnum">Part 2 of 5</p><h4>The Holy Ghost and priesthood ordinances</h4>
+<p class="lask"><span>Ask first</span>Our opening question asked whether it matters who blesses the bread. What do you think, and why?</p>
+<p class="lfor"><span>Listen for</span>Joseph Smith on why ordinances matter, the Holy Ghost as a sanctifier, and D&C 84:19 to 21: in the ordinances the power of godliness is made manifest.</p>
+<button class="lplay" type="button">Play Part 2</button>
+<p class="lstop"><span>Pause when he says</span>ordinances received and honored with integrity are essential to obtaining the power of godliness.</p>
+<p class="lafter"><span>Then ask</span>Why would God tie His power to ordinances done by authority instead of to sincere feelings alone?</p>
+</div>
+<div class="lpart key" data-start="" data-end="">
+<p class="lnum">Part 3 of 5 · the heart of the talk</p><h4>Obtaining and retaining a remission of sins through ordinances</h4>
+<p class="lask"><span>Ask first</span>When you take the sacrament, are your sins forgiven right then? Take a guess before he answers.</p>
+<p class="lfor"><span>Listen for</span>how baptism, the gift of the Holy Ghost, and the sacrament work as one pattern (his farmer sowing and reaping), both sacrament prayers (D&C 20:77, 79), and D&C 59:9 to 12. Two lines to catch:</p>
+<blockquote>"The ordinance of the sacrament is a holy and repeated invitation to repent sincerely and to be renewed spiritually."</blockquote>
+<blockquote>"The act of partaking of the sacrament, in and of itself, does not remit sins."</blockquote>
+<button class="lplay" type="button">Play Part 3</button>
+<p class="lstop"><span>Pause when he says</span>we are blessed each week by the opportunity to evaluate our lives through the ordinance of the sacrament.</p>
+<p class="lafter"><span>Then ask</span>If eating the bread does not remit sins, what does? (His answer: the sanctifying power of the Holy Ghost, promised when we keep the covenant we renew.) How is that different from the Catholic and Protestant views?</p>
+</div>
+<div class="lpart" data-start="" data-end="">
+<p class="lnum">Part 4 of 5</p><h4>Baptized again</h4>
+<p class="lask"><span>Ask first</span>Have you ever wished you could be baptized again and start clean?</p>
+<p class="lfor"><span>Listen for</span>why baptism is a starting point and not a moment to repeat, and how each ordinance builds on the one before.</p>
+<button class="lplay" type="button">Play Part 4</button>
+<p class="lstop"><span>Pause when he says</span>the Father's plan, the Savior's Atonement, and the ordinances provide the grace we need.</p>
+<p class="lafter"><span>Then ask</span>What does he say you get instead of a second baptism, every Sunday?</p>
+</div>
+<div class="lpart" data-start="" data-end="">
+<p class="lnum">Part 5 of 5</p><h4>Promise and testimony</h4>
+<p class="lask"><span>Ask first</span>What would it look like to walk out of sacrament meeting actually renewed, not just finished?</p>
+<p class="lfor"><span>Listen for</span>his promise: increased faith in the Savior and greater spiritual assurance as we seek to retain a remission of our sins.</p>
+<button class="lplay" type="button">Play Part 5</button>
+<p class="lstop"><span>Play to the end</span>"amen."</p>
+<p class="lafter"><span>Then ask</span>What one thing could you do in the ten minutes before the sacrament next week to make it the renewal he describes?</p>
+</div>
+<p class="src">Full text: <a href="https://www.churchofjesuschrist.org/study/general-conference/2016/04/always-retain-a-remission-of-your-sins?lang=eng" target="_blank" rel="noopener">Always Retain a Remission of Your Sins</a> · <a href="https://www.youtube.com/watch?v=y0rr5rRF6kQ" target="_blank" rel="noopener">Open on YouTube</a></p>
+</div>`,
  hero:["https://www.churchofjesuschrist.org/imgs/08e12942edd1eb30d5b73fc9093f730802916a70/full/1200,/0/default","In Remembrance of Me, by Walter Rane."],
  clips:[["Jesus Christ introduces the sacrament, Book of Mormon Videos (about six minutes)","https://www.youtube.com/watch?v=Sky4Mf0izn8","Sky4Mf0izn8","scriptures"]],
  study:[["Jesus Christ Introduces the Sacrament, Book of Mormon Videos (6 min)","https://www.youtube.com/watch?v=Sky4Mf0izn8","Sky4Mf0izn8"],["Bible Videos: The Last Supper and the final events (collection)","https://www.churchofjesuschrist.org/media/collection/bible-videos-final-events?lang=eng"]],

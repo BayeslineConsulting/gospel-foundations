@@ -181,3 +181,21 @@ body.present .photo{width:340px}body.present .photo img{height:230px}body.presen
 .lessonjump select{flex:1;max-width:340px;font:inherit;font-family:var(--sans);font-size:15px;padding:8px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
 .lessonjump select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (min-width:561px){.timerbar{position:fixed;top:0;left:0;right:0}body{padding-top:var(--tbh,66px)}[id]{scroll-margin-top:calc(var(--tbh,66px) + 12px)}}
+.listen{margin:26px 0;padding:22px 22px 8px;background:var(--blue-wash);border:2px solid var(--blue);border-radius:14px}
+.listen-kicker{font-family:var(--sans);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:600;margin:0 0 4px}
+.listen-title{margin:0 0 4px;color:var(--blue-deep)}
+.listen-meta{font-family:var(--sans);font-size:14px;color:var(--soft);margin:0 0 12px}
+.listen-player{margin:0 0 18px}
+.lpart{background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--gold);border-radius:12px;padding:16px 18px 6px;margin:0 0 16px;transition:box-shadow .2s,border-color .2s}
+.lpart.key{border-left-color:var(--blue)}
+.lpart.on{border-color:var(--blue);border-left-color:var(--blue);box-shadow:0 0 0 3px rgba(31,92,153,.25)}
+.lpart h4{font-size:22px;margin:0 0 12px;color:var(--blue-deep)}
+.lnum{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--gold-deep);text-transform:uppercase;letter-spacing:.06em;margin:0 0 2px}
+.lpart p>span{display:block;font-family:var(--sans);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:2px}
+.lask{background:#FFF8E6;border-radius:8px;padding:10px 12px;font-size:19px}.lask>span{color:var(--gold-deep)}
+.lfor>span{color:var(--soft)}
+.lstop{border-left:3px solid var(--red);padding-left:10px}.lstop>span{color:var(--red)}
+.lafter{background:var(--green-wash);border-radius:8px;padding:10px 12px}.lafter>span{color:var(--green)}
+.lplay{font-family:var(--sans);font-size:16px;font-weight:600;background:var(--blue-deep);color:#fff;border:0;border-radius:10px;padding:11px 18px;margin:2px 0 14px;cursor:pointer}
+.lplay:hover{background:var(--blue)}
+body.big .lpart h4{font-size:28px}body.big .lask{font-size:24px}
