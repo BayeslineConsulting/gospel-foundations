@@ -95,5 +95,5 @@ var parts=box.querySelectorAll('.lpart');
 box.querySelectorAll('.lplay').forEach(function(b){b.addEventListener('click',function(){var p=b.closest('.lpart');parts.forEach(function(x){x.classList.toggle('on',x===p)});
 var st=parseFloat(p.dataset.start),en=parseFloat(p.dataset.end);stopAt=isNaN(en)?null:en;
 try{fr.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){}
-if(player&&ready){try{if(!isNaN(st))player.seekTo(st,true);player.playVideo();watch()}catch(e){}}});});
+if(player&&ready){try{if(!isNaN(st))player.seekTo(st,true);player.playVideo();watch()}catch(e){}}else if(fr){fr.src='https://www.youtube-nocookie.com/embed/'+box.dataset.vid+'?rel=0&autoplay=1'+(isNaN(st)?'':'&start='+Math.floor(st))+(isNaN(en)?'':'&end='+Math.floor(en));}});});
 if(fr){if(fr.getAttribute('loading')==='lazy')fr.removeAttribute('loading');load()}})();
