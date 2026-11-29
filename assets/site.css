@@ -208,3 +208,4 @@ details.lans>summary::-webkit-details-marker{display:none}
 details.lans>summary::before{content:"+ ";font-weight:700}details.lans[open]>summary::before{content:"− "}
 details.lans>div{padding:0 14px 6px}
 body.big details.lans>div{font-size:21px}
+details.ldisc{background:var(--green-wash);border-color:#cfe2d3}details.ldisc>summary{color:var(--green)}

@@ -620,7 +620,7 @@ module.exports={
 <details class="lans"><summary>What he said</summary><div>
 <p>King Benjamin names four things: knowing the glory of God and tasting His love, receiving a remission of sins, always remembering the greatness of God, and praying daily while standing steadfast in the faith. The promise for doing them is that you will always rejoice, be filled with the love of God, and always retain a remission of your sins (Mosiah 4:11–12).</p>
 <p>Rebirth is described as ongoing work: awake unto God, be born again, become new creatures in Christ. The Savior's merits, mercy, and grace help us overcome the selfish tendencies of the natural man and become "more selfless, benevolent, and saintly." The goal is to stand spotless before the Lord at the last day.</p></div></details>
-<div class="lafter"><span>Discuss</span><p>In King Benjamin's list, keeping a remission depends on remembering and praying, not on a one-time event. Which of the four is weakest in an ordinary week for someone your age, and what would actually change if it weren't?</p></div>
+<details class="lans ldisc"><summary>Discuss</summary><div><p>In King Benjamin's list, keeping a remission depends on remembering and praying, not on a one-time event. Which of the four is weakest in an ordinary week for someone your age, and what would actually change if it weren't?</p></div></details>
 </div>
 
 <div class="lpart" data-start="116" data-end="262">
@@ -630,7 +630,7 @@ module.exports={
 <details class="lans"><summary>What he said</summary><div>
 <p>Joseph Smith: "Being born again comes by the Spirit through ordinances." Both the Holy Ghost and the ordinance are required. The Holy Ghost is a comforter, teacher, and revelator, and also a sanctifier who burns dross and evil out of the soul as though by fire.</p>
 <p>Ordinances are sacred acts with spiritual purpose and eternal significance, tied to God's laws. The sacrament must be authorized by one holding the needed priesthood keys. Ordinances are "far more than rituals or symbolic performances"; they are "authorized channels through which the blessings and powers of heaven can flow." He cites D&C 84:19–21: in the ordinances the power of godliness is manifest, and without the ordinances and authority it is not.</p></div></details>
-<div class="lafter"><span>Discuss</span><p>A channel doesn't create water; it directs it. Using his word "channels," where does the power come from, and what does the authority actually contribute? Does that answer your friend's objection, or only part of it?</p></div>
+<details class="lans ldisc"><summary>Discuss</summary><div><p>A channel doesn't create water; it directs it. Using his word "channels," where does the power come from, and what does the authority actually contribute? Does that answer your friend's objection, or only part of it?</p></div></details>
 </div>
 
 <div class="lpart" data-start="262" data-end="586">
@@ -641,7 +641,7 @@ module.exports={
 <p>Three ordinances work together to give access to the powers of heaven: baptism, the gift of the Holy Ghost, and the sacrament. Baptism, under the Aaronic Priesthood, gives a necessary <em>initial</em> cleansing. Its covenant has three commitments: take His name, always remember Him, keep His commandments. The promise is His Spirit with us, so baptism prepares us for the constant companionship of the Holy Ghost.</p>
 <p>Joseph Smith three ways: baptism is "the channel and key" by which the Holy Ghost is given; without the remission of sins and the Holy Ghost "you might as well baptize a bag of sand"; water baptism is "but half" of baptism. Nephi calls repentance and baptism the gate, then a remission comes "by fire and by the Holy Ghost" (2 Nephi 31:17; 3 Nephi 27:20).</p>
 <p>The gift of the Holy Ghost, under the Melchizedek Priesthood, makes possible an <em>ongoing</em> cleansing, which matters because no unclean thing can dwell with God. Like a farmer whose every decision is shaped by planting and harvest, this pattern should shape every part of our discipleship.</p></div></details>
-<div class="lafter"><span>Discuss</span><p>A farmer doesn't think about the planting and harvest pattern once a year; it shapes what he does every day. What would it look like on an ordinary Tuesday for this pattern to shape your choices? Be specific.</p></div>
+<details class="lans ldisc"><summary>Discuss</summary><div><p>A farmer doesn't think about the planting and harvest pattern once a year; it shapes what he does every day. What would it look like on an ordinary Tuesday for this pattern to shape your choices? Be specific.</p></div></details>
 </div>
 
 <div class="lpart key" data-start="586" data-end="720">
@@ -653,7 +653,7 @@ module.exports={
 <blockquote>"The ordinance of the sacrament is a holy and repeated invitation to repent sincerely and to be renewed spiritually."</blockquote>
 <blockquote>"The act of partaking of the sacrament, in and of itself, does not remit sins."</blockquote>
 <p>But when we prepare conscientiously and partake with a broken heart and a contrite spirit, we are promised His Spirit, and by the sanctifying power of the Holy Ghost we can always retain a remission of our sins. Each week is a chance to evaluate our lives, renew our covenants, and receive that promise.</p></div></details>
-<div class="lafter"><span>Discuss</span><p>Compare your two sentences with his. Where were you right, and where were you off? Then put three answers side by side: the bread becomes Christ (Catholic), the bread helps me remember (memorial), and his. In his answer, what does the remitting, and what is the bread's job?</p></div>
+<details class="lans ldisc"><summary>Discuss</summary><div><p>Compare your two sentences with his. Where were you right, and where were you off? Then put three answers side by side: the bread becomes Christ (Catholic), the bread helps me remember (memorial), and his. In his answer, what does the remitting, and what is the bread's job?</p></div></details>
 </div>
 
 <div class="lpart" data-start="720" data-end="813">
@@ -662,7 +662,7 @@ module.exports={
 <button class="lplay" type="button">Play Part 5 (12:00 to 13:33)</button>
 <details class="lans"><summary>What he said</summary><div>
 <p>The Father and the Son do not intend that renewal to happen just once. Baptism is "a point of departure," not "a destination we should yearn to revisit over and over again." Baptism, the gift of the Holy Ghost, and the sacrament are not isolated events but "an interrelated and additive pattern of redemptive progress"; each one enlarges our purpose, desire, and performance, and together they give the grace to progress line upon line.</p></div></details>
-<div class="lafter"><span>Discuss</span><p>"Additive" means each ordinance builds on the last rather than repeating it. If the sacrament adds to your baptism instead of redoing it, what has it added since you were eight? Name something you understand or can do now that you couldn't then.</p></div>
+<details class="lans ldisc"><summary>Discuss</summary><div><p>"Additive" means each ordinance builds on the last rather than repeating it. If the sacrament adds to your baptism instead of redoing it, what has it added since you were eight? Name something you understand or can do now that you couldn't then.</p></div></details>
 </div>
 
 <div class="lpart" data-start="813" data-end="">
@@ -671,7 +671,7 @@ module.exports={
 <button class="lplay" type="button">Play Part 6 (13:33 to the end)</button>
 <details class="lans"><summary>What he said</summary><div>
 <p>The requirements of the plan are "glorious, merciful, and rigorous." He admits we may sometimes feel determined and other times "totally inadequate." None of us reaches perfection in this life, but with the Lord's help and His Spirit we can become increasingly worthy and spotless as we are cleansed by the blood of the Lamb. Weaknesses can be strengthened and limitations overcome. His promise: increased faith in the Savior and greater spiritual assurance as we seek to always retain a remission of our sins.</p></div></details>
-<div class="lafter"><span>Take it home</span><p>Write down one specific thing you will do in the ten minutes before the sacrament next Sunday so it is the renewal he describes and not a routine. Put it where you will see it Sunday morning.</p></div>
+<details class="lans ldisc"><summary>Take it home</summary><div><p>Write down one specific thing you will do in the ten minutes before the sacrament next Sunday so it is the renewal he describes and not a routine. Put it where you will see it Sunday morning.</p></div></details>
 </div>
 <p class="src">Full text: <a href="https://www.churchofjesuschrist.org/study/general-conference/2016/04/always-retain-a-remission-of-your-sins?lang=eng" target="_blank" rel="noopener">Always Retain a Remission of Your Sins</a> · <a href="https://www.youtube.com/watch?v=y0rr5rRF6kQ" target="_blank" rel="noopener">Open on YouTube</a></p>
 </div>`,
