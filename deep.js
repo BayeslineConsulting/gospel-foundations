@@ -610,58 +610,68 @@ module.exports={
  listen:`<div class="listen" data-vid="y0rr5rRF6kQ">
 <p class="listen-kicker">Listen and discuss</p>
 <h3 class="listen-title">Elder David A. Bednar, "Always Retain a Remission of Your Sins"</h3>
-<p class="listen-meta">April 2016 general conference, about 15 minutes, six parts</p>
-<p>His clearest teaching on what the sacrament does and does not do. For each part: ask the question, press play, and the video stops on its own at the end of that part. Then follow up. If time is short, Part 4 (about two minutes) answers today's question on its own.</p>
+<p class="listen-meta">April 2016 general conference, about 15 minutes, six parts. If time is short, Part 4 carries today's question.</p>
 <div class="video listen-player"><iframe id="bednarPlayer" src="https://www.youtube-nocookie.com/embed/y0rr5rRF6kQ?enablejsapi=1&rel=0" title="David A. Bednar, Always Retain a Remission of Your Sins" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+
 <div class="lpart" data-start="0" data-end="116">
 <p class="lnum">Part 1 of 6 · 0:00 to 1:56</p><h4>Retaining a remission of sins, and spiritual rebirth</h4>
-<p class="lask"><span>Ask first</span>Can you be forgiven and then lose it? What would it take to keep it?</p>
-<p class="lfor"><span>Listen for</span>King Benjamin's promise that you can "always retain a remission of your sins" (Mosiah 4:12), and the call to be born again and become new creatures in Christ.</p>
+<div class="lask"><span>Before you play</span><p>King Benjamin's people had already been forgiven, and he still tells them how to <em>keep</em> it. List two things that can make a forgiven person lose that clean feeling. Then decide: is losing the feeling the same as losing the forgiveness?</p><p>"Born again" sounds like a one-time event. Make the case that it is, then the case that it isn't.</p></div>
 <button class="lplay" type="button">Play Part 1 (0:00 to 1:56)</button>
-<p class="lstop"><span>Ends when he says</span>"stand spotless before the Lord at the last day."</p>
-<p class="lafter"><span>Then ask</span>King Benjamin's people had already been forgiven. Why would they need to worry about keeping it?</p>
+<details class="lans"><summary>What he said</summary><div>
+<p>King Benjamin names four things: knowing the glory of God and tasting His love, receiving a remission of sins, always remembering the greatness of God, and praying daily while standing steadfast in the faith. The promise for doing them is that you will always rejoice, be filled with the love of God, and always retain a remission of your sins (Mosiah 4:11–12).</p>
+<p>Rebirth is described as ongoing work: awake unto God, be born again, become new creatures in Christ. The Savior's merits, mercy, and grace help us overcome the selfish tendencies of the natural man and become "more selfless, benevolent, and saintly." The goal is to stand spotless before the Lord at the last day.</p></div></details>
+<div class="lafter"><span>Discuss</span><p>In King Benjamin's list, keeping a remission depends on remembering and praying, not on a one-time event. Which of the four is weakest in an ordinary week for someone your age, and what would actually change if it weren't?</p></div>
 </div>
+
 <div class="lpart" data-start="116" data-end="262">
 <p class="lnum">Part 2 of 6 · 1:56 to 4:22</p><h4>The role of ordinances</h4>
-<p class="lask"><span>Ask first</span>Our opening question asked whether it matters who blesses the bread. What do you think, and why?</p>
-<p class="lfor"><span>Listen for</span>Joseph Smith: "Being born again comes by the Spirit through ordinances." The Holy Ghost as a sanctifier, ordinances as "authorized channels" for the powers of heaven, and D&C 84:19 to 21.</p>
+<div class="lask"><span>Before you play</span><p>A friend says: "God looks on the heart. Why would He care whether the person saying the sacrament prayer has priesthood authority?" Before the clip, write the strongest version of your friend's objection. Then write the best answer you can.</p></div>
 <button class="lplay" type="button">Play Part 2 (1:56 to 4:22)</button>
-<p class="lstop"><span>Ends when he says</span>"all of the blessings made available through the Savior's Atonement."</p>
-<p class="lafter"><span>Then ask</span>He says ordinances are "far more than rituals or symbolic performances." Why would God tie His power to ordinances done by authority instead of to sincere feelings alone?</p>
+<details class="lans"><summary>What he said</summary><div>
+<p>Joseph Smith: "Being born again comes by the Spirit through ordinances." Both the Holy Ghost and the ordinance are required. The Holy Ghost is a comforter, teacher, and revelator, and also a sanctifier who burns dross and evil out of the soul as though by fire.</p>
+<p>Ordinances are sacred acts with spiritual purpose and eternal significance, tied to God's laws. The sacrament must be authorized by one holding the needed priesthood keys. Ordinances are "far more than rituals or symbolic performances"; they are "authorized channels through which the blessings and powers of heaven can flow." He cites D&C 84:19–21: in the ordinances the power of godliness is manifest, and without the ordinances and authority it is not.</p></div></details>
+<div class="lafter"><span>Discuss</span><p>A channel doesn't create water; it directs it. Using his word "channels," where does the power come from, and what does the authority actually contribute? Does that answer your friend's objection, or only part of it?</p></div>
 </div>
+
 <div class="lpart" data-start="262" data-end="586">
 <p class="lnum">Part 3 of 6 · 4:22 to 9:46</p><h4>Baptism, the Holy Ghost, and ongoing cleansing</h4>
-<p class="lask"><span>Ask first</span>Baptism washes you clean once. What keeps cleaning you after that?</p>
-<p class="lfor"><span>Listen for</span>the three ordinances that give access to the powers of heaven (baptism, the gift of the Holy Ghost, and the sacrament); the three promises of the baptismal covenant; Joseph Smith's line that you "might as well baptize a bag of sand"; Nephi's "gate" (2 Nephi 31:17); and the farmer who plants and harvests.</p>
+<div class="lask"><span>Before you play</span><p>Baptism and the gift of the Holy Ghost usually happen within days of each other. Why are they two ordinances instead of one? Try to name something each does that the other cannot.</p><p>What is the difference between becoming clean and staying clean?</p></div>
 <button class="lplay" type="button">Play Part 3 (4:22 to 9:46)</button>
-<p class="lstop"><span>Ends when he says</span>"every aspect of our discipleship in all seasons of our lives."</p>
-<p class="lafter"><span>Then ask</span>He calls baptism an "initial cleansing" and the Holy Ghost an "ongoing cleansing." What is the difference, and which one do you need this week?</p>
+<details class="lans"><summary>What he said</summary><div>
+<p>Three ordinances work together to give access to the powers of heaven: baptism, the gift of the Holy Ghost, and the sacrament. Baptism, under the Aaronic Priesthood, gives a necessary <em>initial</em> cleansing. Its covenant has three commitments: take His name, always remember Him, keep His commandments. The promise is His Spirit with us, so baptism prepares us for the constant companionship of the Holy Ghost.</p>
+<p>Joseph Smith three ways: baptism is "the channel and key" by which the Holy Ghost is given; without the remission of sins and the Holy Ghost "you might as well baptize a bag of sand"; water baptism is "but half" of baptism. Nephi calls repentance and baptism the gate, then a remission comes "by fire and by the Holy Ghost" (2 Nephi 31:17; 3 Nephi 27:20).</p>
+<p>The gift of the Holy Ghost, under the Melchizedek Priesthood, makes possible an <em>ongoing</em> cleansing, which matters because no unclean thing can dwell with God. Like a farmer whose every decision is shaped by planting and harvest, this pattern should shape every part of our discipleship.</p></div></details>
+<div class="lafter"><span>Discuss</span><p>A farmer doesn't think about the planting and harvest pattern once a year; it shapes what he does every day. What would it look like on an ordinary Tuesday for this pattern to shape your choices? Be specific.</p></div>
 </div>
+
 <div class="lpart key" data-start="586" data-end="720">
 <p class="lnum">Part 4 of 6 · 9:46 to 12:00 · the heart of the talk</p><h4>The sacrament ordinance</h4>
-<p class="lask"><span>Ask first</span>When you take the sacrament, are your sins forgiven right then? Take a guess before he answers.</p>
-<p class="lfor"><span>Listen for</span>D&C 59:9 ("offer up thy sacraments upon my holy day"), why the bread and water are "blessed and sanctified," and what "to sanctify" means. Two lines to catch:</p>
+<div class="lask"><span>Before you play</span><p>Commit to an answer in one sentence each, before you hear his:</p><p>1. What happens to your sins when you take the sacrament?</p><p>2. The prayer asks God to "sanctify" the bread. If the bread doesn't turn into something else, what does sanctifying it do?</p></div>
+<button class="lplay" type="button">Play Part 4 (9:46 to 12:00)</button>
+<details class="lans"><summary>What he said</summary><div>
+<p>The sacrament is the third ordinance needed for access to the power of godliness (D&C 59:9). The bread and water are both blessed and sanctified, and "to sanctify is to make pure and holy." They are sanctified in remembrance of Christ's purity, of our total dependence on His Atonement, and of our responsibility to honor our covenants so we can stand spotless.</p>
 <blockquote>"The ordinance of the sacrament is a holy and repeated invitation to repent sincerely and to be renewed spiritually."</blockquote>
 <blockquote>"The act of partaking of the sacrament, in and of itself, does not remit sins."</blockquote>
-<button class="lplay" type="button">Play Part 4 (9:46 to 12:00)</button>
-<p class="lstop"><span>Ends when he says</span>"to renew our covenants, and to receive this covenant promise."</p>
-<p class="lafter"><span>Then ask</span>If eating the bread does not remit sins, what does? (His answer: preparing and partaking with a broken heart and contrite spirit brings the Spirit, and by the Spirit's sanctifying power we retain a remission of our sins.) How is that different from the Catholic and Protestant views?</p>
+<p>But when we prepare conscientiously and partake with a broken heart and a contrite spirit, we are promised His Spirit, and by the sanctifying power of the Holy Ghost we can always retain a remission of our sins. Each week is a chance to evaluate our lives, renew our covenants, and receive that promise.</p></div></details>
+<div class="lafter"><span>Discuss</span><p>Compare your two sentences with his. Where were you right, and where were you off? Then put three answers side by side: the bread becomes Christ (Catholic), the bread helps me remember (memorial), and his. In his answer, what does the remitting, and what is the bread's job?</p></div>
 </div>
+
 <div class="lpart" data-start="720" data-end="813">
 <p class="lnum">Part 5 of 6 · 12:00 to 13:33</p><h4>Redemptive progress</h4>
-<p class="lask"><span>Ask first</span>Have you ever wished you could be baptized again and start clean?</p>
-<p class="lfor"><span>Listen for</span>baptism as "a point of departure," not a destination to revisit, and the ordinances as "an interrelated and additive pattern of redemptive progress."</p>
+<div class="lask"><span>Before you play</span><p>Some members wish they could be rebaptized so they could feel that clean again. Is that wish a good sign spiritually, a warning sign, or both? Pick a side and give your reason.</p></div>
 <button class="lplay" type="button">Play Part 5 (12:00 to 13:33)</button>
-<p class="lstop"><span>Ends when he says</span>"line upon line and precept upon precept toward our eternal destiny."</p>
-<p class="lafter"><span>Then ask</span>What does he say you get instead of a second baptism, every Sunday?</p>
+<details class="lans"><summary>What he said</summary><div>
+<p>The Father and the Son do not intend that renewal to happen just once. Baptism is "a point of departure," not "a destination we should yearn to revisit over and over again." Baptism, the gift of the Holy Ghost, and the sacrament are not isolated events but "an interrelated and additive pattern of redemptive progress"; each one enlarges our purpose, desire, and performance, and together they give the grace to progress line upon line.</p></div></details>
+<div class="lafter"><span>Discuss</span><p>"Additive" means each ordinance builds on the last rather than repeating it. If the sacrament adds to your baptism instead of redoing it, what has it added since you were eight? Name something you understand or can do now that you couldn't then.</p></div>
 </div>
+
 <div class="lpart" data-start="813" data-end="">
 <p class="lnum">Part 6 of 6 · 13:33 to the end</p><h4>Standing spotless</h4>
-<p class="lask"><span>Ask first</span>Do you ever feel like you will never be good enough to stand spotless before God?</p>
-<p class="lfor"><span>Listen for</span>"glorious, merciful, and rigorous," his honesty about feeling "totally inadequate," and his promise of increased faith in the Savior and greater spiritual assurance.</p>
+<div class="lask"><span>Before you play</span><p>Standing spotless before God at the last day: a realistic goal, or an impossible standard? What would have to be true about God for it to be realistic?</p></div>
 <button class="lplay" type="button">Play Part 6 (13:33 to the end)</button>
-<p class="lstop"><span>Ends with</span>his testimony and "amen."</p>
-<p class="lafter"><span>Then ask</span>What one thing could you do in the ten minutes before the sacrament next week to make it the renewal he describes?</p>
+<details class="lans"><summary>What he said</summary><div>
+<p>The requirements of the plan are "glorious, merciful, and rigorous." He admits we may sometimes feel determined and other times "totally inadequate." None of us reaches perfection in this life, but with the Lord's help and His Spirit we can become increasingly worthy and spotless as we are cleansed by the blood of the Lamb. Weaknesses can be strengthened and limitations overcome. His promise: increased faith in the Savior and greater spiritual assurance as we seek to always retain a remission of our sins.</p></div></details>
+<div class="lafter"><span>Take it home</span><p>Write down one specific thing you will do in the ten minutes before the sacrament next Sunday so it is the renewal he describes and not a routine. Put it where you will see it Sunday morning.</p></div>
 </div>
 <p class="src">Full text: <a href="https://www.churchofjesuschrist.org/study/general-conference/2016/04/always-retain-a-remission-of-your-sins?lang=eng" target="_blank" rel="noopener">Always Retain a Remission of Your Sins</a> · <a href="https://www.youtube.com/watch?v=y0rr5rRF6kQ" target="_blank" rel="noopener">Open on YouTube</a></p>
 </div>`,

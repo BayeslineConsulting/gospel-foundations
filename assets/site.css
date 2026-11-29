@@ -199,3 +199,12 @@ body.present .photo{width:340px}body.present .photo img{height:230px}body.presen
 .lplay{font-family:var(--sans);font-size:16px;font-weight:600;background:var(--blue-deep);color:#fff;border:0;border-radius:10px;padding:11px 18px;margin:2px 0 14px;cursor:pointer}
 .lplay:hover{background:var(--blue)}
 body.big .lpart h4{font-size:28px}body.big .lask{font-size:24px}
+.lask,.lafter{display:block}.lask>p,.lafter>p{margin:0 0 8px}.lask>p:last-child,.lafter>p:last-child{margin-bottom:0}
+.lpart>div>span{display:block;font-family:var(--sans);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px}
+.lask{margin:0 0 14px}.lafter{margin:0 0 14px}
+details.lans{margin:0 0 14px;border:1px solid var(--rule);border-radius:10px;background:var(--paper)}
+details.lans>summary{cursor:pointer;font-family:var(--sans);font-weight:600;font-size:15px;color:var(--blue-deep);padding:11px 14px;list-style:none}
+details.lans>summary::-webkit-details-marker{display:none}
+details.lans>summary::before{content:"+ ";font-weight:700}details.lans[open]>summary::before{content:"− "}
+details.lans>div{padding:0 14px 6px}
+body.big details.lans>div{font-size:21px}
