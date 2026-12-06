@@ -40,7 +40,7 @@ const inv=L.invite_url?`<p><a class="btn" href="${L.invite_url}" target="_blank"
 h+=`<section class="lesson-seg"><h2>Testify, invite, share it</h2>${dp.testify||''}${clipsFor(dp,'testify')}${dp.photos2?photos(dp.photos2):''}<div class="invite"><h3>${esc(L.invite)}</h3>${inv}<p class="promise">The promise: ${esc(L.promise)}</p></div><div class="share"><p class="lab">If a friend asked, you could say:</p><p class="say">“${esc(L.share)}”</p></div></section>`;
 const clips=(dp.study||[]).filter(v=>v[2]),talks=L.videos.concat((dp.study||[]).filter(v=>!v[2]));
 h+='<section class="home-only"><h2>Watch and study this week</h2>'+(clips.length?'<h3>Short clips, two to four minutes</h3>'+videos(clips):'')+'<h3>Full talks and reading</h3>'+videos(talks)+'</section>';
-const QZ=L.quiz.concat(dp.quiz||[]);h+=`<section class="home-only"><h2>${QZ.length} quick questions</h2><div class="quiz">`+QZ.map(q=>`<div class="qq" data-answer="${q[2]}" data-note="${esc(q[3])}"><p class="prompt-q">${esc(q[0])}</p><div class="opts">${q[1].map(o=>`<button class="opt" type="button">${esc(o)}</button>`).join('')}</div><p class="fb"></p></div>`).join('')+'<p class="score" id="score"></p></div></section>';
+const QZ=L.quiz.concat(dp.quiz||[]);h+=`<section class="home-only"><h2>${QZ.length} quick questions</h2><p><a class="btn" href="quiz.html?host=${n}">Play live as a class</a></p><div class="quiz">`+QZ.map(q=>`<div class="qq" data-answer="${q[2]}" data-note="${esc(q[3])}"><p class="prompt-q">${esc(q[0])}</p><div class="opts">${q[1].map(o=>`<button class="opt" type="button">${esc(o)}</button>`).join('')}</div><p class="fb"></p></div>`).join('')+'<p class="score" id="score"></p></div></section>';
 const pv=prev?`<a href="lesson-${pad(prev.n)}.html">Previous: Lesson ${prev.n}</a>`:'<a href="index.html">Class overview</a>';const nx=nxt?`<a href="lesson-${pad(nxt.n)}.html">Next: Lesson ${nxt.n}</a>`:'<a href="index.html">Back to the overview</a>';
 h+=`<nav class="nav home-only">${pv}${nx}</nav>`+sources()+'</main>'+'<div class="pnav" id="pnav"><button type="button" id="pPrev">\u2039 Back</button><span class="pmid"><b id="pName"></b><span id="pStep"></span><span id="pTimer"></span></span><button type="button" id="pNext">Next \u203a</button></div>'+sheet()+foot(scr);return h}
 function index(){const scr={
@@ -78,6 +78,6 @@ h+=`<section><h2>Request a treat</h2><div style="display:flex;gap:16px;align-ite
 return h+'</main>'+foot({})}
 fs.mkdirSync('public/assets',{recursive:true});fs.copyFileSync('assets/site.css','public/assets/site.css');fs.copyFileSync('assets/site.js','public/assets/site.js');fs.cpSync('assets','public/assets',{recursive:true});
 fs.writeFileSync('public/index.html',index());
-fs.writeFileSync('public/participate.html',participate());
+fs.writeFileSync('public/participate.html',participate());fs.writeFileSync('public/quiz.html',require('./quizlive.js')(LESSONS,DEEP));
 LESSONS.forEach((L,i)=>fs.writeFileSync(`public/lesson-${pad(L.n)}.html`,lesson(L,LESSONS[i-1],LESSONS[i+1])));
 console.log('built',LESSONS.length+2,'pages');
