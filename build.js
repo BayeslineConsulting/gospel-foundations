@@ -25,7 +25,7 @@ h+=`<p class="term">Lesson ${n} of 12, ${esc(L.date)}</p><h1>${esc(L.title)}</h1
 const dp0=DEEP[n]||{};h+=dp0.top?`<div class="photo-row top-pair">${dp0.top.map(i=>photo(i[0],i[1])).join('')}</div>`:hero(dp0.hero);
 let fu="Did you read Joseph Smith History 1:5 to 20? What did you notice about what he was asking?";if(prev)fu=`Last week we were invited: ${esc(prev.invite)} What happened?`;
 const dp=DEEP[n]||{};
-h+=`<section class="lesson-seg"><h2>Follow up</h2><div class="prompt">${fu}</div>${dp.follow||''}</section>`;
+h+=(dp.storyclip||'');h+=`<section class="lesson-seg"><h2>Follow up</h2><div class="prompt">${fu}</div>${dp.follow||''}</section>`;
 h+=`<section class="lesson-seg"><h2>The unanswered question</h2><p class="question">${esc(L.q)}</p>${dp.question||''}${clipsFor(dp,'question')}<p class="hold">Hold the question. The scriptures answer it next.</p></section>`;
 h+='<section class="lesson-seg"><h2>Scriptures</h2><ul class="reads">';
 L.read.forEach((r,i)=>{const dd=(dp.scr||{})[r.d]||{};if(r.t||dd.v){const k=`r${n}_${i}`;scr[k]={t:r.d,u:r.u,v:r.t||dd.v,c:dd.c||''};h+=`<li><span class="r">${esc(r.d)}</span><button class="open" type="button" data-sheet="${k}">Read</button></li>`}else h+=`<li><span class="r">${esc(r.d)}</span><a class="open" href="${r.u}" target="_blank" rel="noopener">Read</a></li>`});
@@ -34,7 +34,7 @@ if(dp.scr){h+='<ul class="sendlist2">'+L.send.map((r,i)=>{const dd=dp.scr[r.d];i
 h+='</div></section>';
 h+=`<section class="lesson-seg"><h2>What we believe</h2><p class="lab">The answer to today's question</p><p class="question small">${esc(L.q)}</p><button class="reveal" type="button" aria-controls="answer" aria-expanded="false">Show the answer</button><div class="answer" id="answer"><p>${esc(L.a)}</p></div><ul class="plain">`+L.believe.map(b=>`<li>${esc(b)}</li>`).join('')+'</ul>'+(dp.believe||'')+'</section>';
 const askBlock=dp.poll?poll(L.ask,dp.poll):`<div class="prompt">Talk about this: ${esc(L.ask)}</div>`;
-h+=`<section class="lesson-seg"><h2>Why it matters</h2><p>${esc(L.dive)}</p>${clipsFor(dp,'why')}${askBlock}<div class="whyline">${esc(L.why)}</div>${story(dp.story)}${dp.storyclip||''}${dp.listen||''}${dp.gallery?'<div class="home-only">'+gallery(dp.gallery)+'</div>':''}${dp.why||''}</section>`;
+h+=`<section class="lesson-seg"><h2>Why it matters</h2><p>${esc(L.dive)}</p>${clipsFor(dp,'why')}${askBlock}<div class="whyline">${esc(L.why)}</div>${story(dp.story)}${dp.listen||''}${dp.gallery?'<div class="home-only">'+gallery(dp.gallery)+'</div>':''}${dp.why||''}</section>`;
 const c=L.cmp;h+=`<section class="lesson-seg"><h2>Across the Christian world</h2><div class="compare"><div class="col"><h4>Catholic</h4><p>${esc(c.c)}</p><p class="src">${esc(c.cs)}</p></div><div class="col"><h4>Protestant</h4><p>${esc(c.p)}</p><p class="src">${esc(c.ps)}</p></div><div class="col restored"><h4>Restored</h4><p>${esc(c.r)}</p><p class="src">${esc(c.rs)}</p></div></div><p class="gap"><b>What the Restoration adds:</b> ${esc(c.gap)}</p>${dp.compare||''}</section>`;
 const inv=L.invite_url?`<p><a class="btn" href="${L.invite_url}" target="_blank" rel="noopener">Open it</a></p>`:'';
 h+=`<section class="lesson-seg"><h2>Testify, invite, share it</h2>${dp.testify||''}${clipsFor(dp,'testify')}${dp.photos2?photos(dp.photos2):''}<div class="invite"><h3>${esc(L.invite)}</h3>${inv}<p class="promise">The promise: ${esc(L.promise)}</p></div><div class="share"><p class="lab">If a friend asked, you could say:</p><p class="say">“${esc(L.share)}”</p></div></section>`;
