@@ -36,14 +36,16 @@ function board(b){return '<ol class="board">'+b.map(function(p,i){return '<li><s
 function host(n){
   var L=QUIZ[n];if(!L){app.innerHTML="<p>No quiz for that lesson.</p>";return}
   var code=null,key=null;
-  function start(){rpc("quiz_create",{p_lesson:+n,p_questions:L.qs}).then(function(g){code=g.code;key=g.host_key;poll()}).catch(function(e){app.innerHTML='<p>Could not start the game: '+esc(e.message)+'</p>'})}
+  function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  function mix(q){var idx=shuf(q.o.map(function(_,i){return i}));return {q:q.q,o:idx.map(function(i){return q.o[i]}),a:idx.indexOf(q.a),n:q.n}}
+  function start(){rpc("quiz_create",{p_lesson:+n,p_questions:L.qs.map(mix)}).then(function(g){code=g.code;key=g.host_key;poll()}).catch(function(e){app.innerHTML='<p>Could not start the game: '+esc(e.message)+'</p>'})}
   function next(){rpc("quiz_next",{p_code:code,p_key:key}).then(poll)}
   function poll(){clearTimeout(timer);rpc("quiz_state",{p_code:code}).then(draw).catch(function(){}).then(function(){timer=setTimeout(poll,1000)})}
   var autoRevealed=-1;
   function draw(s){
-    var url=location.origin+location.pathname+"?g="+code,h="";
+    var url=location.origin+location.pathname+"?l="+n,h="";
     if(s.state==="lobby"){
-      h='<h1>Lesson '+n+' live quiz</h1><p class="soft">'+esc(L.title)+'</p><div class="lobby"><div class="qr" id="qr"></div><div><p class="soft" style="font-size:20px">Scan to join, or go to</p><p style="font-size:22px;word-break:break-all">'+esc(url)+'</p><p class="soft" style="font-size:20px;margin-bottom:0">Game code</p><div class="code">'+code+'</div></div></div><div class="row" style="margin-top:20px"><span class="big">'+s.players+' joined</span><button class="btn" id="go"'+(s.players?'':' disabled')+'>Start the quiz</button></div><div class="names">'+s.names.map(function(x){return '<span>'+esc(x)+'</span>'}).join("")+'</div>';
+      h='<h1>Lesson '+n+' live quiz</h1><p class="soft">'+esc(L.title)+'</p><div class="lobby"><div class="qr" id="qr"></div><div><p class="code" style="font-size:44px;letter-spacing:0">Scan to join</p><p class="soft" style="font-size:20px">Point your phone camera at the code, then type your name.</p><p class="soft" style="font-size:16px;word-break:break-all">'+esc(url.split('//').pop())+'</p></div></div><div class="row" style="margin-top:20px"><span class="big">'+s.players+' joined</span><button class="btn" id="go"'+(s.players?'':' disabled')+'>Start the quiz</button></div><div class="names">'+s.names.map(function(x){return '<span>'+esc(x)+'</span>'}).join("")+'</div>';
     }else if(s.state==="question"){
       var left=Math.ceil(s.seconds_left);
       if((left<=0||s.answered>=s.players)&&autoRevealed!==s.q_index){autoRevealed=s.q_index;next();}
@@ -58,6 +60,15 @@ function host(n){
       var q=document.getElementById("qr");if(q&&window.qrcode){var qr=qrcode(0,"M");qr.addData(url);qr.make();q.innerHTML=qr.createSvgTag({cellSize:8,margin:0,scalable:true})}}
   }
   start();
+}
+// ---------- JOIN BY LESSON (the QR code) ----------
+function byLesson(n){
+  function wait(){app.innerHTML='<div class="phone center"><h1>Lesson '+esc(n)+' quiz</h1><p class="soft">Waiting for the teacher to start the game…</p></div>';setTimeout(check,3000)}
+  function check(){rpc("quiz_current",{p_lesson:+n}).then(function(code){if(!code)return wait();if(ls("gfq-"+code))return player(code);form(code)}).catch(wait)}
+  function form(code,msg){app.innerHTML='<div class="phone"><h1>Lesson '+esc(n)+' quiz</h1>'+(msg?'<p style="color:#E9A99C">'+esc(msg)+'</p>':'')+'<input id="nm" maxlength="24" placeholder="Your name" autocomplete="given-name"><p><button class="btn" id="jn" style="width:100%">Join</button></p></div>';
+    var go=function(){var v=document.getElementById("nm").value.trim();if(!v)return;document.getElementById("jn").disabled=true;rpc("quiz_join_lesson",{p_lesson:+n,p_name:v}).then(function(r){ls("gfq-"+r.code,r.player);player(r.code)}).catch(function(){form(code,"Could not join. Try again.")})};
+    document.getElementById("jn").onclick=go;document.getElementById("nm").onkeydown=function(e){if(e.key==="Enter")go()};document.getElementById("nm").focus()}
+  check();
 }
 // ---------- PLAYER (phones) ----------
 function player(code){
@@ -76,12 +87,12 @@ function player(code){
       else h='<div class="phone"><p class="soft">Question '+(s.q_index+1)+' of '+s.total+'</p><p class="prompt">'+esc(s.prompt)+'</p>'+opts(s.options)+'</div>';
     }else if(s.state==="reveal"){
       var r=me.answered==null?'No answer':(me.correct?'Correct! +'+me.points:'Not this time');
-      h='<div class="phone center"><p class="res" style="color:'+(me.correct?'#8FD19E':'#E9A99C')+'">'+r+'</p><p style="font-size:22px">'+me.score+' points</p><p class="soft">You are #'+me.rank+' of '+s.players+'</p></div>';
+      h='<div class="phone"><p class="res center" style="color:'+(me.correct?'#8FD19E':'#E9A99C')+'">'+r+'</p><p class="center" style="font-size:22px;margin:0">'+me.score+' points · #'+me.rank+' of '+s.players+'</p><p class="soft" style="margin:16px 0 4px">Answer: <b style="color:var(--ink)">'+esc(s.options[s.answer])+'</b></p>'+(s.note?'<div class="note" style="font-size:17px;line-height:1.5">'+esc(s.note)+'</div>':'')+'</div>';
     }else if(s.state==="done")h='<div class="phone center"><p class="res">Final: #'+me.rank+'</p><p style="font-size:22px">'+me.score+' points</p>'+board(s.board.slice(0,5))+'</div>';
     if(h!==last){last=h;app.innerHTML=h;app.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){var i=+b.getAttribute("data-i");app.querySelectorAll(".opt").forEach(function(x){x.disabled=true;if(x!==b)x.classList.add("dim")});rpc("quiz_answer",{p_code:code,p_player:pid,p_choice:i}).then(poll)}})}
   }
   if(pid)poll();else joinForm();
 }
-if(P.get("host"))host(P.get("host"));else if(P.get("g"))player(P.get("g").trim());
+if(P.get("host"))host(P.get("host"));else if(P.get("g"))player(P.get("g").trim());else if(P.get("l"))byLesson(P.get("l"));
 else{app.innerHTML='<div class="phone"><h1>Join the class quiz</h1><input id="cd" inputmode="numeric" maxlength="4" placeholder="Game code"><p><button class="btn" id="gc" style="width:100%">Next</button></p></div>';document.getElementById("gc").onclick=function(){var v=document.getElementById("cd").value.trim();if(v)location.search="?g="+encodeURIComponent(v)}}
 </script></body></html>`};

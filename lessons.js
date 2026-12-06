@@ -308,10 +308,7 @@ const LESSONS=[
  videos:[["David A. Bednar, Converted unto the Lord (Oct 2012)","https://www.churchofjesuschrist.org/study/general-conference/2012/10/converted-unto-the-lord?lang=eng"],
   ["Dale G. Renlund, Latter-day Saints Keep on Trying (Apr 2015)","https://www.churchofjesuschrist.org/study/general-conference/2015/04/latter-day-saints-keep-on-trying?lang=eng"],
   ["David A. Bednar, The Windows of Heaven (Oct 2013)","https://www.churchofjesuschrist.org/study/general-conference/2013/10/the-windows-of-heaven?lang=eng"]],
- quiz:[["Mosiah 3:19 says the natural man becomes a saint through what?",["Obedience alone","The atonement of Christ the Lord","Fasting and prayer"],1,"\"Through the atonement of Christ the Lord\" (Mosiah 3:19)."],
-  ["Moroni 7:48 promises that when He appears, we shall be…",["forgiven","like him","judged"],1,"\"We shall be like him, for we shall see him as he is\" (Moroni 7:48)."],
-  ["Which Book of Mormon king said that serving others is serving God?",["Nephi","Benjamin","Mosiah"],1,"King Benjamin (Mosiah 2:17)."],
-  ["According to Malachi 3:10, what does God invite people to do with the commandment of tithing, almost nowhere else in scripture?",["Ignore it if it's inconvenient","Prove Him, and test the commandment to see what happens","Pay it only once a year at most"],1,"\"Prove me now herewith, saith the Lord of hosts\" (Malachi 3:10)."]]},
+ quiz:[]},
 
 {n:12,date:"Dec 27",title:"Inviting all: the Light of the World",
  anchors:"Gospel Foundations, Inviting All to Receive the Gospel of Jesus Christ; Preach My Gospel, chapters 1, 9, and 10",
@@ -336,10 +333,7 @@ const LESSONS=[
   ["Dallin H. Oaks, Sharing the Restored Gospel (Oct 2016)","https://www.churchofjesuschrist.org/study/general-conference/2016/10/sharing-the-restored-gospel?lang=eng"],
   ["Russell M. Nelson, Preaching the Gospel of Peace (Apr 2022)","https://www.churchofjesuschrist.org/study/general-conference/2022/04/12nelson?lang=eng"],
   ["Jeffrey R. Holland, Witnesses unto Me (Apr 2001)","https://www.churchofjesuschrist.org/study/general-conference/2001/04/witnesses-unto-me?lang=eng"]],
- quiz:[["D&C 4:2 says to serve God with all your…",["heart, might, mind and strength","faith, hope, and charity","time, talents, and means"],0,"\"With all your heart, might, mind and strength\" (D&C 4:2)."],
-  ["According to D&C 18:16, how great will your joy be if you bring one soul to Christ?",["Small but real","Great","Unmeasurable only in the next life"],1,"\"How great shall be your joy with him in the kingdom of my Father\" (D&C 18:15–16)."],
-  ["1 Peter 3:15 says to be ready always to give what?",["A sermon","An answer for the hope that is in you","A sign"],1,"\"An answer to every man that asketh you a reason of the hope that is in you\" (1 Peter 3:15)."],
-  ["According to Mosiah 28:3, what specific feeling drove the sons of Mosiah to want salvation declared to every creature?",["A sense of duty","They could not bear the thought that any soul should perish","A desire for recognition"],1,"\"They could not bear that any human soul should perish\" (Mosiah 28:3)."]]},
+ quiz:[]},
 ];
 const SKIPS={"Sep 20":"No class; stake conference","Oct 4":"No class; general conference","Oct 18":"No class; both teachers away","Dec 20":"No second hour; Christmas"};
 const ORDER=["Sep 6","Sep 13","Sep 20","Sep 27","Oct 4","Oct 11","Oct 18","Oct 25","Nov 1","Nov 8","Nov 15","Nov 22","Nov 29","Dec 6","Dec 13","Dec 20","Dec 27"];
