@@ -97,3 +97,7 @@ var st=parseFloat(p.dataset.start),en=parseFloat(p.dataset.end);stopAt=isNaN(en)
 try{fr.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){}
 if(player&&ready){try{if(!isNaN(st))player.seekTo(st,true);player.playVideo();watch()}catch(e){}}else if(fr){fr.src='https://www.youtube-nocookie.com/embed/'+box.dataset.vid+'?rel=0&autoplay=1'+(isNaN(st)?'':'&start='+Math.floor(st))+(isNaN(en)?'':'&end='+Math.floor(en));}});});
 if(fr){if(fr.getAttribute('loading')==='lazy')fr.removeAttribute('loading');load()}})();
+
+(function(){document.querySelectorAll('.story').forEach(function(box){var sc=box.querySelectorAll('.scene'),dots=box.querySelectorAll('.story-dots i'),cnt=box.querySelector('.story-count'),bk=box.querySelector('.story-back'),nx=box.querySelector('.story-next'),i=0;
+function go(k){if(k<0||k>=sc.length)return;sc[i].hidden=true;sc[i].classList.remove('on');dots[i].classList.remove('on');i=k;sc[i].hidden=false;sc[i].classList.add('on');dots[i].classList.add('on');cnt.textContent=(i+1)+' of '+sc.length;bk.disabled=i===0;nx.textContent=i===sc.length-1?'Start over':'Next';var r=box.getBoundingClientRect();if(r.top<0)box.scrollIntoView({behavior:'smooth',block:'start'})}
+bk.addEventListener('click',function(){go(i-1)});nx.addEventListener('click',function(){go(i===sc.length-1?0:i+1)});});})();
