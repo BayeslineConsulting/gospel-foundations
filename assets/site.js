@@ -146,3 +146,21 @@ bk.addEventListener('click',function(){go(i-1)});nx.addEventListener('click',fun
   sh.addEventListener('pointermove',function(e){if(y0===null)return;dy=Math.max(0,e.clientY-y0);sh.style.transform='translateY('+dy+'px)'});
   function end(){if(y0===null)return;y0=null;sh.classList.remove('dragging');sh.getBoundingClientRect();sh.style.transform='';if(dy>110||(dy>30&&dy/(Date.now()-t0)>.5))document.getElementById('sheetClose').click()}
   sh.addEventListener('pointerup',end);sh.addEventListener('pointercancel',end)})();
+
+// home page: the big button follows the calendar, then offers the final once the class is over
+(function(){var b=document.getElementById('nowBtn');if(!b)return;var days=JSON.parse(b.getAttribute('data-days')),t=new Date();t.setHours(0,0,0,0);
+  var next=null;days.forEach(function(d){if(!next&&new Date(d[1]+', 2026')>=t)next=d});
+  if(next){b.href='lesson-'+('0'+next[0]).slice(-2)+'.html';b.textContent='Open Lesson '+next[0]}else{b.href='lesson-01.html';b.textContent='Start with Lesson 1'}})();
+
+// share page: send a sentence, or copy a practice conversation
+(function(){var toast=document.getElementById('toast');if(!toast)return;var tt=null;
+  function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2600)}
+  function copy(text,ok){function old(){var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var y=false;try{y=document.execCommand('copy')}catch(e){}a.remove();say(y?ok:'Could not copy on this phone')}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){say(ok)},old);else old()}
+  document.querySelectorAll('.send').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-text'),u=b.getAttribute('data-url');
+    if(navigator.share)navigator.share({text:t,url:u}).catch(function(e){if(e&&e.name!=='AbortError')copy(t+' '+u,'Copied. Paste it in a text.')});
+    else copy(t+' '+u,'Copied. Paste it in a text.')})});
+  var P=window.GF_PRACTICE||{},l=document.getElementById('pLesson'),w=document.getElementById('pWho'),q=document.getElementById('pSays');
+  function show(){q.textContent=P[l.value][w.value][0]}
+  l.addEventListener('change',show);w.addEventListener('change',show);
+  document.getElementById('pCopy').addEventListener('click',function(){copy(P[l.value][w.value][1],'Copied. Paste it into your AI app.')})})();
