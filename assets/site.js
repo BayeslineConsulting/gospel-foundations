@@ -2,16 +2,20 @@
   var SEG=window.GF_SEGMENTS||[];
   // scripture sheet
   var S=window.GF_SCRIPTURES||{};
-  var sheet=document.getElementById('sheet'),back=document.getElementById('sheetBack');
-  function openSheet(k){var d=S[k];if(!d||!sheet)return;
+  var sheet=document.getElementById('sheet'),back=document.getElementById('sheetBack'),opener=null;
+  // on wide screens the scripture panel grows out of the button that opened it
+  function setOrigin(el){if(!el)return;var b=el.getBoundingClientRect(),w=sheet.offsetWidth,h=sheet.offsetHeight;
+    sheet.style.setProperty('--ox',(b.left+b.width/2-(document.documentElement.clientWidth-w)/2)+'px');
+    sheet.style.setProperty('--oy',(b.top+b.height/2-(window.innerHeight-h)/2)+'px');}
+  function openSheet(k,el){var d=S[k];if(!d||!sheet)return;
     document.getElementById('sheetTitle').textContent=d.t;
     document.getElementById('sheetBody').innerHTML='<p class="v">'+d.v+'</p>'+(d.c?'<p class="cm">'+d.c+'</p>':'');
     document.getElementById('sheetLink').href=d.u;
-    sheet.classList.add('open');back.classList.add('open');document.getElementById('sheetClose').focus();}
-  function closeSheet(){if(!sheet)return;sheet.classList.remove('open');back.classList.remove('open')}
-  document.querySelectorAll('[data-sheet]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();openSheet(el.getAttribute('data-sheet'))})});
+    sheet.scrollTop=0;opener=el||null;setOrigin(el);sheet.classList.add('open');back.classList.add('open');document.getElementById('sheetClose').focus({preventScroll:true});}
+  function closeSheet(){if(!sheet||!sheet.classList.contains('open'))return;setOrigin(opener);sheet.classList.remove('open');back.classList.remove('open');if(opener){opener.focus({preventScroll:true});opener=null}}
+  document.querySelectorAll('[data-sheet]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();openSheet(el.getAttribute('data-sheet'),el)})});
   if(sheet){document.getElementById('sheetClose').addEventListener('click',closeSheet);back.addEventListener('click',closeSheet);
-    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet()});}
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('open')){e.stopImmediatePropagation();closeSheet()}});}
   // clock accordion (home page)
   var segs=document.querySelectorAll('.seg');
   segs.forEach(function(b){b.addEventListener('click',function(){
@@ -19,11 +23,13 @@
     segs.forEach(function(o){o.setAttribute('aria-expanded','false')});
     b.setAttribute('aria-expanded',open?'false':'true');});});
   // timer
+  var clockMark=null;
   var total=25*60,left=total,tick=null,startedAt=null,leftAtStart=total;
   var tD=document.getElementById('tDisplay'),tS=document.getElementById('tSeg'),tStart=document.getElementById('tStart'),tReset=document.getElementById('tReset');
   function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
   function current(){var el=(total-left)/60;for(var i=0;i<SEG.length;i++){if(el>=SEG[i][0]&&el<SEG[i][0]+SEG[i][1])return i}return -1}
-  function paint(){if(!tD)return;tD.textContent=fmt(left);var i=current();
+  function paint(){if(!tD)return;tD.textContent=fmt(left);var i=current(),gone=(total-left)/total;
+    document.getElementById('timer').style.setProperty('--p',gone);if(clockMark)clockMark.style.left=(gone*100)+'%';
     segs.forEach(function(b,j){b.classList.toggle('now',j===i)});
     document.querySelectorAll('section.lesson-seg').forEach(function(s,j){s.classList.toggle('now',j===i)});
     tS.textContent=left<=0?'Time is up':(i>=0&&(tick||left<total)?SEG[i][2]:'Class timer');
@@ -33,7 +39,21 @@
   function start(){startedAt=Date.now();leftAtStart=left;tick=setInterval(run,500);tStart.textContent='Pause';paint()}
   function stop(){clearInterval(tick);tick=null;if(tStart)tStart.textContent=left<=0?'Done':'Start'}
   if(tStart){tStart.addEventListener('click',function(){if(tick){stop()}else if(left>0){start()}});
-    tReset.addEventListener('click',function(){stop();left=total;tStart.textContent='Start';paint()});paint();}
+    // Reset takes a short hold once class has started, so a stray tap cannot wipe the clock
+    var HOLD=800,holdT=null,wordT=null,keyed=false;
+    var doReset=function(){stop();left=total;tStart.textContent='Start';paint()};
+    var holdStart=function(){if(holdT||left>=total)return;clearTimeout(wordT);tReset.textContent='Reset';tReset.classList.add('holding');
+      holdT=setTimeout(function(){holdT=null;tReset.classList.remove('holding');doReset()},HOLD)};
+    var holdEnd=function(){if(!holdT)return;clearTimeout(holdT);holdT=null;tReset.classList.remove('holding');
+      tReset.textContent='Hold';wordT=setTimeout(function(){tReset.textContent='Reset'},1200)};
+    tReset.addEventListener('pointerdown',function(e){if(e.button===0)holdStart()});
+    ['pointerup','pointerleave','pointercancel','blur'].forEach(function(n){tReset.addEventListener(n,holdEnd)});
+    tReset.addEventListener('contextmenu',function(e){e.preventDefault()});
+    tReset.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();keyed=true;if(!e.repeat)holdStart()}});
+    tReset.addEventListener('keyup',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();holdEnd();setTimeout(function(){keyed=false},0)}});
+    // screen readers send a bare click with no press, so let that through
+    tReset.addEventListener('click',function(e){if(e.detail===0&&!keyed)doReset()});
+    paint();}
   // bigger text
   var big=document.getElementById('tBig');
   function setBig(on){document.body.classList.toggle('big',on);if(big){big.setAttribute('aria-pressed',on?'true':'false');big.textContent=on?'Normal text':'Bigger text'}try{localStorage.setItem('gf-big',on?'1':'0')}catch(e){}}
@@ -55,8 +75,15 @@
   });
   // presenter mode: one segment at a time
   var pBtn=document.getElementById('tPresent'),pnav=document.getElementById('pnav'),lsegs=document.querySelectorAll('section.lesson-seg'),cur=0;
-  function showSeg(i){cur=Math.max(0,Math.min(lsegs.length-1,i));
+  // the 25 minutes as one strip: each segment as wide as its share of the class
+  var pill=null,stops=[];
+  if(pnav&&lsegs.length===SEG.length){var strip=document.createElement('div');strip.className='pstrip';strip.setAttribute('role','group');strip.setAttribute('aria-label','Lesson segments');
+    SEG.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',g[2]);b.title=g[2];b.style.flexGrow=g[1];b.addEventListener('click',function(e){showSeg(i);if(e.detail)b.blur()});strip.appendChild(b);stops.push(b)});
+    pill=document.createElement('i');pill.className='ppill';clockMark=document.createElement('i');clockMark.className='pclock';clockMark.style.left='0%';
+    strip.appendChild(pill);strip.appendChild(clockMark);pnav.insertBefore(strip,pnav.firstChild)}
+  function showSeg(i){closeSheet();cur=Math.max(0,Math.min(lsegs.length-1,i));
     lsegs.forEach(function(s,j){s.classList.toggle('active',j===cur)});
+    if(pill){pill.style.left=(SEG[cur][0]/25*100)+'%';pill.style.width=(SEG[cur][1]/25*100)+'%';stops.forEach(function(b,j){if(j===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')})}
     var nm=document.getElementById('pName'),st=document.getElementById('pStep');
     if(nm)nm.textContent=SEG[cur]?SEG[cur][2]:'';if(st)st.textContent=(cur+1)+' of '+lsegs.length;
     document.getElementById('pPrev').disabled=cur===0;document.getElementById('pNext').disabled=cur===lsegs.length-1;
@@ -103,3 +130,7 @@ function go(k){if(k<0||k>=sc.length)return;sc[i].hidden=true;sc[i].classList.rem
 bk.addEventListener('click',function(){go(i-1)});nx.addEventListener('click',function(){go(i===sc.length-1?0:i+1)});});})();
 
 (function(){document.querySelectorAll('.playclip').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title')||'';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;var slot=b.parentNode;slot.innerHTML='';slot.appendChild(f);var r=document.createElement('button');r.type='button';r.className='btn quiet';r.textContent='Play again';r.style.marginTop='8px';r.onclick=function(){f.src=b.getAttribute('data-src')};slot.parentNode.insertBefore(r,slot.nextSibling)})})})();
+
+// photos hold their place while they load, then fade in
+(function(){document.querySelectorAll('.photo img,.hero img,.story-img img').forEach(function(im){if(im.complete&&im.naturalWidth)return;im.classList.add('waiting');
+  im.addEventListener('load',function(){im.classList.remove('waiting');im.classList.add('arrived')});im.addEventListener('error',function(){im.classList.remove('waiting')})})})();
