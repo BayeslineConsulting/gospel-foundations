@@ -32,7 +32,7 @@
     document.getElementById('timer').style.setProperty('--p',gone);if(clockMark)clockMark.style.left=(gone*100)+'%';
     segs.forEach(function(b,j){b.classList.toggle('now',j===i)});
     document.querySelectorAll('section.lesson-seg').forEach(function(s,j){s.classList.toggle('now',j===i)});
-    tS.textContent=left<=0?'Time is up':(i>=0&&(tick||left<total)?SEG[i][2]:'Class timer');
+    var m=Math.ceil(left/60);tS.textContent=left<=0?'Time is up':left<=120?m+(m===1?' minute left':' minutes left'):(i>=0&&(tick||left<total)?SEG[i][2]:'Class timer');
     if(typeof timerHint==='function')timerHint();
     if(left<=0)stop();}
   function run(){left=leftAtStart-(Date.now()-startedAt)/1000;paint()}
@@ -66,10 +66,13 @@
   // poll (show-of-hands tally, session-only)
   document.querySelectorAll('.poll').forEach(function(p){
     var opts=Array.prototype.slice.call(p.querySelectorAll('.popt')),res=p.querySelector('.pres'),counts=opts.map(function(){return 0});
+    // build once, then update in place so the bars grow and the counts roll
+    res.innerHTML=opts.map(function(o){return '<div class="pbar"><span class="plabel">'+o.innerHTML+'</span><span class="ptrack"><span class="pfill"></span></span><span class="pnum"><span>0</span></span></div>'}).join('')+'<p class="ptotal" aria-live="polite"></p>';
+    var fills=res.querySelectorAll('.pfill'),nums=res.querySelectorAll('.pnum'),tot=res.querySelector('.ptotal');
     function render(){var total=counts.reduce(function(a,b){return a+b},0);
-      res.innerHTML=opts.map(function(o,j){var pct=total?Math.round(counts[j]/total*100):0;
-        return '<div class="pbar"><span class="plabel">'+o.textContent+'</span><span class="ptrack"><span class="pfill" style="width:'+pct+'%"></span></span><span class="pnum">'+counts[j]+'</span></div>'}).join('')+
-        (total?'<p class="ptotal">'+total+' response'+(total===1?'':'s')+'</p>':'');}
+      counts.forEach(function(c,j){fills[j].style.width=(total?Math.round(c/total*100):0)+'%';
+        if(nums[j].lastChild.textContent!==String(c)){var was=nums[j].lastChild.textContent;nums[j].innerHTML='<i aria-hidden="true">'+was+'</i><span>'+c+'</span>'}});
+      tot.textContent=total?total+' response'+(total===1?'':'s'):'';}
     opts.forEach(function(o,i){o.addEventListener('click',function(){counts[i]++;render()})});
     render();
   });
@@ -108,6 +111,7 @@
   var qs=document.querySelectorAll('.qq'),done=0,right=0,score=document.getElementById('score');
   qs.forEach(function(q){var ans=+q.dataset.answer,opts=q.querySelectorAll('.opt'),fb=q.querySelector('.fb'),note=q.dataset.note;
     opts.forEach(function(o,i){o.addEventListener('click',function(){if(q.dataset.done)return;q.dataset.done='1';done++;
+      var ck='<svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" d="M4 10.5l4 4 8-9"/></svg>';opts[ans].insertAdjacentHTML('beforeend',ck);
       if(i===ans){o.classList.add('right');right++;fb.textContent='Right. '+note}else{o.classList.add('wrong');opts[ans].classList.add('right');fb.textContent='Not quite. '+note}
       opts.forEach(function(x){x.disabled=true});
       if(done===qs.length&&score){score.textContent=right+' of '+qs.length+'. '+(right===qs.length?'You have it.':'Worth a second look.')}
@@ -134,3 +138,11 @@ bk.addEventListener('click',function(){go(i-1)});nx.addEventListener('click',fun
 // photos hold their place while they load, then fade in
 (function(){document.querySelectorAll('.photo img,.hero img,.story-img img').forEach(function(im){if(im.complete&&im.naturalWidth)return;im.classList.add('waiting');
   im.addEventListener('load',function(){im.classList.remove('waiting');im.classList.add('arrived')});im.addEventListener('error',function(){im.classList.remove('waiting')})})})();
+
+// phones: pull the scripture panel down by its top edge to close it
+(function(){var sh=document.getElementById('sheet');if(!sh)return;var y0=null,dy=0,t0=0;
+  function zone(e){return e.target.closest&&e.target.closest('.grip,#sheetTitle')}
+  sh.addEventListener('pointerdown',function(e){if(window.innerWidth>560||!zone(e))return;y0=e.clientY;dy=0;t0=Date.now();sh.classList.add('dragging');try{sh.setPointerCapture(e.pointerId)}catch(x){}});
+  sh.addEventListener('pointermove',function(e){if(y0===null)return;dy=Math.max(0,e.clientY-y0);sh.style.transform='translateY('+dy+'px)'});
+  function end(){if(y0===null)return;y0=null;sh.classList.remove('dragging');sh.getBoundingClientRect();sh.style.transform='';if(dy>110||(dy>30&&dy/(Date.now()-t0)>.5))document.getElementById('sheetClose').click()}
+  sh.addEventListener('pointerup',end);sh.addEventListener('pointercancel',end)})();
