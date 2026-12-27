@@ -1170,7 +1170,8 @@ var LESSONS = [
     "h": "Mary gets to Elisabeth’s house",
     "who": "The Chosen, from Dr. John Hilton III, BYU",
     "vid": "t9tp1pfzhVU",
-    "cl": "Mary went a long way to get here. This is a TV show, so some of these lines are right out of Luke and some of them aren’t.",
+    "ref": "luke/1:39-45",
+    "cl": "The Chosen takes some editorial license. Some of these lines are right out of Luke, and some of them aren’t.",
     "say": [
      "The clip is 47 seconds, from The Chosen. Dr. John Hilton III teaches religion at BYU, and he puts these clips up for teachers.",
      "In the show, Mary asks how Elisabeth knew. Luke has the answer in verse 41: she was filled with the Holy Ghost. That’s the whole point.",
@@ -1881,7 +1882,8 @@ var LESSONS = [
     "h": "On the way to Bethlehem",
     "who": "The Chosen",
     "vid": "ND6Uk2U_SIQ",
-    "cl": "Go back to that trip to Bethlehem for a minute. The Bible doesn’t tell us anything they said to each other on the way.",
+    "ref": "luke/2:4-5",
+    "cl": "Go back to that trip to Bethlehem. The Bible doesn’t tell us what they said on the way, so The Chosen takes some editorial license here.",
     "say": [
      "This one’s 31 seconds, off The Chosen’s own YouTube page.",
      "It goes back to last week, when the angel told Mary nothing is impossible with God."
