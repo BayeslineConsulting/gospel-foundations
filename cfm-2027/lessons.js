@@ -131,11 +131,12 @@ var LESSONS = [
        "Sweeping the floor"
       ],
       1,
-      "There were about 7,200 priests, and they drew lots to see who got to do this. Most likely you got one shot at it in your whole life, and some of them never got picked. Zacharias was old, so he’d probably lost that drawing for years. Today he finally gets it, and that’s the day the angel shows up.",
+      "There were about 7,200 priests, and they drew lots to see who got to do this. Once you’d done it, you had to let everybody who hadn’t go first, so you pretty much got it once in your life. You could go your whole life and never get picked. Zacharias was old, so he’d probably lost that drawing for years. Today he finally gets it, and that’s the day the angel shows up.",
       {
        "t": [
+        "They burned incense twice a day, morning and afternoon. Before the drawing, a man called out that it was only for priests who’d never done it.",
         "He’s in the room right in front of the veil, and everybody else is outside praying. Dr. Richard Holzapfel says the smoke stood for all of their prayers going up to heaven.",
-        "It’s supposed to be quick, and then he comes out and blesses the people. They’re wondering what’s taking so long, and when he finally walks out, he can’t say a word."
+        "It’s supposed to be quick, and people are wondering what’s taking so long. When he finally walks out, he can’t say a word."
        ],
        "s": [
         [
