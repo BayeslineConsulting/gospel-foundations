@@ -126,4 +126,5 @@ fs.mkdirSync('public/assets',{recursive:true});fs.copyFileSync('assets/site.css'
 fs.writeFileSync('public/index.html',finish(index()));fs.writeFileSync('public/share.html',finish(share()));
 fs.writeFileSync('public/participate.html',finish(participate()));fs.writeFileSync('public/quiz.html',require('./quizlive.js')(LESSONS,quizFor,finalQuiz(),curl));
 LESSONS.forEach((L,i)=>fs.writeFileSync(`public/lesson-${pad(L.n)}.html`,finish(lesson(L,LESSONS[i-1],LESSONS[i+1]))));
+fs.cpSync('cfm-2027','public/2027',{recursive:true}); // Come, Follow Me 2027 class; quiz on phones is play.html
 console.log('built',LESSONS.length+4,'pages');

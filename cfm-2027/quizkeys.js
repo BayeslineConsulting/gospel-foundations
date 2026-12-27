@@ -1,0 +1,2 @@
+// the class quiz service (same one the fall class used); this key is the public one meant for web pages
+var QZ=function(fn,body){return fetch('https://vhbncufczlnqunzissby.supabase.co/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:'sb_publishable_YirfKFUucGoRXQaakxEljQ_0VEmo0qP',Authorization:'Bearer sb_publishable_YirfKFUucGoRXQaakxEljQ_0VEmo0qP','Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){return r.text().then(function(t){var j=t?JSON.parse(t):null;if(!r.ok)throw new Error(j&&j.message||'error');return j})})};

@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Class quiz</title><meta name="robots" content="noindex">
+<style>
+:root{--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--gold:#E3B95B}
+*{box-sizing:border-box;margin:0}html{background:#0D2C4A}body{min-height:100svh;background:linear-gradient(165deg,#164775,#0D2C4A);color:#fff;font:400 19px/1.45 var(--serif);display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 20px 12px;background:#0A2239;font:600 17px/1.3 var(--sans)}header b{font-size:22px;color:var(--gold);font-variant-numeric:tabular-nums}header[hidden]{display:none}
+#n{overflow-wrap:anywhere}main{flex:1;padding:24px 20px calc(32px + env(safe-area-inset-bottom));width:100%;max-width:560px;margin:auto;display:flex;flex-direction:column;justify-content:center;gap:14px}
+h1{font:600 30px/1.15 var(--serif);text-wrap:balance}.q{font:600 25px/1.25 var(--serif);text-wrap:balance}.s{font:500 16px/1.45 var(--sans);color:#C9DDF0;font-variant-numeric:tabular-nums}
+button{font:600 21px/1.3 var(--serif);text-align:left;color:#fff;background:#1F5488;border:2px solid transparent;border-radius:14px;padding:18px;min-height:68px;width:100%;box-shadow:0 2px 4px rgba(5,22,40,.25),0 10px 24px rgba(5,22,40,.22)}button.m{background:var(--gold);color:#13283D;text-align:center;font:600 18px/1.2 var(--sans);min-height:56px}button:disabled{opacity:.5}button.pick,.pick{opacity:1!important;border-color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+label{font:600 16px/1.3 var(--sans)}input{display:block;width:100%;margin-top:8px;font:500 20px/1.3 var(--sans);padding:15px;border-radius:12px;border:2px solid #7FA6CC;background:#fff;color:#13283D}
+.r{font:600 34px/1.1 var(--serif)}.ans{background:#F7F1E1;color:#13283D;border-radius:14px;padding:16px 18px;font:600 21px/1.3 var(--serif)}.sc{font:700 72px/1 var(--sans);color:var(--gold);font-variant-numeric:tabular-nums}
+</style></head><body><header hidden><span id="n"></span><b id="p"></b></header><main id="a" aria-live="polite"><p class="s">One second…</p></main>
+<script src="quizkeys.js"></script><script>
+(function(){
+var A=document.getElementById('a'),H=document.querySelector('header'),P=new URLSearchParams(location.search),day=P.get('d')||'',num=+day.replace(/-/g,''),K='cfmp-'+day,sig='',tm=0,sent=null,T0=0;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function ls(v){try{if(v===undefined)return JSON.parse(localStorage.getItem(K)||'null');localStorage.setItem(K,JSON.stringify(v))}catch(e){if(v)ls.v=v;return ls.v||null}if(v)ls.v=v;return ls.v||null}
+var me=ls();
+function paint(k,h){if(k===sig)return 0;sig=k;A.innerHTML=h;scrollTo(0,0);return 1}
+function later(f,t){clearTimeout(tm);tm=setTimeout(f,t)}
+function find(){QZ('quiz_current',{p_lesson:num}).then(function(c){
+ if(!c){H.hidden=true;paint('wait','<h1>You’re early</h1><p>The quiz hasn’t started yet. Leave this open and it’ll come up by itself.</p>');return later(find,3000)}
+ if(me&&me.code===c&&me.id)return poll();
+ form(c)}).catch(function(){paint('net','<h1>It couldn’t connect</h1><p>Check your internet. It’ll keep trying.</p>');later(find,3000)})}
+function form(c,msg){H.hidden=true;sig='form';A.innerHTML='<h1>What’s your first name?</h1>'+(msg?'<p>'+esc(msg)+'</p>':'')+'<form><label>First name<input maxlength="24" autocomplete="given-name" autocapitalize="words" value="'+esc(me&&me.name||'')+'"></label><button class="m" style="margin-top:16px">Join the quiz</button></form>';
+ A.querySelector('form').onsubmit=function(e){e.preventDefault();var v=A.querySelector('input').value.trim();if(!v)return A.querySelector('input').focus();A.querySelector('button').disabled=true;
+  QZ('quiz_state',{p_code:c}).then(function(x){var used=(x.names||[]).some(function(n){return n.toLowerCase()===v.toLowerCase()});if(used)return form2(c,v);
+   return QZ('quiz_join',{p_code:c,p_name:v}).then(function(id){me={code:c,id:id,name:v,ok:{}};ls(me);sig='';poll()})}).catch(function(){form(c,'That didn’t work. Try it again.')})}}
+function form2(c,v){me={name:v};form(c,'Somebody already has that name. Add your last initial.')}
+function poll(){clearTimeout(tm);QZ('quiz_state',{p_code:me.code,p_player:me.id}).then(draw).catch(function(){}).then(function(){if(me&&me.id)later(poll,1000)})}
+function ord(n){var t=n%100;return n+(t>10&&t<14?'th':['th','st','nd','rd'][n%10]||'th')}
+function draw(x){
+ if(x.state==='missing'||x.state==='closed'||!x.me){me={name:me.name};sig='';clearTimeout(tm);return setTimeout(find,0)}
+ var m=x.me;H.hidden=false;document.getElementById('n').textContent=m.name;document.getElementById('p').textContent=m.score.toLocaleString()+(m.score===1?' point':' points');
+ if(x.state==='lobby')return paint('l','<h1>You’re in, '+esc(m.name)+'</h1><p>Watch the TV. The first question’s coming.</p>');
+ if(x.state==='question'){
+  if(sent!==null&&sent!==x.q_index)sent=null;
+  if(m.answered!=null)return paint('a'+x.q_index,'<p class="r">Got it</p><p>You picked “'+esc(x.options[m.answered])+'.” The answer’s coming.</p>');
+  var t=Math.ceil(x.seconds_left);if(t<=0&&!(x.opens_in>0))return paint('t'+x.q_index,'<p class="r">Time’s up</p><p>The answer’s coming.</p>');
+  if(paint('q'+x.q_index,'<p class="s">Question '+(x.q_index+1)+' of '+x.total+'<span id="t"></span></p><p class="q">'+esc(x.prompt)+'</p>'+x.options.map(function(o,i){return '<button data-i="'+i+'">'+esc(o)+'</button>'}).join('')))
+   A.querySelectorAll('button').forEach(function(b){b.onclick=function(){if(sent===x.q_index)return;sent=x.q_index;A.querySelectorAll('button').forEach(function(z){z.disabled=true});b.classList.add('pick');
+    QZ('quiz_answer',{p_code:me.code,p_player:me.id,p_choice:+b.dataset.i}).then(function(r){if(r&&!r.ok&&r.why==='early')throw 0;poll()}).catch(function(){sent=null;sig='';poll()})}});
+  var wait=x.opens_in>0;A.querySelectorAll('button').forEach(function(b){b.disabled=wait||sent===x.q_index});document.getElementById('t').textContent=wait?'. Read it first':'. '+t+' seconds left';return}
+ if(x.state==='reveal'){me.ok[x.q_index]=m.correct?1:0;ls(me);
+  return paint('r'+x.q_index+m.score,'<p class="r">'+(m.answered==null?'You didn’t get one in':m.correct?'You got it':'Not that one')+'</p>'+(m.correct?'<p class="s">+'+m.points+' points'+(m.bonus?', and '+m.bonus+' of that is for getting '+m.streak+' in a row':'')+'</p>':'')+'<p class="ans">'+esc(x.options[x.answer])+'</p><p>'+esc(x.note)+'</p><p class="s">You’re in '+ord(m.rank)+' place out of '+x.players+'</p>')}
+ if(x.state==='done'){var n=0;for(var k in me.ok)n+=me.ok[k];paint('d','<h1>That’s it, '+esc(m.name)+'</h1><p class="sc">'+m.score.toLocaleString()+'</p><p>You got '+n+' out of '+x.total+' right, and you came in '+ord(m.rank)+' out of '+x.players+'.</p>');me.id&&later(function(){},0)}}
+if(!num)A.innerHTML='<h1>Scan the code on the TV</h1>';else if(me&&me.id&&me.code)poll();else find();
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&me&&me.id)poll()});
+})();
+</script></body></html>
