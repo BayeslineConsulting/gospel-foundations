@@ -1340,8 +1340,8 @@ var LESSONS = [
     "https://scholarsarchive.byu.edu/interpreter/vol48/iss1/10"
    ],
    [
-    "Dr. John Hilton III, “Studying Scripture with The Chosen.” He has one for this week.",
-    "https://johnhiltoniii.com/thechosen/"
+    "Dr. John Hilton III, BYU. Mary and Elisabeth, with clips from The Chosen.",
+    "https://www.youtube.com/watch?v=t9tp1pfzhVU"
    ],
    [
     "followHIM, Dr. Richard Holzapfel. The part on Zacharias starts at 55:27.",
@@ -1356,8 +1356,8 @@ var LESSONS = [
     "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/7?lang=eng&id=p10-p12#p10"
    ],
    [
-    "Standard of Truth, season 1 episode 28, on angels",
-    ""
+    "Standard of Truth, season 1 episode 28. “Every Time A Bell Rings, An Angel Doesn’t Get Their Wings.”",
+    "https://standardoftruth.podbean.com/e/episode-28-every-time-a-bell-rings-an-angel-doesn-t-get-their-wings"
    ]
   ],
   "asks": [
@@ -1418,8 +1418,8 @@ var LESSONS = [
     "https://www.youtube.com/watch?v=4MtyIq5I8KY&t=1353s"
    ],
    [
-    "Standard of Truth, season 1 episode 16, on John 1 and D&C 93",
-    ""
+    "Standard of Truth, season 1 episode 16. “D&C 93 and the Nature of God Part 2.”",
+    "https://standardoftruth.podbean.com/e/episode-16-dc-93-and-the-nature-of-god-part-2"
    ]
   ],
   "steps": [
