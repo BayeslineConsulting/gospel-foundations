@@ -162,9 +162,10 @@ var LESSONS = [
        "The Romans to leave"
       ],
       0,
-      "They never had kids, and by now they were old. But Luke says they’d kept all the commandments that whole time.",
+      "They never had kids, and by now they were old. The angel tells him, “thy prayer is heard,” and that they’re going to have a son.",
       {
        "t": [
+        "Luke says they’d both kept all the commandments that whole time, and they still didn’t have kids.",
         "Dr. Richard Holzapfel wonders if this was an old prayer, one Zacharias quit praying years ago, and God was still answering it. That’s what he thinks. Luke doesn’t say."
        ],
        "s": [
@@ -173,7 +174,7 @@ var LESSONS = [
          "https://www.youtube.com/watch?v=UtqnM7GmWn0&t=3657s"
         ]
        ],
-       "r": "luke/1:6-7"
+       "r": "luke/1:13"
       }
      ],
      [
@@ -1266,7 +1267,8 @@ var LESSONS = [
     "url": "https://www.josephsmithpapers.org/paper-summary/discourse-between-circa-26-june-and-circa-4-august-1839-a-as-reported-by-willard-richards/1",
     "ask": "God told this man to build an ark. Why is he a good one to tell Mary nothing is impossible?",
     "say": [
-     "Joseph Smith taught this in the summer of 1839, and Willard Richards copied it into a little notebook. See if they can find the word Gabriel. It’s at the end of the second line.",
+     "Joseph Smith taught this in the summer of 1839, and Willard Richards copied it into a little notebook later, when he was in England. See if they can find the word Gabriel. It’s at the end of the second line.",
+     "The Bible Dictionary says it too, if somebody asks. Look up Gabriel.",
      "So the one telling Mary nothing’s impossible with God is somebody who’d already seen it. That last part is just us putting the two together."
     ],
     "hear": [
@@ -1274,7 +1276,7 @@ var LESSONS = [
      "“He got asked to do something crazy too.”"
     ],
     "go": "One or two people have answered.",
-    "cl": "Joseph Smith taught this in 1839, and Willard Richards wrote it down in his notebook."
+    "cl": "Joseph Smith taught this in 1839, and Willard Richards copied it into his notebook."
    },
    {
     "t": "light",
@@ -1293,8 +1295,7 @@ var LESSONS = [
     "say": [
      "This is the part to take your time on.",
      "Mary’s verse is the theme in Come, Follow Me this week. Have somebody read it out loud, then show the other one.",
-     "He asked if there was another way first. Then He did it anyway, for us.",
-     "Luke doesn’t say one came from the other. We’re just reading them next to each other."
+     "He asked if there was another way first. Then He did it anyway, for us."
     ],
     "hear": [
      "Let it be quiet for a little bit. Somebody will say something.",
@@ -1423,65 +1424,161 @@ var LESSONS = [
   "steps": [
    {
     "t": "quiz",
-    "m": 4,
+    "m": 5,
     "h": "Story quiz",
     "say": [
-     "Same as last week, nobody needs to have read.",
-     "A couple of these will surprise people."
+     "Nobody needs to have read. The answers tell the story, so read those out loud too.",
+     "From the shepherds on, everybody in here comes looking for Jesus and finds Him. That’s the theme for today, so keep coming back to it.",
+     "If you’re short on time, skip the first one.",
+     "Tell me more has extra on every question."
     ],
     "qs": [
      [
       "Why did Mary and Joseph go to Bethlehem?",
       [
-       "To see family",
-       "To be taxed",
-       "To find a doctor"
+       "To visit Elisabeth",
+       "To get away from Herod",
+       "To be taxed"
       ],
-      1,
-      "Everybody had to go to their own city, and Joseph was from the family of David."
+      2,
+      "Everybody had to go to their own city, and Joseph was from King David’s family. Bethlehem was David’s city.",
+      {
+       "t": [
+        "Bethlehem is only about five miles from Jerusalem, up in the hills."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+        ]
+       ],
+       "r": "luke/2:1-5"
+      }
      ],
      [
       "Where did Mary lay Jesus?",
       [
        "In a cradle",
        "In a manger",
-       "In a borrowed bed"
+       "In a basket"
       ],
       1,
-      "A manger is what animals eat out of. And there’s no innkeeper in the Bible. It just says there wasn’t any room."
+      "A manger is what animals eat out of. And there’s no innkeeper in the Bible. It just says there wasn’t any room for them.",
+      {
+       "t": [
+        "The word for “inn” could mean a place where travelers stopped with their animals, or it could mean the guest room in somebody’s house. People who study this still don’t agree on which one."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+        ]
+       ],
+       "r": "luke/2:7"
+      }
      ],
      [
       "Who does the angel tell first?",
       [
+       "Some shepherds",
        "The priests",
-       "King Herod",
-       "Some shepherds"
+       "King Herod"
       ],
-      2,
-      "They were out working that night."
+      0,
+      "They were outside at night with their sheep. The angel tells them where to look, and they hurry over and find Him.",
+      {
+       "t": [
+        "People looked down on shepherds back then. But King David was a shepherd too, right around there."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+        ]
+       ],
+       "r": "luke/2:8-12"
+      }
      ],
      [
-      "How many wise men were there?",
+      "The Holy Ghost promised a man named Simeon something. What was it?",
+      [
+       "He’d get to be high priest",
+       "He’d see the Savior before he died",
+       "He’d live to be 100"
+      ],
+      1,
+      "Mary and Joseph bring Jesus to the temple when He’s a baby, and the Spirit tells Simeon to go there. He picks Him up and thanks God that he got to see Him.",
+      {
+       "t": [
+        "Mary and Joseph gave two birds as an offering that day. That’s what you brought when you couldn’t afford a lamb."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+        ]
+       ],
+       "r": "luke/2:25-30"
+      }
+     ],
+     [
+      "Then a widow named Anna walks up and sees Him too. Where did she spend all her time?",
+      [
+       "At the market",
+       "With her grandkids",
+       "At the temple"
+      ],
+      2,
+      "She was there praying day and night. As soon as she sees Him, she goes and tells everybody who’d been waiting for Him.",
+      {
+       "t": [
+        "She’d been married seven years when her husband died. Luke calls her a prophetess, and he says she was a widow of about 84 years, so she was really old."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+        ]
+       ],
+       "r": "luke/2:36-38"
+      }
+     ],
+     [
+      "How many wise men came?",
       [
        "It doesn’t say",
        "Two",
        "Three"
       ],
       0,
-      "There were three gifts, so people figured there were three wise men."
+      "Matthew says there were three gifts: gold, frankincense and myrrh. So people figured there were three wise men.",
+      {
+       "t": [
+        "Matthew just says they came from the east. He doesn’t say what country."
+       ],
+       "s": [],
+       "r": "matt/2:1-2"
+      }
      ],
      [
       "Where do the wise men find Jesus?",
       [
-       "In the stable",
+       "In a stable",
        "In a house",
        "In the temple"
       ],
       1,
-      "It’s in Matthew 2:11, and it calls Him a young child. So they probably weren’t there the same night as the shepherds."
+      "Matthew says a house, and he calls Him a young child. So they probably weren’t there the same night as the shepherds.",
+      {
+       "t": [
+        "Herod asks them when the star showed up, and later he goes after every child two and under. So it could’ve been a while."
+       ],
+       "s": [],
+       "r": "matt/2:9-11"
+      }
      ]
     ],
-    "go": "You’ve done all five, or it’s been four minutes."
+    "go": "You’ve done all seven, or it’s been five minutes."
    },
    {
     "t": "map",
@@ -1490,7 +1587,8 @@ var LESSONS = [
     "m": 4,
     "say": [
      "Last week was how he got the job. This week is what he did with it.",
-     "The point is Matthew 2. By the end they’ll see why Herod was so scared of a baby, and what he was willing to do about it.",
+     "The point is Matthew 2. By the end they’ll see why Herod was so scared of a baby.",
+     "The last one is hard. Say it plain and don’t stay on it. Then go to the map, because Jesus got out.",
      "Tell me more is there when somebody wants it."
     ],
     "sc": [
@@ -1592,7 +1690,7 @@ var LESSONS = [
       ],
       "more": [
        "Caesarea took 10 to 12 years to build, and the water came in on a line about 12 miles long.",
-       "He also put up pagan temples, and he hung a golden eagle over the temple gate. A lot of the Jews were not happy about it."
+       "He rebuilt the Jews’ temple, and he put up temples to other gods too."
       ],
       "ms": [
        [
@@ -1613,7 +1711,7 @@ var LESSONS = [
      },
      {
       "y": "The part people were scared of",
-      "x": "He was jealous, and he thought everybody was after his throne. He had his own wife killed, the princess he’d married. Then he had two of their sons killed. Later he had another one of his sons killed, the same year as the babies in Bethlehem.",
+      "x": "He’d do just about anything to keep his throne. He had his own wife killed, the princess he’d married. Then he had their two sons killed. Later he had another one of his sons killed, the same year as the babies in Bethlehem.",
       "cam": [
        34.6,
        31.3,
@@ -1631,7 +1729,8 @@ var LESSONS = [
        ]
       ],
       "more": [
-       "He had ten wives. The one he had killed was Mariamne, and the Bible Dictionary says he loved her. He also hired and fired the high priests so they’d always be on his side."
+       "He had ten wives. The one he had killed was Mariamne, and the Bible Dictionary says he loved her. He was jealous.",
+       "He kept switching out the high priest, too, so the priests would stay on his side."
       ],
       "ms": [
        [
@@ -1647,6 +1746,50 @@ var LESSONS = [
        [
         "Bible Dictionary, “Herod”",
         "https://www.churchofjesuschrist.org/study/scriptures/bd/herod?lang=eng"
+       ]
+      ]
+     },
+     {
+      "y": "The golden eagle",
+      "x": "Herod hung a big golden eagle over the temple gate. Two teachers told their students God’s law didn’t allow it. So when they hear Herod’s dead, the students go up in the middle of the day and chop it down with axes. But he wasn’t dead. He had them killed.",
+      "cam": [
+       35.05,
+       31.62,
+       35.45,
+       31.92
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ],
+       [
+        "Jericho",
+        "r"
+       ]
+      ],
+      "more": [
+       "They got about 40 of them. When Herod asked them why they did it, they said they did it for the law of Moses.",
+       "He was really sick by then. He was lying on a couch when they brought them in."
+      ],
+      "ms": [
+       [
+        "Josephus, Antiquities 17.6.2–4",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Joshua M. Matson, “The History of Judea between the Testaments,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/between-testaments"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.6.2–4",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Joshua M. Matson, “The History of Judea between the Testaments,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/between-testaments"
        ]
       ]
      },
@@ -1723,6 +1866,55 @@ var LESSONS = [
         "https://byustudies.byu.edu/article/herod-the-greats-building-program"
        ]
       ]
+     },
+     {
+      "y": "What Herod did",
+      "x": "God warns the wise men in a dream, so they go home another way. When Herod finds out, he has all the children in Bethlehem two and under killed. But Jesus isn’t there. An angel already told Joseph to take Him and get out, and they left at night.",
+      "cam": [
+       35.05,
+       31.6,
+       35.4,
+       31.83
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ],
+       [
+        "Bethlehem",
+        "t"
+       ],
+       [
+        "Herodium",
+        "r"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Bethlehem",
+         [
+          35.13,
+          31.67
+         ],
+         [
+          35.07,
+          31.62
+         ]
+        ],
+        "n": "The family",
+        "c": 1,
+        "f": 2
+       }
+      ],
+      "r": "matt/2:12-16",
+      "s": [
+       [
+        "Bible Dictionary, “Herod”",
+        "https://www.churchofjesuschrist.org/study/scriptures/bd/herod?lang=eng"
+       ]
+      ]
      }
     ]
    },
@@ -1732,7 +1924,7 @@ var LESSONS = [
     "sub": "Bethlehem, Egypt and back",
     "m": 1,
     "say": [
-     "Let it play. The words on the screen tell the story."
+     "This picks up right where Herod left off. Jesus is safe, and He doesn’t come home until Herod’s dead."
     ],
     "sc": [
      {
@@ -1801,7 +1993,7 @@ var LESSONS = [
      },
      {
       "y": "And then Egypt",
-      "x": "They run to Egypt until Herod dies. Then Joseph hears that Herod’s son Archelaus has Judea now, and he doesn’t want to go back there. So they go north to Nazareth, and that’s where Jesus grows up. Matthew doesn’t say where in Egypt they were.",
+      "x": "The angel tells Joseph to stay in Egypt until Herod dies. When they come back, Herod’s son Archelaus has Judea, and Joseph’s afraid to go there. So they go north to Nazareth, and that’s where Jesus grows up. Matthew doesn’t say where in Egypt they were.",
       "cam": [
        30.2,
        29.6,
@@ -1940,7 +2132,7 @@ var LESSONS = [
       "h": "Before any of that",
       "v": "3-ne/1:8",
       "ask": "Everybody’s telling them it’s too late. How did they keep believing?",
-      "n": "It says they kept watching for it."
+      "n": "It says they kept watching for it. They were looking for Him too, and He came."
      }
     ],
     "hear": [
@@ -1957,7 +2149,7 @@ var LESSONS = [
     "who": "Dr. Brad Wilcox on followHIM, 2023",
     "vid": "4MtyIq5I8KY",
     "say": [
-     "The wise men said they’d seen His star. How did they know what it meant?",
+     "The wise men said they’d seen His star. The Book of Mormon has that star too.",
      "This is Brad Wilcox on the followHIM podcast."
     ],
     "parts": [
@@ -1977,7 +2169,7 @@ var LESSONS = [
    },
    {
     "t": "light",
-    "m": 2,
+    "m": 1,
     "h": "What the wise men were looking for",
     "a": [
      "King James Version",
@@ -1992,7 +2184,7 @@ var LESSONS = [
     "ask": "What’s the difference between looking for a king and looking for the Messiah?",
     "say": [
      "This is a small change Joseph Smith made in Matthew 2:2.",
-     "It means the wise men knew who He was before they ever got there."
+     "The way Joseph Smith has it, they knew who He was before they ever got there."
     ],
     "hear": [
      "“A king just runs the country.”",
@@ -2005,7 +2197,8 @@ var LESSONS = [
     "m": 2,
     "h": "Who believes this?",
     "say": [
-     "Same as last week. Read it, have them raise their hands, then show the answer."
+     "Read it, have them raise their hands, then show the answer.",
+     "Be nice about what other people believe. We agree on the first one."
     ],
     "cols": [
      "Catholics",
@@ -2103,7 +2296,8 @@ var LESSONS = [
      "“It tells you what was happening everywhere else.”",
      "“It has things Jesus said that aren’t in the Bible.”"
     ],
-    "go": "You’ve asked next week’s question. Don’t give them the answer."
+    "go": "You’ve asked next week’s question. Don’t give them the answer.",
+    "do": "This week: read 3 Nephi 1. It’s short."
    }
   ],
   "asks": [
