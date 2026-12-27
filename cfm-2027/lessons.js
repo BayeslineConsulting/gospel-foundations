@@ -99,6 +99,8 @@ var FORMATS = {
   "b": "Good for Paul’s letters"
  }
 };
+// What each Sunday is about. The close of the lesson before it says this, with the chapters.
+var TOPIC = {"2027-01-10": "When Jesus was born, the shepherds and the wise men who came to find Him, and what Herod did about it.", "2027-01-17": "Who Jesus was before He was born, and the first people who followed Him.", "2027-01-24": "John the Baptist, and Jesus getting baptized.", "2027-01-31": "Satan tempts Jesus, and Jesus calls Peter, James and John.", "2027-02-07": "The wedding in Cana, Nicodemus, and the woman at the well.", "2027-02-14": "The first part of the Sermon on the Mount.", "2027-02-21": "The rest of the Sermon on the Mount, with the Lord’s Prayer.", "2027-02-28": "Jesus calms the storm, and a woman washes His feet.", "2027-03-07": "Jairus and his daughter, and Jesus sending out the Twelve.", "2027-03-14": "Jesus says to come to Him and He’ll give us rest.", "2027-04-11": "We’ll catch up on the weeks we missed: the parables, feeding the five thousand, and Peter saying “Thou art the Christ.”", "2027-04-18": "Forgiving people, and the good Samaritan.", "2027-04-25": "Jesus heals a man who was born blind, and He says He’s the good shepherd. He’s also at the feast of the dedication, and that’s Hanukkah.", "2027-05-02": "The prodigal son, and Jesus raising Lazarus.", "2027-05-09": "The rich young man, and the workers who all got paid the same.", "2027-05-16": "Jesus rides into Jerusalem, and people try to trap Him with questions.", "2027-05-23": "The signs of the Second Coming.", "2027-05-30": "The Last Supper, and Jesus washing the Apostles’ feet.", "2027-06-06": "What Jesus taught the Apostles the night before He died.", "2027-06-13": "Gethsemane, and Peter saying he didn’t know Him.", "2027-06-20": "Jesus dies on the cross.", "2027-06-27": "The Resurrection, and the people who saw Him.", "2027-07-04": "Jesus goes up to heaven, and the day of Pentecost.", "2027-07-11": "Stephen gets killed, and Saul sees Jesus on the road to Damascus.", "2027-07-18": "Peter and Cornelius, and the gospel going to the Gentiles.", "2027-07-25": "Paul’s missionary trips.", "2027-08-01": "Paul gets arrested, and the shipwreck.", "2027-08-08": "Faith, works and grace.", "2027-08-15": "Nothing can separate us from the love of God.", "2027-08-22": "The members in Corinth were fighting with each other, and Paul writes to them about it.", "2027-08-29": "Spiritual gifts, and charity.", "2027-09-05": "The Resurrection, and baptism for the dead.", "2027-09-12": "Getting right with God and with each other.", "2027-09-26": "Paul’s thorn in the flesh, and the fruit of the Spirit.", "2027-10-10": "The armor of God, and “I can do all things through Christ.”", "2027-10-17": "The falling away, and the Second Coming.", "2027-10-24": "Paul’s letters to Timothy, Titus and Philemon.", "2027-10-31": "How Jesus knows what we’re going through.", "2027-11-07": "The priesthood, and the people in Hebrews 11 who had faith.", "2027-11-14": "Asking God for wisdom, and doing what we say we believe.", "2027-11-21": "Being ready to say why you believe, and the gospel being preached to the dead.", "2027-11-28": "God is love.", "2027-12-05": "What John saw, and the letters to the seven churches.", "2027-12-12": "The war in heaven, and the angel in Revelation 14.", "2027-12-26": "The end of Revelation, and Christmas."};
 var LESSONS = [
  {
   "date": "2027-01-03",
@@ -106,10 +108,10 @@ var LESSONS = [
   "read": "Matthew 1; Luke 1",
   "title": "Be it unto me according to thy word",
   "f": "stop",
-  "q": "What do you do when God asks for something that looks impossible?",
+  "q": "How do you trust God when something’s really hard?",
   "home": "Luke 1:26–56. It’s Mary’s whole story.",
   "bring": "Nothing. Just the TV and this page on your phone.",
-  "text": "We’re starting the New Testament this week. On Sunday we’re talking about what you do when God asks for something that looks impossible. And I’ll show you who the angel Gabriel is, because most people have never heard it.",
+  "text": "We’re starting the New Testament this week. On Sunday we’re talking about Mary, and how you trust God when something’s really hard. And I’ll show you who the angel Gabriel is, because most people have never heard it.",
   "steps": [
    {
     "t": "quiz",
@@ -494,8 +496,8 @@ var LESSONS = [
       ]
      },
      {
-      "y": "167 BC: the Maccabees",
-      "x": "One of those kings turns the Jews’ temple into a pagan shrine. An old priest named Mattathias and his five sons go hide in the mountains and fight back. And they win. They dedicate the temple again, and that’s where Hanukkah comes from.",
+      "y": "167 BC: the Maccabees and Hanukkah",
+      "x": "One of those kings turns the Jews’ temple into a pagan shrine. An old priest named Mattathias and his five sons, the Maccabees, hide in the mountains and fight back. And they win. They dedicate the temple again, and that’s Hanukkah. The Bible calls it the feast of the dedication.",
       "cam": [
        34.0,
        31.05,
@@ -521,7 +523,7 @@ var LESSONS = [
       "r": "john/10:22-23",
       "more": [
        "The son who took over was Judas, and they called him Maccabaeus, “the hammerer.” The celebration lasted eight days, and they lit the place up, so it was also called the Feast of Lights.",
-       "Jesus was walking in the temple during that feast in John 10."
+       "Jesus was at the temple for it. John 10 says it was winter, and it was the feast of the dedication."
       ],
       "ms": [
        [
@@ -1129,49 +1131,41 @@ var LESSONS = [
    {
     "t": "stop",
     "m": 4,
-    "h": "Stop the story",
-    "say": [
-     "Read the verse and stop there. Let them tell you what the angel does, then read what really happened.",
-     "The angel tells both of them something that can’t happen. Watch what each one does with it.",
-     "Slow down on the third one. That’s the one that matters."
-    ],
+    "h": "Zacharias and Mary",
     "ps": [
      {
-      "h": "Zacharias asks a question",
-      "c": "The angel just told Zacharias he’s going to have a son. He and Elisabeth are really old.",
-      "v": "luke/1:18",
-      "ask": "What does the angel do?",
-      "r": "luke/1:19-20",
-      "n": "He can’t talk until the baby is born."
+      "h": "Zacharias",
+      "x": "The angel tells Zacharias that he and Elisabeth are going to have a son. They’re both old, and he asks, “Whereby shall I know this?” So the angel tells him he won’t be able to talk until the baby’s born.",
+      "r": "luke/1:18-20"
      },
      {
-      "h": "Mary asks a question",
-      "c": "Now the same angel tells Mary she’s going to have a baby, and He’s the Son of God.",
-      "v": "luke/1:34",
-      "ask": "She asks almost the same thing. Does she lose her voice too?",
-      "r": "luke/1:35-37",
-      "n": "No. The angel just answers her."
+      "h": "Mary",
+      "x": "Six months later the same angel tells Mary she’s going to have a baby, and He’s the Son of God. She asks, “How shall this be?” And the angel just tells her how.",
+      "r": "luke/1:34-37"
      },
      {
-      "h": "Mary answers",
-      "c": "Mary’s engaged, and Joseph doesn’t know about any of this yet.",
-      "ask": "What could it cost her to say yes?",
-      "r": "luke/1:38",
-      "n": "Mary says yes, and she still doesn’t know how it’s all going to work out."
+      "h": "What Mary said",
+      "x": "She’s engaged to Joseph, and he doesn’t know about any of this yet. She says yes anyway.",
+      "v": "luke/1:38"
      },
      {
       "h": "What was the difference?",
       "ask": "They both asked how. Why does only Zacharias lose his voice?",
-      "n": "He wanted proof. She believed it and wanted to know how it would happen."
+      "n": "He wanted proof. She believed it and wanted to know how it would happen.",
+      "r": "luke/1:20"
      }
     ],
+    "say": [
+     "Just tell it. There’s nothing to answer until the last screen.",
+     "Slow down on what Mary said. That’s the theme for today.",
+     "Then ask the one question and give them time. The answer’s in verse 20, “because thou believest not my words.”"
+    ],
     "hear": [
-     "“She was younger.” That could be part of it, but Gabriel gives the reason in verse 20.",
-     "“Joseph.” Yes. Matthew 1:19 says he was going to break it off.",
+     "“She was younger.” That could be part of it, but the angel gives the reason in verse 20.",
      "“He should’ve known better.” Probably. He was a priest, and he was standing in the temple.",
      "“So we shouldn’t ask questions?” No, Mary asked one and it was fine."
     ],
-    "go": "You’ve talked about what Mary said in verse 38."
+    "go": "You’ve talked about why it was different for Mary."
    },
    {
     "t": "watch",
@@ -1183,7 +1177,8 @@ var LESSONS = [
     "cl": "The Chosen takes some editorial license. Some of these lines are right out of Luke, and some of them aren’t.",
     "say": [
      "The clip is 47 seconds, from The Chosen. Dr. John Hilton III teaches religion at BYU, and he puts these clips up for teachers.",
-     "In the show, Mary asks how Elisabeth knew. Luke has the answer in verse 41: she was filled with the Holy Ghost. That’s the whole point.",
+     "It stops by itself and the question comes up.",
+     "Mary asks how she knew. Luke 1:41 says Elisabeth was filled with the Holy Ghost. That’s the whole point.",
      "Show them the verses at the end, so they know what’s in the Bible and what the show made up."
     ],
     "parts": [
@@ -1191,48 +1186,46 @@ var LESSONS = [
       "h": "Mary gets to Elisabeth’s house",
       "s": 55,
       "e": 102,
-      "a": "Listen for the question Mary asks her.",
-      "d": "Mary asks, “How did you know?” So how did Elisabeth know?",
+      "d": "Elisabeth knew before Mary told her. When has the Holy Ghost helped you know something?",
       "v": "luke/1:41-44",
       "add": "Mary’s question is from the show. In Luke she doesn’t have to ask. Elisabeth is filled with the Holy Ghost, and she just knows."
      }
     ],
     "hear": [
-     "“The angel told her.” The angel came to Zacharias, not to her. Have them look at verse 41.",
-     "“Her baby jumped.” Yes, and Luke says that’s when she was filled with the Holy Ghost.",
-     "If they get there, ask when they’ve known something that way."
+     "Don’t push for a big story. A small one is great.",
+     "“I just felt like I should call her.” That’s it."
     ],
-    "go": "Somebody says it was the Holy Ghost. If the video doesn’t work, read verses 41 to 44 and ask the same question."
+    "go": "One or two people have shared something. If the video doesn’t work, read verses 41 to 44 and ask the same question."
    },
    {
     "t": "watch",
     "m": 0,
-    "h": "When nothing’s happening yet",
+    "h": "Waiting on an answer",
     "who": "Elder Jeffrey R. Holland, October 2020",
     "vid": "3DVpRFRFKME",
     "say": [
-     "Zacharias and Elisabeth got really old waiting for this. Everybody in the room is waiting on something.",
+     "Everybody in the room is waiting on something, so just play it and let it land.",
+     "He promises that God hears us and answers us. He says it might not be when we want or how we want.",
      "The manual uses this same quote. It’s from [“Waiting on the Lord.”](https://www.churchofjesuschrist.org/study/general-conference/2020/10/57holland?lang=eng)"
     ],
     "parts": [
      {
-      "h": "When you’re the one waiting",
+      "h": "Waiting on an answer",
       "s": 258,
       "e": 295,
-      "a": "Listen for what he promises, and what he doesn’t promise.",
-      "d": "What do you do while you’re waiting?"
+      "d": "What’s helped you when you were waiting on an answer?"
      }
     ],
     "hear": [
-     "He promises that God hears them and answers them. He doesn’t promise it’ll be when we want or how we want.",
-     "“You keep praying.” Verse 6 says Zacharias and Elisabeth were still keeping all the commandments while they waited."
+     "“I kept praying.” Ask what kept them going.",
+     "“I’m still waiting.” Thank them for saying it. You don’t have to fix it."
     ],
     "go": "Two or three people have answered. If the video doesn’t work, read the quote off the talk.",
-    "cl": "Zacharias and Elisabeth got old waiting for this. Elder Holland gave a whole talk about waiting on the Lord."
+    "cl": "Zacharias and Elisabeth got old without ever having a baby. Elder Holland talked about when the answer hasn’t come yet."
    },
    {
     "t": "diff",
-    "m": 1,
+    "m": 2,
     "h": "So who is this angel?",
     "ol": "What other Christians believe",
     "o": "The Catholic Church teaches that angels are spirits who don’t have bodies.",
@@ -1251,10 +1244,18 @@ var LESSONS = [
     "vid": "TGy3dY6Z7ks",
     "s": 454,
     "e": 483,
-    "ask": "What does it tell you about heaven that this angel used to live here?",
+    "ask": "Why does it matter that angels are people who’ve lived here?",
     "say": [
      "Most people have never heard this one, so give them a second.",
-     "Be nice about what other people believe. We agree with them on almost everything in this chapter."
+     "Be nice about what other people believe. We agree with them on almost everything in this chapter.",
+     "Presbyterians are just one Protestant church. They wrote it down the clearest."
+    ],
+    "p": "Presbyterians teach that God made the angels as spirits, and that they never die.",
+    "ps": [
+     [
+      "Westminster Larger Catechism, question 16 (Presbyterian)",
+      "https://ccel.org/creeds/westminster-larger-cat.html"
+     ]
     ]
    },
    {
@@ -1266,17 +1267,16 @@ var LESSONS = [
     "x": "“Then to Noah who is Gabriel, he stands next in authority to Adam in the Priesthood.”",
     "src": "Joseph Smith, summer 1839, copied into Willard Richards’s notebook, page 63",
     "url": "https://www.josephsmithpapers.org/paper-summary/discourse-between-circa-26-june-and-circa-4-august-1839-a-as-reported-by-willard-richards/1",
-    "ask": "God told this man to build an ark. Why is he a good one to tell Mary nothing is impossible?",
+    "ask": "So the angel who told Mary nothing’s impossible with God is the man who built the ark.",
     "say": [
      "Joseph Smith taught this in the summer of 1839, and Willard Richards copied it into a little notebook later, when he was in England. See if they can find the word Gabriel. It’s at the end of the second line.",
      "The Bible Dictionary says it too, if somebody asks. Look up Gabriel.",
-     "So the one telling Mary nothing’s impossible with God is somebody who’d already seen it. That last part is just us putting the two together."
+     "Let the last line sit for a second. Luke doesn’t make that connection. We’re the ones putting the two together."
     ],
     "hear": [
-     "“He knows it’s true.”",
-     "“He got asked to do something crazy too.”"
+     "“I’ve never heard that.” Most people haven’t."
     ],
-    "go": "One or two people have answered.",
+    "go": "They’ve found it.",
     "cl": "Joseph Smith taught this in 1839, and Willard Richards copied it into his notebook."
    },
    {
@@ -1307,28 +1307,28 @@ var LESSONS = [
    },
    {
     "t": "close",
-    "m": 2,
+    "m": 1,
     "h": "Tell a friend",
-    "inv": "A friend tells you what God’s asking them to do is impossible. Tell them about Mary.",
+    "inv": "A friend’s going through something hard and can’t see how it’s going to work out. Tell them about Mary.",
     "v": "luke/1:37",
-    "next": "Next week: people on the other side of the world are about to be killed because Jesus hasn’t been born yet. What happens?",
     "say": [
      "Have somebody answer it out loud, like they’re talking to a friend at work.",
-     "Then ask everybody to pick one thing they’ve been calling impossible, and pray about it every day this week."
+     "Then ask everybody to think of something that’s been hard, and pray about it this week with Mary in mind.",
+     "Tell them what we’re reading next week."
     ],
     "hear": [
      "“Look at Mary.”",
      "“You don’t have to know how it works out before you say yes.”"
     ],
-    "go": "You’ve asked next week’s question. Don’t give them the answer.",
-    "do": "This week: pick one thing you’ve been calling impossible, and pray about it every day."
+    "go": "They know what we’re reading next week.",
+    "do": "This week: think about something that’s been hard for you. Pray about it every day, and think about Mary when you do."
    }
   ],
   "aims": [
    "Mary told God yes, and the night before He died, Jesus said the same kind of thing for us.",
    "The angel who tells Mary nothing’s impossible is Noah, and most people have never heard that.",
    "You can say yes to God before you know how it’s all going to work out.",
-   "Pray every day this week about one thing you’ve been calling impossible."
+   "Think about something that’s been hard, and pray about it every day this week."
   ],
   "more": [
    [
@@ -1374,7 +1374,7 @@ var LESSONS = [
     "Not on everything, but they generally see angels as separate from people. The Catholic catechism calls them purely spiritual creatures."
    ]
   ],
-  "theme": "When God asks for something that looks impossible, we can trust Him like Mary did.",
+  "theme": "When God asks for something hard, we can trust Him like Mary did.",
   "clip": [
    "An Angel Foretells Christ’s Birth to Mary",
    "4:18"
@@ -2088,7 +2088,6 @@ var LESSONS = [
       "h": "On the way to Bethlehem",
       "s": 246,
       "e": 277,
-      "a": "Listen for what the angel told Mary.",
       "d": "When has something God already told you helped you keep going?",
       "v": "luke/1:37",
       "add": "The show made this whole talk up. The part that’s in the Bible is what the angel told Mary."
@@ -2103,45 +2102,46 @@ var LESSONS = [
    {
     "t": "stop",
     "m": 4,
-    "h": "Stop the story",
-    "say": [
-     "Now go to the other side of the world, the day before.",
-     "Five years earlier, Samuel the Lamanite told the Nephites there’d be a night when it didn’t get dark, and that’s how they’d know Jesus was about to be born.",
-     "It hasn’t happened yet, and people are saying it’s too late."
-    ],
+    "h": "The day before",
     "ps": [
      {
+      "h": "The other side of the world",
+      "x": "This is in the Book of Mormon. Five years earlier a prophet named Samuel said there’d be a night when it didn’t get dark, and that’s how they’d know Jesus was about to be born.",
+      "r": "hel/14:2-4"
+     },
+     {
       "h": "They set a day",
-      "v": "3-ne/1:9",
-      "ask": "What does Nephi do?",
-      "r": "3-ne/1:11-12",
-      "n": "He prays all day, and then he hears a voice."
+      "x": "It hadn’t happened yet, and people were saying it was too late. So the ones who didn’t believe it picked a day. If the sign didn’t come by then, they were going to kill everybody who did.",
+      "r": "3-ne/1:5-9"
      },
      {
-      "h": "The voice",
-      "ask": "Whose voice is it?",
-      "r": "3-ne/1:13",
-      "n": "It’s Jesus, and He says He’ll be born tomorrow."
+      "h": "Nephi prays",
+      "x": "Nephi prays for them all day. Then he hears a voice, and it’s Jesus.",
+      "v": "3-ne/1:13"
      },
      {
-      "h": "The sun goes down",
-      "ask": "Does the sign come?",
-      "r": "3-ne/1:15-16",
-      "n": "It doesn’t get dark, and nobody gets killed."
+      "h": "That night",
+      "x": "The sun goes down and it doesn’t get dark. It’s as light as the middle of the day. And the next day Jesus is born.",
+      "r": "3-ne/1:15-19"
      },
      {
       "h": "Before any of that",
-      "v": "3-ne/1:8",
-      "ask": "Everybody’s telling them it’s too late. How did they keep believing?",
-      "n": "It says they kept watching for it. They were looking for Him too, and He came."
+      "ask": "Everybody told them it was too late. How did they keep believing?",
+      "n": "It says they kept watching for it. They were looking for Him, and He came.",
+      "r": "3-ne/1:8"
      }
     ],
-    "hear": [
-     "“He prayed.” Yes, all day.",
-     "“It’s God.” Have them read “on the morrow come I into the world” again and ask who’s being born.",
-     "“They kept watching for it.” That’s verse 8."
+    "say": [
+     "Just tell it. There’s nothing to answer until the last screen.",
+     "Slow down on verse 13. That’s Jesus talking, the day before He was born.",
+     "Then ask the one question and give them time."
     ],
-    "go": "A couple of people have answered the last question."
+    "hear": [
+     "“They remembered what the prophets said.” Yes, and Samuel told them exactly what to look for.",
+     "“They kept watching.” That’s verse 8.",
+     "If somebody says how they’ve done it themselves, let them talk."
+    ],
+    "go": "A couple of people have answered."
    },
    {
     "t": "watch",
@@ -2158,15 +2158,15 @@ var LESSONS = [
       "h": "The star",
       "s": 1581,
       "e": 1614,
-      "a": "Where does he say the star was prophesied?",
-      "d": "The wise men saw it, and so did the people in the Book of Mormon. What does that tell you about who Jesus came for?"
+      "d": "Why would God give a sign to people on both sides of the world?"
      }
     ],
     "hear": [
-     "“The Book of Mormon.” It’s in Helaman 14:5.",
+     "If they ask where it is, Samuel says it in Helaman 14:5.",
      "“Isn’t there one in Numbers?” There’s a verse, Numbers 24:17, about a star coming out of Jacob, and a lot of Christians use it. He brings it up right before this clip."
     ],
-    "go": "Somebody says Samuel or Helaman. If the video doesn’t work, just read Helaman 14:5."
+    "go": "A couple of people have answered. If the video doesn’t work, just read Helaman 14:5.",
+    "cl": "The wise men saw a star. So did the people in the Book of Mormon."
    },
    {
     "t": "light",
@@ -2194,68 +2194,40 @@ var LESSONS = [
     "go": "Somebody gets to the idea that they knew who He was."
    },
    {
-    "t": "who",
+    "t": "diff",
     "m": 2,
-    "h": "Who believes this?",
-    "say": [
-     "Read it, have them raise their hands, then show the answer.",
-     "Be nice about what other people believe. We agree on the first one."
-    ],
-    "cols": [
-     "Catholics",
-     "Most Protestants",
-     "Us"
-    ],
-    "items": [
+    "h": "Does God still have more to say?",
+    "o": "The Catholic Church teaches that there won’t be any new public revelation before Jesus comes back.",
+    "os": [
      [
-      "Jesus was alive before He was born.",
-      [
-       1,
-       1,
-       1
-      ],
-      "John talks about it in the very first verse of his book.",
-      "john/1:1"
-     ],
-     [
-      "We know what He said the day before He was born.",
-      [
-       0,
-       0,
-       1
-      ],
-      "It’s what He said to Nephi.",
-      "3-ne/1:13",
-      {
-       "x": "It is a companion scripture to the Holy Bible.",
-       "who": "President Russell M. Nelson",
-       "tk": "“The Book of Mormon: What Would Your Life Be Like without It?” October 2017",
-       "url": "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng",
-       "os": [
-        [
-         "Westminster Confession, chapter 1 (Presbyterian)",
-         "https://www.opc.org/wcf.html"
-        ]
-       ],
-       "vid": "Iz0jiuMN97E",
-       "s": 117
-      }
-     ],
-     [
-      "People in the Americas saw a new star too.",
-      [
-       0,
-       0,
-       1
-      ],
-      "It’s only one verse, so it’s easy to miss.",
-      "3-ne/1:21"
+      "Catechism of the Catholic Church, 66",
+      "https://www.usccb.org/sites/default/files/flipbooks/catechism/25/index.html"
      ]
     ],
-    "hear": [
-     "“So He was talking and then He was a baby?” Yes. Let them talk about that one for a minute."
+    "p": "Presbyterians teach that nothing ever gets added to the Bible.",
+    "ps": [
+     [
+      "Westminster Confession, chapter 1 (Presbyterian)",
+      "https://www.opc.org/wcf.html"
+     ]
     ],
-    "go": "They’ve seen all three."
+    "u": "God talked to people in other places too, and He had them write it down. That’s how we know what Jesus said the day before He was born.",
+    "v": "2-ne/29:12",
+    "x": "It is a companion scripture to the Holy Bible.",
+    "who": "President Russell M. Nelson",
+    "tk": "“The Book of Mormon: What Would Your Life Be Like without It?” October 2017",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng",
+    "ask": "What does the Book of Mormon tell us about Jesus that we wouldn’t know without it?",
+    "say": [
+     "Be nice about what other people believe. They love the Bible, and so do we.",
+     "Presbyterians are just one Protestant church. They wrote it down the clearest.",
+     "President Nelson said this to a tribal king in Ghana in 1986. The king knew his Bible really well, but he didn’t know Jesus had come to the Americas."
+    ],
+    "hear": [
+     "“That He came here after He was resurrected.” Yes, 3 Nephi 11.",
+     "“That He knew when He was going to be born.” That’s today."
+    ],
+    "go": "A couple of people have answered."
    },
    {
     "t": "light",
@@ -2270,7 +2242,7 @@ var LESSONS = [
      "That same Jesus is telling Nephi to be of good cheer."
     ],
     "v": "luke/2:10-11",
-    "ask": "What does it tell you about Jesus that He did this the day before He was born?",
+    "ask": "What does this tell you about Jesus?",
     "say": [
      "Every Christian loves the story in Luke 2, and we do too.",
      "We also know He was answering somebody’s prayer right before it happened."
@@ -2288,16 +2260,16 @@ var LESSONS = [
     "h": "Tell a friend",
     "inv": "A friend says, “The Bible already has the Christmas story. Why do you need another book?” Tell them what happened to Nephi.",
     "v": "hel/14:5",
-    "next": "Next week: where was Jesus before He was born, and where were you?",
     "say": [
      "Have somebody answer it out loud.",
-     "Ask everybody to read 3 Nephi 1 this week. It’s short."
+     "Ask everybody to read 3 Nephi 1 this week. It’s short.",
+     "Tell them what we’re reading next week."
     ],
     "hear": [
      "“It tells you what was happening everywhere else.”",
      "“It has things Jesus said that aren’t in the Bible.”"
     ],
-    "go": "You’ve asked next week’s question. Don’t give them the answer.",
+    "go": "They know what we’re reading next week.",
     "do": "This week: read 3 Nephi 1. It’s short."
    }
   ],
@@ -2591,7 +2563,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Invite one person to something this week, the way Philip did.",
     "v": "john/1:46",
-    "next": "Next week we’re drawing, so somebody’s going to have to draw a snake.",
     "say": [
      "Philip didn’t argue with him.",
      "He just said “Come and see.”"
@@ -2928,7 +2899,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Pick one thing you want to change, and start before Wednesday.",
     "v": "luke/3:5-6",
-    "next": "Next week: how does Jesus answer Satan?",
     "say": [
      "Have them pick something small enough that they’ll really do it."
     ]
@@ -3267,7 +3237,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Memorize one verse you can think of when you’re tempted.",
     "v": "luke/4:4",
-    "next": "Next week, two people get to ask Jesus anything they want.",
     "say": [
      "Give them a minute to actually pick one.",
      "Luke 4:4 works if they can’t think of any."
@@ -3591,7 +3560,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "If you could ask Jesus one question in private, what would it be? Go ask Him.",
     "v": "john/3:16-17",
-    "next": "Next Sunday is Valentine’s Day, and we’re reading “love your enemies.”",
     "say": [
      "This one’s just for them.",
      "Nobody has to share."
@@ -3912,7 +3880,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Pray for somebody you don’t like, by name, every day this week.",
     "v": "matt/5:44-45",
-    "next": "Next week we finish the Sermon on the Mount.",
     "say": [
      "Tell them it doesn’t have to be a big enemy.",
      "It can just be somebody who bugs them."
@@ -4136,7 +4103,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Pick one of our words and put it where you’ll see it every morning.",
     "v": "matt/7:7-8",
-    "next": "Next week you’re on a jury.",
     "say": [
      "Have somebody read the verse before the prayer."
     ]
@@ -4509,7 +4475,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Learn the name of somebody you’ve never really talked to.",
     "v": "luke/7:47-48",
-    "next": "Next week a dad is trying to save his daughter, and Jesus stops to help somebody else.",
     "say": [
      "It could be somebody in the ward, or at work, or at school."
     ]
@@ -4850,7 +4815,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "When somebody interrupts you this week, stop and help them.",
     "v": "mark/5:36",
-    "next": "Next week we’re going to talk about what’s stressing you out.",
     "say": [
      "See if anybody has a story about this happening to them."
     ]
@@ -5081,7 +5045,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Pick one thing that’s weighing on you. Pray about it, and tell one person.",
     "v": "matt/11:28",
-    "next": "We don’t have class for three weeks because of stake conference, Easter and general conference. We’re back April 11.",
     "say": [
      "Let whoever has the backpack take it off now."
     ]
@@ -5445,7 +5408,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Write down your own answer. Who do you say Jesus is?",
     "v": "matt/16:15-16",
-    "next": "Next week: the good Samaritan, and the two guys who walked past.",
     "say": [
      "If there’s time, have them write it on their phones right now."
     ]
@@ -5796,7 +5758,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Give something away this week and don’t tell anybody.",
     "v": "2-cor/9:7",
-    "next": "No class next week because of general conference. We’re back October 10.",
     "say": [
      "Remind them the second half is the hard part."
     ]
@@ -6159,7 +6120,6 @@ var LESSONS = [
     "h": "This week",
     "inv": "Write somebody a real letter this week, and don’t ask them for anything.",
     "v": "philip/4:4-7",
-    "next": "Next week: what Paul said had to happen before Jesus comes back.",
     "say": [
      "An actual letter, on paper, with a stamp."
     ]
