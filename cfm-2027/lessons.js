@@ -1167,6 +1167,36 @@ var LESSONS = [
    {
     "t": "watch",
     "m": 2,
+    "h": "Mary gets to Elisabeth’s house",
+    "who": "The Chosen, from Dr. John Hilton III, BYU",
+    "vid": "t9tp1pfzhVU",
+    "cl": "Mary went a long way to get here. This is a TV show, so some of these lines are right out of Luke and some of them aren’t.",
+    "say": [
+     "The clip is 47 seconds, from The Chosen. Dr. John Hilton III teaches religion at BYU, and he puts these clips up for teachers.",
+     "In the show, Mary asks how Elisabeth knew. Luke has the answer in verse 41: she was filled with the Holy Ghost. That’s the whole point.",
+     "Show them the verses at the end, so they know what’s in the Bible and what the show made up."
+    ],
+    "parts": [
+     {
+      "h": "Mary gets to Elisabeth’s house",
+      "s": 55,
+      "e": 102,
+      "a": "Listen for the question Mary asks her.",
+      "d": "Mary asks, “How did you know?” So how did Elisabeth know?",
+      "v": "luke/1:41-44",
+      "add": "Mary’s question is from the show. In Luke she doesn’t have to ask. Elisabeth is filled with the Holy Ghost, and she just knows."
+     }
+    ],
+    "hear": [
+     "“The angel told her.” The angel came to Zacharias, not to her. Have them look at verse 41.",
+     "“Her baby jumped.” Yes, and Luke says that’s when she was filled with the Holy Ghost.",
+     "If they get there, ask when they’ve known something that way."
+    ],
+    "go": "Somebody says it was the Holy Ghost. If the video doesn’t work, read verses 41 to 44 and ask the same question."
+   },
+   {
+    "t": "watch",
+    "m": 0,
     "h": "When nothing’s happening yet",
     "who": "Elder Jeffrey R. Holland, October 2020",
     "vid": "3DVpRFRFKME",
@@ -1298,6 +1328,10 @@ var LESSONS = [
    [
     "“Tamid: Zacharias and the Second Temple,” Lisle G. Brown, Interpreter, 2021. This is where the once in a lifetime part comes from.",
     "https://scholarsarchive.byu.edu/interpreter/vol48/iss1/10"
+   ],
+   [
+    "Dr. John Hilton III, “Studying Scripture with The Chosen.” He has one for this week.",
+    "https://johnhiltoniii.com/thechosen/"
    ],
    [
     "followHIM, Dr. Richard Holzapfel. The part on Zacharias starts at 55:27.",
@@ -1840,6 +1874,34 @@ var LESSONS = [
       "r": "matt/2:13-23"
      }
     ]
+   },
+   {
+    "t": "watch",
+    "m": 0,
+    "h": "On the way to Bethlehem",
+    "who": "The Chosen",
+    "vid": "ND6Uk2U_SIQ",
+    "cl": "Go back to that trip to Bethlehem for a minute. The Bible doesn’t tell us anything they said to each other on the way.",
+    "say": [
+     "This one’s 31 seconds, off The Chosen’s own YouTube page.",
+     "It goes back to last week, when the angel told Mary nothing is impossible with God."
+    ],
+    "parts": [
+     {
+      "h": "On the way to Bethlehem",
+      "s": 246,
+      "e": 277,
+      "a": "What do you think they talked about? Then watch what the show came up with.",
+      "d": "If you were Joseph, what would you need to hear right then?",
+      "v": "luke/1:37",
+      "add": "The show made this whole talk up. The part that’s in the Bible is what the angel told Mary."
+     }
+    ],
+    "hear": [
+     "“That it was really going to be okay.”",
+     "“That she believed him.”"
+    ],
+    "go": "A couple of people have answered. Skip it if you’re running behind."
    },
    {
     "t": "stop",
