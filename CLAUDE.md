@@ -4,7 +4,9 @@ A static site for a Sunday School class (Latter-day Saints, ages 17 to 25) taugh
 Brandon Huston and Richard LeDuc. Since December 29, 2026 the home page is Come, Follow Me 2027, and
 everything for it is in `cfm-2027/` (index.html, lessons.js, verses.js, play.html for phones), copied to the
 top of the site by build.js. The fall 2026 lessons described below are still up, starting at fall.html.
-Old /2027 links redirect to the home page. Richard does not write code. He works from an iPhone and projects the lesson on a TV.
+Old /2027 links redirect to the home page.
+Richard wants unfinished lessons closed and the site out of search: build.js has a READY list of the dates that open
+(add a date when he says that lesson is ready; previews show all), and vercel.json sends noindex on every page. Richard does not write code. He works from an iPhone and projects the lesson on a TV.
 
 ## How it fits together
 `node build.js` writes `public/` (never commit it). Vercel runs the same command on every push.

@@ -130,4 +130,11 @@ LESSONS.forEach((L,i)=>fs.writeFileSync(`public/lesson-${pad(L.n)}.html`,finish(
 for(const f of fs.readdirSync('public').filter(f=>f.endsWith('.html')).map(f=>'public/'+f).concat('public/assets/quiz-live.js')){
   const t=fs.readFileSync(f,'utf8');fs.writeFileSync(f,t.replace(/href="index\.html/g,'href="fall.html'))}
 fs.cpSync('cfm-2027','public',{recursive:true}); // Come, Follow Me 2027 is the home page; its quiz on phones is play.html
+// Only these 2027 lessons open on the live site. The rest show on the schedule as coming soon, and their text is left out.
+// Previews (any branch but main) show everything. When a lesson is ready, add its date here.
+const READY=['2027-01-03','2027-01-10'];
+if(process.env.VERCEL_ENV!=='preview'&&!process.env.ALL){const f='cfm-2027/lessons.js',t=fs.readFileSync(f,'utf8'),c=new Function(t+';return {LESSONS,REST}')();
+  const L=c.LESSONS.map(l=>READY.includes(l.date)?l:{date:l.date,ch:l.ch,read:l.read,title:l.title,soon:1}).concat(c.REST.map(r=>({date:r[0],ch:r[1],read:r[2],title:r[3],soon:1})));
+  if(L.filter(l=>!l.soon).length!==READY.length)throw new Error('READY has a date with no full lesson');
+  fs.writeFileSync('public/lessons.js',t.slice(0,t.indexOf('var LESSONS'))+'var LESSONS = '+JSON.stringify(L)+';\nvar REST = [];\n')}
 console.log('built',LESSONS.length+4,'pages');
