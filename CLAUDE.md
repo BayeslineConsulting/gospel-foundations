@@ -42,3 +42,6 @@ and phones locked up whenever someone tapped during the get-ready countdown.
 2. If the quiz changed, play a full game with one TV and two phones.
 3. Push to a branch, send Richard the preview, and wait for him to say "go live" before touching main.
 4. After main: check the Vercel deployment is Ready, then load the live page.
+
+## Every push
+`node scripts/site-check.mjs` must come back clean. It checks the safety items and the "looks AI-made" signs a computer can see. Never loosen it to pass; mark a true exception with `site-check ok: reason` on the line.
