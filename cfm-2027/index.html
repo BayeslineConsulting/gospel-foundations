@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Come, Follow Me 2027</title>
 <meta name="claude:search" content="A year of 25-minute Sunday School lessons on the New Testament for a young adult class, following Come, Follow Me 2027. Pick a Sunday to see its plan, then present it on a TV one step at a time with a timer. Includes class activities such as four locks, a group text, a jury, and a Beatitudes draft.">
+<meta name="description" content="Come, Follow Me 2027 for our Sunday School class. The New Testament, 25 minutes at a time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gospel-foundations.com/">
+<meta property="og:image" content="https://www.gospel-foundations.com/galilee.jpg">
 <meta property="og:title" content="Come, Follow Me 2027">
 <meta property="og:description" content="The New Testament, 25 minutes at a time.">
 <style>
@@ -84,7 +88,7 @@ footer{padding:36px 0 60px;font:400 15px/1.6 var(--sans);color:var(--soft)}
     <p class="who">Taught by Gage Cherry, Brandon Huston and Richard LeDuc</p>
   </div></header>
   <main class="wrap" id="sundays"></main>
-  <footer class="wrap"><p id="askbox" hidden><a href="participate.html">Ask a question without your name on it</a></p>Built on <a href="https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027?lang=eng">Come, Follow Me, For Home and Church: New Testament 2027</a>. Made by your teachers, not an official Church site.</footer>
+  <footer class="wrap"><p id="askbox" hidden><a href="participate.html">Ask a question without your name on it</a></p><a href="fall.html">Lessons from fall 2026</a><br>Built on <a href="https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027?lang=eng">Come, Follow Me, For Home and Church: New Testament 2027</a>. Made by your teachers, not an official Church site.</footer>
 </div>
 
 <style>
@@ -273,7 +277,7 @@ const DET={
  stop:s=>li(s.ps.map(p=>'<b>'+T(p.h)+(/[?.!]$/.test(p.h)?'':'.')+'</b> '+(p.ask?'Ask: '+T(p.ask)+' <b>Then:</b> '+T(p.n):T(p.x))+R(p.v||p.r))),
  who:s=>li(s.items.map(i=>T(i[0])+' <b>'+(i[1].every(x=>x)?'Everybody':s.cols.filter((c,k)=>i[1][k]).join(' and '))+'.</b> '+T(i[2])+R(i[3])+(i[4]?'<div class="nug">'+srcs(i[4].os)+said(i[4])+'</div>':''))),
  silence:s=>li([R(s.v)]),close:s=>li([T(s.inv),R(s.v)].concat(s.do?[T(s.do)]:[],s.next?[T(s.next)]:[]))+(PL?nextUp(PL):'')};
-const top2=(l,note)=>'<header class="hero"><div class="wrap"><div class="top"><a href="#sundays">All Sundays</a>'+(note?'<nav><a href="#'+slug(l.date)+'">Class page</a></nav>':'<nav><a href="'+man(l.ch)+'" target="_blank" rel="noopener">Come, Follow Me</a></nav>')+'</div><div class="jump" data-jump></div>';
+const top2=(l,note)=>'<header class="hero"><div class="wrap"><div class="top"><a href="#sundays">All Sundays</a>'+(note?'<nav><a href="#'+slug(l.date)+'">Class page</a></nav>':'<nav><a href="'+man(l.ch)+'" target="_blank" rel="noopener">Manual</a></nav>')+'</div><div class="jump" data-jump></div>';
 /* what the class sees: the question, the maps, something to read. No teacher notes. */
 function cls(l){const maps=l.steps?l.steps.filter(s=>s.t==='map'):l.map||[],cl=l.steps&&l.steps[l.steps.length-1];
  $('plan').innerHTML=top2(l)+'<p class="when">'+fmt(l.date,{weekday:'long',month:'long',day:'numeric'})+'</p><h1>'+T(l.title)+'</h1><p class="rd">'+T(l.read)+'</p><p class="q">'+T(l.q)+'</p>'+(l.steps||l.nug?'<div class="go"><button class="btn" data-present="'+slug(l.date)+'">Start class</button></div>':'')+'</div></header><main class="wrap">'
