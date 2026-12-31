@@ -2292,122 +2292,614 @@ var LESSONS = [
  {
   "date": "2027-01-17",
   "ch": "03",
-  "home": "The titles of Christ in John 1, and what it means to be given “power to become” in verse 12.",
+  "home": "The names people call Jesus in John 1, and what verse 12 says you can become.",
   "read": "John 1",
   "title": "We have found the Messiah",
-  "f": "speed",
+  "f": "stop",
   "q": "How do people really come to know Jesus?",
-  "clip": [
-   "Inviting Others to “Come and See”",
-   "1:17"
-  ],
-  "bring": "Move the chairs into two rows facing each other if there’s room.",
-  "text": "We’re doing John 1 on Sunday. It’s short if you want to read it. You’ll get to talk to some people you don’t know yet.",
+  "bring": "Nothing. Just the TV and this page on your phone.",
+  "text": "On Sunday we’re doing John 1. A guy hears that the Messiah is from Nazareth, and he pretty much laughs at it. Come see what changes his mind.",
   "steps": [
    {
-    "t": "poll",
-    "m": 2,
-    "h": "Who got you here?",
-    "opts": [
-     "My parents",
-     "A friend",
-     "A missionary",
-     "I got myself here"
-    ],
+    "t": "quiz",
+    "m": 5,
+    "h": "Story quiz",
     "say": [
-     "I mean how you got to church, not how you got to class.",
-     "Most people are going to say a person, and that’s what happens all through John 1."
-    ]
-   },
-   {
-    "t": "verse",
-    "m": 4,
-    "h": "Before Bethlehem",
-    "v": "john/1:1-5",
-    "ask": "Matthew starts with a family tree. Luke starts with a priest. Why does John start here?",
-    "say": [
-     "Have somebody read it slowly.",
-     "John goes all the way back to before there was a world, and then in verse 14 he says the Word was made flesh, which is Jesus being born.",
-     "Give them a minute to think before you say anything."
+     "Nobody needs to have read. The answers tell the story, so read those out loud too.",
+     "This is the first half of John 1, up to when people start following Jesus. The story after the maps picks it up from there.",
+     "If you’re short on time, skip the second one.",
+     "Tell me more has extra on every question."
     ],
-    "pic": [
-     "p66.jpg",
-     "A stack of old papyrus pages with Greek writing",
-     "This is one of the oldest copies of John we have, and the page on top is chapter 1.",
-     "Papyrus 66, Bodmer Lab, Geneva. Public domain",
-     "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg"
-    ]
-   },
-   {
-    "t": "diff",
-    "m": 3,
-    "say": [
-     "Most Christians would agree with us about Jesus here.",
-     "If we were there too, then we already knew Him before we got here."
-    ],
-    "h": "Did you exist before you were born?",
-    "o": "The Catholic Catechism says God creates each person’s soul directly, and it doesn’t come from your parents. The Bible says Jesus was there in the beginning, and other Christians agree with us on that.",
-    "ol": "What other Christians believe",
-    "os": [
+    "go": "You’ve done all seven, or it’s been five minutes.",
+    "qs": [
      [
-      "Catechism of the Catholic Church, 366",
-      "http://www.scborromeo.org/ccc/para/366.htm"
+      "Matthew starts his book with Jesus’s family tree. Where does John start?",
+      [
+       "With Mary and Joseph",
+       "With the wise men",
+       "Before the world was made"
+      ],
+      2,
+      "“In the beginning was the Word.” The Word is Jesus. John wants you to know who He was before He was ever a baby.",
+      {
+       "t": [
+        "Down in verse 14 it says, “The Word was made flesh, and dwelt among us.” That’s Jesus being born.",
+        "“Dwelt” is the same word they’d use for putting up a tent. So it’s like He came and camped with us."
+       ],
+       "s": [
+        [
+         "“God Incarnate: The Word Made Flesh,” BYU Religious Studies Center",
+         "https://rsc.byu.edu/thou-art-christ-son-living-god/god-incarnate-word-made-flesh"
+        ]
+       ],
+       "r": "john/1:1-2"
+      }
+     ],
+     [
+      "What does John say Jesus made?",
+      [
+       "Everything",
+       "Just the people",
+       "Just the sun and the stars"
+      ],
+      0,
+      "All of it. Then He came here, and John says “the world knew him not.”",
+      {
+       "t": [
+        "Moses saw this too. God told him He’d made worlds without number, and that He made them by His Son."
+       ],
+       "s": [
+        [
+         "Moses 1:33",
+         "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=eng&id=p33#p33"
+        ]
+       ],
+       "r": "john/1:3"
+      }
+     ],
+     [
+      "A lot of people didn’t want Him. What does John say He gave to the ones who did?",
+      [
+       "A long life",
+       "A place at the temple",
+       "Power to become the sons of God"
+      ],
+      2,
+      "That’s sons and daughters. John says it’s for “as many as received him,” so anybody can have it.",
+      {
+       "t": [
+        "Jesus said the same thing to a preacher named James Covel in 1831. “To as many as received me, gave I power to become my sons.”"
+       ],
+       "s": [
+        [
+         "Doctrine and Covenants 39:4",
+         "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/39?lang=eng&id=p4#p4"
+        ]
+       ],
+       "r": "john/1:12"
+      }
+     ],
+     [
+      "John the Baptist has big crowds coming. The priests in Jerusalem send some people down there. What’s the first thing they ask him?",
+      [
+       "Who gave you permission?",
+       "Who are you?",
+       "How many people have you baptized?"
+      ],
+      1,
+      "They wanted to know if he was the Messiah. He told them no, he wasn’t.",
+      {
+       "t": [
+        "They ask if he’s Elias, and he says no. They ask if he’s “that prophet,” and he says no. So they finally say, “What sayest thou of thyself?”",
+        "He says he’s the voice Isaiah wrote about, telling people to get ready for the Lord."
+       ],
+       "s": [],
+       "r": "john/1:19-23"
+      }
+     ],
+     [
+      "The next day John sees Jesus walking up. What does he call Him?",
+      [
+       "The King of Israel",
+       "The good shepherd",
+       "The Lamb of God"
+      ],
+      2,
+      "For a long time they’d been giving lambs to God as an offering. John is saying this is the one it was all about.",
+      {
+       "t": [
+        "Elder Holland said it goes all the way back to Adam and Eve. They offered a lamb, the first one born in the flock, with nothing wrong with it."
+       ],
+       "s": [
+        [
+         "Elder Jeffrey R. Holland, “Behold the Lamb of God,” April 2019",
+         "https://www.churchofjesuschrist.org/study/general-conference/2019/04/28holland?lang=eng"
+        ]
+       ],
+       "r": "john/1:29"
+      }
+     ],
+     [
+      "How did John know for sure it was Him?",
+      [
+       "He heard Him teach",
+       "The Spirit came down on Him like a dove",
+       "His mother told him"
+      ],
+      1,
+      "God had already told John to watch for that. He saw it, and he told people, “This is the Son of God.”",
+      {
+       "t": [
+        "Their moms were family. Luke calls Elisabeth Mary’s cousin. But John says he didn’t know Jesus was the one until he saw the sign."
+       ],
+       "s": [],
+       "r": "john/1:32-34"
+      }
+     ],
+     [
+      "Then Jesus meets a fisherman named Simon and gives him a new name, Cephas. What does it mean?",
+      [
+       "A stone",
+       "A friend",
+       "A leader"
+      ],
+      0,
+      "We say it the Greek way, and that’s Peter. So Jesus named him Rock the day they met.",
+      {
+       "t": [
+        "Joseph Smith’s translation adds something. It says Cephas means “a seer, or a stone.”"
+       ],
+       "s": [
+        [
+         "“Peter, Stones, and Seers,” BYU Religious Studies Center",
+         "https://rsc.byu.edu/ministry-peter-chief-apostle/peter-stones-seers"
+        ]
+       ],
+       "r": "john/1:42"
+      }
      ]
-    ],
-    "u": "You were there too. You lived with God as His spirit son or daughter before you came here.",
-    "v": "dc/93:21-23",
-    "x": "spirit sons and daughters knew and worshipped God as their Eternal Father",
-    "who": "The First Presidency and the Twelve",
-    "tk": "“The Family: A Proclamation to the World,” 1995",
-    "url": "https://www.churchofjesuschrist.org/study/scriptures/the-family-a-proclamation-to-the-world/the-family-a-proclamation-to-the-world?lang=eng",
-    "ask": "What does it change if you knew Jesus before you were born?"
+    ]
    },
    {
     "t": "map",
     "h": "Fun with History",
-    "sub": "What was Galilee like?",
-    "m": 1,
+    "sub": "What were they waiting for?",
+    "m": 4,
     "say": [
-     "Nathanael makes a joke about Nazareth, so this helps."
+     "Last week was Herod. This week is what happened when he died.",
+     "The point is the last one. Everybody was looking for a king, and then Jesus walks up and John calls Him a lamb.",
+     "The one with the crosses is hard. Say it plain and keep going.",
+     "Tell me more is there when somebody wants it."
     ],
     "sc": [
      {
-      "y": "Galilee",
-      "x": "Galilee was only about 60 miles by 30, but it was full of people. It had good farms, and the lake had so many fish they shipped them out. The big roads went right by, so even a little place like Nazareth heard what was going on in the world.",
+      "y": "Herod dies",
+      "x": "Last week we left off with Herod. When he dies, his sons go to Rome to see who gets to take over. While they’re gone, the whole country blows up.",
       "cam": [
-       34.7,
-       32.35,
-       36.0,
-       33.35
+       10,
+       28.5,
+       38.5,
+       43.5
       ],
       "pin": [
+       [
+        "Rome",
+        "l"
+       ],
+       [
+        "Jerusalem",
+        "t"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Jerusalem",
+         [
+          33.9,
+          32.2
+         ],
+         [
+          28,
+          33.6
+         ],
+         [
+          21,
+          35.4
+         ],
+         [
+          17.4,
+          36.9
+         ],
+         [
+          15.85,
+          37.6
+         ],
+         [
+          15.5,
+          38.7
+         ],
+         [
+          13,
+          40.5
+         ],
+         "Rome"
+        ],
+        "n": "Herod’s sons",
+        "c": 3,
+        "k": "sea"
+       }
+      ],
+      "more": [
+       "Before he left, his son Archelaus sent soldiers into a crowd at Passover. Josephus says about 3,000 people died."
+      ],
+      "ms": [
+       [
+        "Josephus, Antiquities 17.9.3",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Michael R. Trotter, “Judea as a Roman Province, AD 6–66,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.9.3–4",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Michael R. Trotter, “Judea as a Roman Province, AD 6–66,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66"
+       ]
+      ]
+     },
+     {
+      "y": "Judas takes the palace",
+      "x": "A man named Judas gets a bunch of people together and breaks into the king’s palace at Sepphoris. They take the weapons and the money. That’s only about three miles from Nazareth.",
+      "cam": [
+       35.0,
+       32.55,
+       35.65,
+       32.95
+      ],
+      "pin": [
+       [
+        "Sepphoris",
+        "t"
+       ],
        [
         "Nazareth",
         "b"
        ],
        [
-        "Capernaum",
+        "Cana",
+        "r"
+       ]
+      ],
+      "bl": [
+       [
+        35.2786,
+        32.7525,
+        5,
+        "",
+        0,
+        "c"
+       ]
+      ],
+      "more": [
+       "This isn’t Judas Iscariot. It was a really common name."
+      ],
+      "ms": [
+       [
+        "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.10.5",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+       ],
+       [
+        "S. Kent Brown, The Testimony of Luke, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+       ]
+      ]
+     },
+     {
+      "y": "Simon puts on a crown",
+      "x": "Down by Jericho there’s a man named Simon. He’d been one of Herod’s slaves. He puts a crown on his own head, says he’s the king, and burns down the palace. The Romans catch him and cut off his head.",
+      "cam": [
+       35.0,
+       31.55,
+       35.85,
+       32.05
+      ],
+      "pin": [
+       [
+        "Jericho",
         "t"
        ],
        [
-        "Cana",
+        "Jerusalem",
+        "l"
+       ]
+      ],
+      "bl": [
+       [
+        35.4362,
+        31.8519,
+        6,
+        "",
+        0,
+        "c"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.10.6",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+       ]
+      ]
+     },
+     {
+      "y": "The shepherd",
+      "x": "Then there’s Athronges. He was just a shepherd. But he was really tall and strong, and he had four brothers who were too, so he puts on a crown and says he’s the king.",
+      "cam": [
+       34.5,
+       31.2,
+       35.9,
+       32.3
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "r"
+       ]
+      ],
+      "bl": [
+       [
+        35.05,
+        31.75,
+        16,
+        "Judea",
+        0,
+        "b"
+       ]
+      ],
+      "more": [
+       "That’s three people in a row who thought they’d be king. We don’t know if any of them said he was the Messiah. Josephus never says that."
+      ],
+      "ms": [
+       [
+        "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.10.7",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+       ]
+      ]
+     },
+     {
+      "y": "Rome comes back",
+      "x": "A Roman named Varus brings his army down from Syria. They burn Sepphoris and make slaves out of the people who lived there. Then he has about 2,000 people crucified.",
+      "cam": [
+       34.3,
+       31.4,
+       36.9,
+       36.6
+      ],
+      "pin": [
+       [
+        "Antioch",
+        "l"
+       ],
+       [
+        "Sepphoris",
+        "r"
+       ],
+       [
+        "Jerusalem",
+        "r"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Antioch",
+         [
+          35.85,
+          35.4
+         ],
+         [
+          35.75,
+          34.4
+         ],
+         [
+          35.3,
+          33.3
+         ],
+         [
+          35.09,
+          32.93
+         ],
+         "Sepphoris"
+        ],
+        "n": "Varus",
+        "c": 0,
+        "f": 3
+       }
+      ],
+      "more": [
+       "They built Sepphoris back up while Jesus was growing up. Some people think Joseph might have worked there, but the Bible doesn’t say."
+      ],
+      "ms": [
+       [
+        "S. Kent Brown, The Testimony of Luke, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+       ]
+      ],
+      "s": [
+       [
+        "Josephus, Antiquities 17.10.9–10",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "S. Kent Brown, The Testimony of Luke, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-2-104"
+       ]
+      ]
+     },
+     {
+      "y": "Then it’s just Rome",
+      "x": "Caesar splits the country up between three of Herod’s sons. Archelaus gets Jerusalem, and he’s so bad that about ten years later Caesar sends him off to Gaul. That’s France now. After that they get a governor from Rome, and later on that’s Pontius Pilate.",
+      "cam": [
+       2,
+       28.5,
+       38.5,
+       48
+      ],
+      "pin": [
+       [
+        "Rome",
+        "b"
+       ],
+       [
+        "Jerusalem",
         "t"
        ]
       ],
       "bl": [
        [
-        35.35,
-        32.85,
-        40,
-        "Galilee",
-        1,
-        "l"
+        4.9,
+        45.5,
+        150,
+        "Gaul",
+        3,
+        "b"
        ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Jerusalem",
+         [
+          33.9,
+          32.2
+         ],
+         [
+          28,
+          33.6
+         ],
+         [
+          21,
+          35.4
+         ],
+         [
+          17.4,
+          36.9
+         ],
+         [
+          15.85,
+          37.6
+         ],
+         [
+          15.5,
+          38.7
+         ],
+         [
+          13,
+          40.5
+         ],
+         [
+          9.5,
+          42.6
+         ],
+         [
+          5.2,
+          43.2
+         ],
+         [
+          4.87,
+          45.52
+         ]
+        ],
+        "n": "Archelaus",
+        "c": 3,
+        "k": "sea"
+       }
       ],
       "s": [
        [
-        "Bible Dictionary, “Galilee”",
-        "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee?lang=eng"
+        "Josephus, Antiquities 17.11.4, 17.13.2",
+        "https://penelope.uchicago.edu/josephus/ant-17.html"
+       ],
+       [
+        "Michael R. Trotter, “Judea as a Roman Province, AD 6–66,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66"
+       ]
+      ]
+     },
+     {
+      "y": "So they go ask John",
+      "x": "So people had been waiting a long time for the Messiah, and a lot of them just wanted Him to get rid of the Romans. Then John shows up at the river. The priests send somebody all the way down there to ask, “Who art thou?”",
+      "cam": [
+       35.0,
+       31.55,
+       35.85,
+       32.05
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ],
+       [
+        "Jericho",
+        "t"
+       ],
+       [
+        "Bethabara",
+        "r",
+        "Bethabara, about here"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Jerusalem",
+         [
+          35.4,
+          31.83
+         ],
+         "Bethabara"
+        ],
+        "n": "The priests and Levites",
+        "c": 1,
+        "f": 3
+       }
+      ],
+      "r": "john/1:19-20",
+      "s": [
+       [
+        "Bible Dictionary, “Messiah”",
+        "https://www.churchofjesuschrist.org/study/scriptures/bd/messiah?lang=eng"
        ]
       ]
      }
@@ -2416,15 +2908,75 @@ var LESSONS = [
    {
     "t": "map",
     "h": "Fun with Maps",
-    "sub": "Where is Nazareth?",
+    "sub": "A long way from home",
     "m": 1,
     "say": [
-     "Nathanael being from Cana is in John 21:2."
+     "Nathanael being from Cana is in John 21:2.",
+     "We don’t know exactly where Bethabara was. The Bible Dictionary says people have always thought it was near Jericho."
     ],
     "sc": [
      {
+      "y": "Going home to Galilee",
+      "x": "Andrew and his brother Simon are from Bethsaida, up by the lake. So when they meet Jesus down here by the river, they’re a long way from home. The next day Jesus heads for Galilee.",
+      "cam": [
+       34.6,
+       31.5,
+       36.0,
+       33.05
+      ],
+      "pin": [
+       [
+        "Bethabara",
+        "r",
+        "Bethabara, about here"
+       ],
+       [
+        "Bethsaida",
+        "r"
+       ],
+       [
+        "Cana",
+        "l"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Bethabara",
+         [
+          35.55,
+          32.15
+         ],
+         [
+          35.53,
+          32.5
+         ],
+         [
+          35.45,
+          32.7
+         ],
+         "Cana"
+        ],
+        "n": "Jesus",
+        "c": 0,
+        "f": 3
+       }
+      ],
+      "mi": [
+       "Bethabara",
+       "Cana"
+      ],
+      "r": "john/1:43-44",
+      "s": [
+       [
+        "Bible Dictionary, “Bethabara”",
+        "https://www.churchofjesuschrist.org/study/scriptures/bd/bethabara?lang=eng"
+       ]
+      ]
+     },
+     {
       "y": "Right down the road",
-      "x": "Nathanael says, “Can there any good thing come out of Nazareth?” John 21 says he’s from Cana. So he’s talking about a place right down the road.",
+      "x": "Nathanael is from Cana. So when he hears “Nazareth” and says, “Can there any good thing come out of Nazareth?” he’s talking about a town right by his.",
       "cam": [
        35.05,
        32.6,
@@ -2441,8 +2993,8 @@ var LESSONS = [
         "b"
        ],
        [
-        "Bethsaida",
-        "t"
+        "Sepphoris",
+        "l"
        ]
       ],
       "rt": [
@@ -2467,107 +3019,282 @@ var LESSONS = [
         "https://www.churchofjesuschrist.org/study/scriptures/nt/john/21?lang=eng&id=p2#p2"
        ]
       ]
-     },
-     {
-      "y": "Next chapter",
-      "x": "In chapter 2 He goes to the wedding in Cana, then to Capernaum, and then all the way down to Jerusalem for Passover.",
-      "cam": [
-       34.6,
-       31.5,
-       36.0,
-       33.05
-      ],
-      "pin": [
-       [
-        "Cana",
-        "l"
-       ],
-       [
-        "Capernaum",
-        "r"
-       ],
-       [
-        "Jerusalem",
-        "l"
-       ]
-      ],
-      "rt": [
-       {
-        "p": [
-         "Cana",
-         "Capernaum",
-         "Jerusalem"
-        ],
-        "n": "Jesus",
-        "c": 0,
-        "f": 3
-       }
-      ],
-      "r": "john/2:11-13"
      }
     ]
    },
    {
-    "t": "cards",
-    "m": 5,
-    "h": "Follow the chain",
-    "cards": [
-     [
-      "John the Baptist, to two of his own disciples",
-      "“Behold the Lamb of God!” Both of them left him that minute and followed Jesus.",
-      "john/1:36-37"
-     ],
-     [
-      "Jesus, to those two",
-      "“Come and see.” They asked where He was staying, so He told them to come look.",
-      "john/1:39"
-     ],
-     [
-      "Andrew, to his brother Simon",
-      "“We have found the Messias.” Then he brought him. Simon is Peter.",
-      "john/1:41-42"
-     ],
-     [
-      "Philip, to Nathanael",
-      "“Come and see.” Nathanael had just asked whether any good thing could come out of Nazareth. Philip didn’t argue.",
-      "john/1:46"
-     ]
+    "t": "stop",
+    "m": 4,
+    "h": "Come and see",
+    "ps": [
+     {
+      "h": "John points Him out",
+      "x": "John the Baptist is standing there with two of his own disciples, and Jesus walks by. John says, “Behold the Lamb of God!” And the two of them leave John and go after Jesus.",
+      "r": "john/1:35-37"
+     },
+     {
+      "h": "Jesus turns around",
+      "x": "He sees them following Him and asks what they’re looking for. They ask Him where He’s staying. He says, “Come and see.” So they go with Him and stay the rest of the day.",
+      "r": "john/1:38-39"
+     },
+     {
+      "h": "Andrew gets his brother",
+      "x": "One of the two is Andrew. The first thing he does is go find his brother Simon. He tells him, “We have found the Messias,” and he brings him to Jesus. That’s Peter.",
+      "r": "john/1:40-42"
+     },
+     {
+      "h": "Philip gets Nathanael",
+      "x": "The next day Jesus finds Philip, and Philip goes and finds Nathanael. Philip tells him they found the one Moses wrote about, and He’s from Nazareth. Nathanael isn’t buying it.",
+      "v": "john/1:46"
+     },
+     {
+      "h": "Under the fig tree",
+      "x": "So Nathanael goes. Jesus already knows what kind of man he is, and Nathanael wants to know how. Jesus tells him.",
+      "v": "john/1:48-49"
+     },
+     {
+      "h": "Go back to Philip",
+      "ask": "Philip could’ve argued with him about Nazareth. Why didn’t he?",
+      "n": "He didn’t need to. He got Nathanael to Jesus, and Jesus did the rest.",
+      "r": "john/1:46-49"
+     }
     ],
     "say": [
-     "Ask them who gives the longest speech in this chapter.",
-     "Nobody really does.",
-     "They just go get people and bring them.",
-     "Then look at verse 48 and ask why Nathanael changed his mind.",
-     "It’s because Jesus already knew who he was."
-    ]
+     "Just tell it. There’s nothing to answer until the last screen.",
+     "We don’t know what Nathanael was doing under that fig tree. He knew, though, and so did Jesus. Say it that way and let it sit.",
+     "Then ask the one question and give them time."
+    ],
+    "hear": [
+     "“He knew it wouldn’t work.” Ask if they’ve ever seen arguing work.",
+     "“He’d already met Him.” Yes. Philip had only just met Him.",
+     "If somebody tells you who did this for them, let them talk."
+    ],
+    "go": "A couple of people have answered."
    },
    {
-    "t": "pairs",
-    "m": 5,
-    "h": "Three rounds, three people",
-    "sec": 130,
-    "ps": [
-     "Who said \"come and see\" to you, and what did they do that worked?",
-     "When did you first know something for yourself, and not because your parents did?",
-     "Who in your life would come to something if you asked? What would you ask them to?"
-    ],
+    "t": "watch",
+    "m": 3,
+    "h": "What it looks like now",
+    "who": "The Church of Jesus Christ of Latter-day Saints",
+    "vid": "FhMshDkJnsk",
+    "cl": "Philip just said, “Come and see.” Here’s what that looks like for regular people.",
     "say": [
-     "Switch partners every time, and try to get them with somebody they don’t know.",
-     "Keep it moving.",
-     "It should be pretty loud in there."
-    ]
+     "This is the Church’s own video, a minute and 17 seconds, and we play all of it.",
+     "It’s just people inviting their friends to normal things.",
+     "You go first on this one. Tell them who got you to come to something."
+    ],
+    "parts": [
+     {
+      "h": "What it looks like now",
+      "s": 0,
+      "e": 76,
+      "d": "Who’s somebody that invited you to something, and you’re glad you went?"
+     }
+    ],
+    "hear": [
+     "It doesn’t have to be church. It could be a job or a softball team.",
+     "“My friend invited me to seminary.” Ask what the friend said to get them there."
+    ],
+    "go": "Two or three people have shared one. If the video doesn’t work, just ask the question."
+   },
+   {
+    "t": "watch",
+    "m": 0,
+    "h": "How do you know me?",
+    "who": "Dr. Eric Huntsman on followHIM, 2023",
+    "vid": "Ub9xPlRL6dg",
+    "ref": "john/1:48",
+    "cl": "Dr. Huntsman taught New Testament at BYU. He’s guessing about the fig tree here, and he says he is.",
+    "say": [
+     "It’s a little over a minute.",
+     "He guesses Nathanael was praying under that tree. The Bible doesn’t say that, and he tells you he’s guessing.",
+     "He compares it to Oliver Cowdery. That’s in Doctrine and Covenants 6:22–24.",
+     "The times came off followHIM’s own transcript, so play it once before Sunday and make sure it starts and stops in the right spot."
+    ],
+    "parts": [
+     {
+      "h": "How do you know me?",
+      "s": 1492,
+      "e": 1561,
+      "d": "When have you felt like God knew exactly what was going on with you?"
+     }
+    ],
+    "hear": [
+     "Give this one some quiet. It might take a minute.",
+     "“It was something small.” Those are great."
+    ],
+    "go": "One or two people have shared. Skip it if you’re running behind."
+   },
+   {
+    "t": "diff",
+    "m": 2,
+    "h": "Did you exist before you were born?",
+    "o": "Catholics believe Jesus was always there. But they believe God makes each person’s soul new, and it doesn’t come from your parents.",
+    "os": [
+     [
+      "Catechism of the Catholic Church, 366",
+      "http://www.scborromeo.org/ccc/para/366.htm"
+     ],
+     [
+      "Catechism of the Catholic Church, 242",
+      "http://www.scborromeo.org/ccc/para/242.htm"
+     ]
+    ],
+    "p": "Baptists believe Jesus was always there too. Rob Phillips wrote about it for the Baptists in Missouri, and he says the rest of us started when we were conceived.",
+    "ps": [
+     [
+      "Rob Phillips, “Does the Bible prove preexistence?” The Pathway (Baptist)",
+      "https://mbcpathway.com/2014/04/16/bible-prove-preexistence/"
+     ]
+    ],
+    "u": "Jesus was there in the beginning, and so were you. You lived with God as His son or daughter before you came here.",
+    "v": "dc/93:21-23",
+    "x": "…spirit sons and daughters knew and worshipped God as their Eternal Father",
+    "who": "The First Presidency and the Quorum of the Twelve Apostles",
+    "tk": "“The Family: A Proclamation to the World,” 1995",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/the-family-a-proclamation-to-the-world/the-family-a-proclamation-to-the-world?lang=eng",
+    "ask": "You knew Him before you ever got here. What does that change for you?",
+    "say": [
+     "Be nice about what other people believe. All of us believe Jesus was there in the beginning. The difference is about us.",
+     "Baptists are just one Protestant church. This one said it the clearest.",
+     "If somebody asks if that makes us the same as Jesus, it doesn’t. Verse 21 says He’s the Firstborn."
+    ],
+    "hear": [
+     "“It means I’m not a stranger to Him.”",
+     "“It’s more like remembering than finding out.”"
+    ],
+    "go": "A couple of people have answered."
+   },
+   {
+    "t": "doc",
+    "m": 1,
+    "h": "John 1, copied by hand",
+    "img": "p66.jpg",
+    "alt": "A stack of old brown papyrus pages covered in Greek writing",
+    "cl": "This is one of the oldest copies of John anybody has.",
+    "x": "The page on top is John 1. It starts with “In the beginning was the Word.”",
+    "src": "Papyrus 66, from around A.D. 200. It’s at the Bodmer Lab in Geneva, Switzerland.",
+    "url": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
+    "ul": "See the photo",
+    "by": [
+     [
+      "Lincoln H. Blumell, “The Greek New Testament Text of the King James Version,” BYU Religious Studies Center",
+      "https://rsc.byu.edu/new-testament-history-culture-society/greek-new-testament-text-king-james-version"
+     ]
+    ],
+    "ask": "Somebody sat down about 1,800 years ago and wrote the whole book of John out by hand.",
+    "say": [
+     "It’s in Greek, on papyrus, and that’s paper made out of a plant.",
+     "There’s nothing to answer here. Let them look at it, then go to the next one."
+    ],
+    "hear": [
+     "“How do they know how old it is?” Mostly from the handwriting. Most people say around A.D. 200, and a few say it’s later than that."
+    ],
+    "go": "They’ve had a good look."
+   },
+   {
+    "t": "light",
+    "m": 2,
+    "h": "Six hundred years apart",
+    "a": [
+     "Lehi, in 1 Nephi 10",
+     "A prophet will baptize the Messiah “in Bethabara, beyond Jordan,” and call Him “the Lamb of God, who should take away the sins of the world.”"
+    ],
+    "b": [
+     "John the Baptist, in John 1",
+     "“These things were done in Bethabara beyond Jordan.” “Behold the Lamb of God, which taketh away the sin of the world.”"
+    ],
+    "v": "1-ne/10:9-10",
+    "ask": "What does this tell you about Jesus?",
+    "say": [
+     "Lehi said this about 600 years before Jesus was born. That’s what 1 Nephi 10:4 says.",
+     "Read Lehi first, then John.",
+     "If somebody brings up that old copies of John say Bethany, that’s in the hard questions below."
+    ],
+    "hear": [
+     "“God had it planned.”",
+     "“He tells us ahead of time so we’ll know Him when we see Him.”",
+     "“He’s the same Jesus in both books.”"
+    ],
+    "go": "Two or three people have answered. Then say in your own words who Jesus is to you."
    },
    {
     "t": "close",
-    "m": 2,
-    "h": "This week",
-    "inv": "Invite one person to something this week, the way Philip did.",
-    "v": "john/1:46",
+    "m": 1,
+    "h": "Tell a friend",
+    "inv": "A friend asks, “How do you know any of that’s real?” Tell them how you found out for yourself.",
+    "v": "john/1:41",
     "say": [
-     "Philip didn’t argue with him.",
-     "He just said “Come and see.”"
-    ]
+     "Have somebody answer it out loud.",
+     "Then ask everybody to think of one person and one thing they could invite them to. Dinner counts.",
+     "Tell them what we’re reading next week."
+    ],
+    "hear": [
+     "“I just tried it.” That’s pretty much “Come and see.”",
+     "“I don’t know yet.” That’s okay. Tell them the same thing Philip said."
+    ],
+    "go": "They know what we’re reading next week.",
+    "do": "This week: invite one person to one thing. It could be church, or it could be dinner."
    }
+  ],
+  "aims": [
+   "Jesus was there before the world was, and He still knew who Nathanael was.",
+   "A prophet in the Book of Mormon knew where Jesus would be baptized about 600 years before it happened.",
+   "You don’t have to win an argument to help somebody find Jesus. You can just invite them.",
+   "Invite one person to one thing this week."
+  ],
+  "theme": "You can come and know Jesus for yourself, and then you can say “Come and see” to somebody else.",
+  "more": [
+   [
+    "Eric D. Huntsman, “The Gospel of John,” BYU Religious Studies Center",
+    "https://rsc.byu.edu/new-testament-history-culture-society/gospel-john"
+   ],
+   [
+    "Trevan G. Hatch, “Messianism and Jewish Messiahs in the New Testament Period,” BYU Religious Studies Center",
+    "https://rsc.byu.edu/new-testament-history-culture-society/messianism-jewish-messiahs-new-testament-period"
+   ],
+   [
+    "“Peter, Stones, and Seers,” BYU Religious Studies Center",
+    "https://rsc.byu.edu/ministry-peter-chief-apostle/peter-stones-seers"
+   ],
+   [
+    "“God Incarnate: The Word Made Flesh,” BYU Religious Studies Center",
+    "https://rsc.byu.edu/thou-art-christ-son-living-god/god-incarnate-word-made-flesh"
+   ],
+   [
+    "Elder Jeffrey R. Holland, “Behold the Lamb of God,” April 2019",
+    "https://www.churchofjesuschrist.org/study/general-conference/2019/04/28holland?lang=eng"
+   ],
+   [
+    "Elder Gary E. Stevenson, “Love, Share, Invite,” April 2022",
+    "https://www.churchofjesuschrist.org/study/general-conference/2022/04/43stevenson?lang=eng"
+   ],
+   [
+    "followHIM, Dr. Eric Huntsman on John 1, part 2. Andrew, Peter, Philip and Nathanael start around 20:16.",
+    "https://www.youtube.com/watch?v=Ub9xPlRL6dg&t=1216s"
+   ],
+   [
+    "Standard of Truth, season 1 episode 16. “D&C 93 and the Nature of God Part 2.” He reads John 1 with D&C 93.",
+    "https://standardoftruth.podbean.com/e/episode-16-dc-93-and-the-nature-of-god-part-2"
+   ]
+  ],
+  "asks": [
+   [
+    "Didn’t the oldest copies of John say Bethany and not Bethabara?",
+    "Most of them do, in John 1:28. It isn’t the Bethany by Jerusalem. Some other old copies say Bethabara, and a Christian teacher named Origen thought that was the right one back in the 200s. People who don’t believe the Book of Mormon bring this up because of 1 Nephi 10:9. We don’t have the page John wrote, so nobody can check it."
+   ],
+   [
+    "Is Nathanael one of the Twelve?",
+    "A lot of people think he’s the same man as Bartholomew, because Bartholomew’s name comes right after Philip’s in the lists. The Bible never says so."
+   ],
+   [
+    "Who’s the other disciple with Andrew in verse 40?",
+    "John doesn’t say. Some people think it’s John himself."
+   ],
+   [
+    "If we were with God in the beginning too, are we the same as Jesus?",
+    "No. Doctrine and Covenants 93:21 says He’s the Firstborn, and John 1 says He made everything. We were there as God’s children."
+   ]
   ]
  },
  {
