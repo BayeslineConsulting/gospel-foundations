@@ -447,7 +447,7 @@ S.map=(s,b,st,tv)=>{st.i=st.i||0;const id='m'+(++mapId);
 /* the quiz with phones: the TV shows the code, the question and how the class voted; scores only ever show on each person's own phone */
 function phones(s,b,st){
  const day=L.date,num=+day.replace(/-/g,''),SK='cfmq-'+day;let sig='',busy=0,pend=0;
- const mem1=v=>{try{if(v===undefined)return JSON.parse(sessionStorage.getItem(SK)||'null');v?sessionStorage.setItem(SK,JSON.stringify(v)):sessionStorage.removeItem(SK)}catch(e){}return null};
+ const mem1=v=>{try{if(v===undefined){const o=JSON.parse(localStorage.getItem(SK)||'null');return o&&Date.now()-o.t<5*36e5?o:null}v?localStorage.setItem(SK,JSON.stringify(v)):localStorage.removeItem(SK)}catch(e){}return null};
  const share=new URLSearchParams(location.search).get('s'),join=location.origin+location.pathname.replace(/[^/]*$/,'')+'play.html?'+(share?'_vercel_share='+share+'&':'')+'d='+day;
  const code=()=>{if(!st.qr){const q=qrcode(0,'M');q.addData(join);q.make();st.qr=q.createSvgTag({cellSize:8,margin:0,scalable:true})}return '<div class="qrc" role="img" aria-label="Code to scan">'+st.qr+'</div>'};
  const on=(q,f)=>{const e=b.querySelector(q);if(e)e.onclick=f},paint=(k,html)=>{if(k===sig)return 0;sig=k;b.innerHTML=html;fit();return 1};
@@ -455,7 +455,7 @@ function phones(s,b,st){
  const begin=msg=>{st.g=null;mem1(null);paint('begin'+(msg||''),'<h2>'+T(s.h)+'</h2><p class="big">Get your phone out. We’re going to do this one together.</p>'+(msg?'<p class="askq">'+T(msg)+'</p>':'')+'<div class="btns"><button class="sb" data-go>'+(msg&&st.over?'Start a new one':'Show the code')+'</button><button class="sb alt" data-solo>No phones</button></div>');on('[data-solo]',solo);on('[data-go]',go)};
  const go=()=>{const bt=b.querySelector('[data-go]');bt.disabled=true;
   (st.over?Promise.resolve(null):QZ('quiz_current',{p_lesson:num})).then(c=>{if(c){st.over=1;return begin('A quiz for this Sunday is already going on another screen. Starting a new one ends that one.')}
-   return QZ('quiz_create',{p_lesson:num,p_questions:s.qs.map(q=>({q:q[0],o:q[1],a:q[2],n:q[3],r:4}))}).then(g=>{st.over=0;st.g={c:g.code,k:g.host_key};mem1(st.g);poll()})}).catch(()=>{st.over=0;begin('It couldn’t connect. Check the internet and try again, or tap No phones.')})};
+   return QZ('quiz_create',{p_lesson:num,p_questions:s.qs.map(q=>({q:q[0],o:q[1],a:q[2],n:q[3],r:4}))}).then(g=>{st.over=0;st.g={c:g.code,k:g.host_key,t:Date.now()};mem1(st.g);poll()})}).catch(e=>{st.over=0;begin(/class is playing/.test(e&&e.message)?'A class is playing this quiz right now. Use the screen that started it, wait 10 minutes, or tap No phones.':'It couldn’t connect. Check the internet and try again, or tap No phones.')})};
  const next=()=>{if(busy)return;busy=1;b.querySelectorAll('[data-nx]').forEach(e=>e.disabled=true);QZ('quiz_next',{p_code:st.g.c,p_key:st.g.k}).catch(()=>{}).then(()=>{busy=0;sig='';poll()})};
  const poll=()=>{clearTimeout(pend);if(!b.isConnected||st.solo||!st.g)return;QZ('quiz_state',{p_code:st.g.c}).then(x=>{if(b.isConnected&&!st.solo){st.bad=0;draw(x)}}).catch(()=>{st.bad=(st.bad||0)+1;if(st.bad===6){const e=b.querySelector('[data-ln]');if(e)e.textContent='The internet dropped. Still trying…'}}).then(()=>{clearTimeout(pend);if(b.isConnected)pend=setTimeout(poll,1000)})};
  const tiles=(q,a,d)=>'<div class="g '+(q[1].length===3&&innerWidth>=760?'g3':'g2')+'" style="margin-top:.8em">'+q[1].map((o,i)=>'<div class="tile'+(a&&i===q[2]?' on':'')+'"'+(a&&i!==q[2]?' style="opacity:.62"':'')+'>'+T(o)+(d?'<small class="vt">'+(d[i]===1?'1 person':d[i]+' people')+'</small>':'')+'</div>').join('')+'</div>';
@@ -475,7 +475,7 @@ function phones(s,b,st){
    if(!(x.opens_in>0)&&(t<=0||(x.players&&x.answered>=x.players)))next();return}
   if(x.state==='reveal'){const last=x.q_index+1>=x.total;
    if(paint('r'+x.q_index+(st.m?'m':''),'<p class="qn">Question '+(x.q_index+1)+' of '+x.total+'</p><p class="big qq">'+T(q[0])+'</p>'+tiles(q,1,x.dist)+'<div class="mor" style="margin-top:.8em;max-width:62ch">'+(st.m?q[4].t.map(p=>'<p>'+T(p)+'</p>').join('')+(q[4].r?rf(q[4].r):'')+srcs(q[4].s):'<p>'+T(q[3])+'</p>')+'</div><div class="btns"><button class="sb" data-nx>'+(last?'Finish':'Next question')+'</button>'+(q[4]?'<button class="sb alt" data-t>'+(st.m?'Back':'Tell me more')+'</button>':'')+'</div>')){on('[data-nx]',()=>{st.m=0;next()});on('[data-t]',()=>{st.m=st.m?0:1;draw(x)})}return}
-  if(paint('done','<h2>Your score is on your phone</h2>'));
+  mem1(null);if(paint('done','<h2>Your score is on your phone</h2>'));
  }
  st.g=st.g||mem1();if(st.g)poll();else begin()}
 

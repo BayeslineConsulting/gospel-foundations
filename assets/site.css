@@ -194,7 +194,7 @@ body.present .photo{width:340px}body.present .photo img{height:230px}body.presen
 .lpart p>span{display:block;font-family:var(--sans);font-size:14px;font-weight:700;margin-bottom:2px}
 .lask{background:#FFF8E6;border-radius:8px;padding:10px 12px;font-size:19px}.lask>span{color:var(--gold-deep)}
 .lfor>span{color:var(--soft)}
-.lstop{}.lstop>span{color:var(--red)}
+.lstop>span{color:var(--red)}
 .lafter{background:var(--green-wash);border-radius:8px;padding:10px 12px}.lafter>span{color:var(--green)}
 .lplay{font-family:var(--sans);font-size:16px;font-weight:600;background:var(--blue-deep);color:#fff;border:0;border-radius:10px;padding:11px 18px;margin:2px 0 14px;cursor:pointer}
 .lplay:hover{background:var(--blue)}
@@ -366,3 +366,4 @@ body.present section:has(.sendqr)>h2{order:-2}body.present section:has(.sendqr)>
 /* Present mode on a phone */
 @media (max-width:560px){body.present .timerbar .t{font-size:28px}body.present .sendqr .btn{font-size:17px;padding:12px 18px}body.present .sendqr,body.present .sendqr p{display:block}body.present .sendqr .btn{display:block;text-align:center;margin:0 0 10px}body.present .sendqr .btn.quiet{margin:0}
 .pnav{padding-left:16px;padding-right:16px}.pnav #pPrev,.pnav #pNext{padding:10px 12px;font-size:16px}.pnav .pmid{flex:1;min-width:0;text-align:center}.pnav .pmid b{font-size:15px}}
+.notofficial{font-family:var(--sans);font-size:14px;color:var(--soft);max-width:760px;margin:32px auto 0;padding:14px 20px 28px;border-top:1px solid var(--rule)}body.present .notofficial{display:none}@media print{.notofficial{display:none}}
