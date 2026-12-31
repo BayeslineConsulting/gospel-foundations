@@ -24,9 +24,9 @@ Richard wants unfinished lessons closed and the site out of search: build.js has
 ## Live quiz database
 Supabase project `gospel-foundations-quiz`. The page only calls the quiz_* functions; the tables are closed to the public.
 THE PAGE AND THE DATABASE MUST SHIP TOGETHER. In December 2026 the database was upgraded and the page was not,
+and phones locked up whenever someone tapped during the get-ready countdown.
 The 2027 screen remembers its running quiz for five hours, so a closed tab picks up where it was (Dec 31, 2026).
 db/2026-12-30-protect-running-quiz.sql is NOT live yet: put it in only after the launch-fixes page is live, and not on a Sunday.
-and phones locked up whenever someone tapped during the get-ready countdown.
 
 ## Rules for the content
 - Never invent a quote, a date, a verse, or a video link. Check scripture word for word at churchofjesuschrist.org.
