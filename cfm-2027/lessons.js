@@ -2588,7 +2588,7 @@ var LESSONS = [
        ]
       ],
       "more": [
-       "This isn’t Judas Iscariot. It was a really common name."
+       "This isn’t the Judas who turned Jesus in. That’s a different one, more than 30 years later."
       ],
       "ms": [
        [
@@ -3173,7 +3173,7 @@ var LESSONS = [
     "alt": "A stack of old brown papyrus pages covered in Greek writing",
     "cl": "This is one of the oldest copies of John anybody has.",
     "x": "The page on top is John 1. It starts with “In the beginning was the Word.”",
-    "src": "Papyrus 66, from around A.D. 200. It’s at the Bodmer Lab in Geneva, Switzerland.",
+    "src": "Papyrus 66, from around A.D. 200. It’s at the Bodmer Library by Geneva, Switzerland.",
     "url": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
     "ul": "See the photo",
     "by": [
@@ -3274,7 +3274,7 @@ var LESSONS = [
     "https://www.youtube.com/watch?v=Ub9xPlRL6dg&t=1216s"
    ],
    [
-    "Standard of Truth, season 1 episode 16. “D&C 93 and the Nature of God Part 2.” He reads John 1 with D&C 93.",
+    "Standard of Truth, season 1 episode 16. “D&C 93 and the Nature of God Part 2.” They read John 1 with D&C 93.",
     "https://standardoftruth.podbean.com/e/episode-16-dc-93-and-the-nature-of-god-part-2"
    ]
   ],
