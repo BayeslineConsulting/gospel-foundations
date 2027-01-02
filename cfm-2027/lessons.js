@@ -3300,137 +3300,555 @@ var LESSONS = [
  {
   "date": "2027-01-24",
   "ch": "04",
-  "home": "Your own baptism next to His. The manual has five questions to compare them.",
+  "home": "2 Nephi 31:4–13. Nephi tells you why Jesus got baptized.",
   "read": "Matthew 3; Mark 1; Luke 3",
   "title": "Prepare ye the way of the Lord",
-  "f": "sketch",
-  "q": "If you had to draw repentance, what would it look like?",
-  "clip": [
-   "The Baptism of Jesus",
-   "3:10"
-  ],
-  "bring": "A whiteboard and a marker, or a big pad of paper.",
-  "text": "Luke 3 this week. We’re going to be drawing, and it’s fine if you’re bad at it.",
+  "f": "stop",
+  "q": "Jesus never did anything wrong. So why did He get baptized?",
+  "bring": "Nothing. Just the TV and this page on your phone.",
+  "text": "On Sunday we’re talking about Jesus getting baptized. He never sinned, so why’d He do it? Nephi answers that one, and it’s really good.",
   "steps": [
    {
-    "t": "verse",
-    "m": 2,
-    "h": "How John starts",
-    "v": "luke/3:7-8",
-    "ask": "If that was your first Sunday, would you go back?",
+    "t": "quiz",
+    "m": 4,
+    "h": "Story quiz",
     "say": [
-     "Have the loudest person in class read this one and really go for it.",
-     "People walked out into the desert to hear John talk like this, which is kind of crazy."
+     "There are only five this week, because there’s so much history.",
+     "The answers tell the story, so read those out loud too.",
+     "Tell me more has extra on every question."
+    ],
+    "go": "You’ve done all five, or it’s been four minutes.",
+    "qs": [
+     [
+      "John the Baptist lived way out in the desert. What did he eat?",
+      [
+       "Bread and fish",
+       "Locusts and wild honey",
+       "Figs and goat cheese"
+      ],
+      1,
+      "And he wore camel hair with a leather belt. He was a little different, and people came from all over to hear him.",
+      {
+       "t": [
+        "The Bible says Elijah was a hairy man with a leather belt too. So people who knew their scriptures might have looked at John and thought of Elijah."
+       ],
+       "s": [
+        [
+         "2 Kings 1:8",
+         "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/1?lang=eng&id=p8#p8"
+        ]
+       ],
+       "r": "matt/3:4-5"
+      }
+     ],
+     [
+      "Some soldiers asked John what they should do. What did he tell them?",
+      [
+       "Quit the army",
+       "Get rid of your swords",
+       "Be happy with your pay"
+      ],
+      2,
+      "He told them not to hurt people or lie about them either. He didn’t tell them to quit. He told them to be good at the job they had.",
+      {
+       "t": [
+        "He told the tax collectors the same kind of thing. Don’t take more than you’re supposed to.",
+        "And he told everybody that if you’ve got two coats, give one away."
+       ],
+       "s": [
+        [
+         "S. Kent Brown, The Testimony of Luke, chapter 3, BYU Studies",
+         "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+        ]
+       ],
+       "r": "luke/3:10-14"
+      }
+     ],
+     [
+      "People started wondering if John was the Messiah. What did he say he wasn’t good enough to do?",
+      [
+       "Untie Jesus’s shoes",
+       "Eat with Him",
+       "Carry His scriptures"
+      ],
+      0,
+      "Then he says somebody way bigger than him is coming, and He’ll baptize you with the Holy Ghost and with fire.",
+      {
+       "t": [
+        "Joseph Smith said John was so great because God trusted him with so much. “Who ever led the Son of God into the waters of baptism?”"
+       ],
+       "s": [
+        [
+         "Joseph Smith, January 29, 1843, Joseph Smith Papers",
+         "https://www.josephsmithpapers.org/paper-summary/discourse-29-january-1843-as-reported-by-willard-richards-b/1"
+        ]
+       ],
+       "r": "luke/3:15-16"
+      }
+     ],
+     [
+      "The Doctrine and Covenants says an angel did something for John when he was eight days old. What was it?",
+      [
+       "Named him",
+       "Healed him",
+       "Ordained him"
+      ],
+      2,
+      "So John didn’t just decide to start baptizing people. God gave him the authority to do it when he was a baby.",
+      {
+       "t": [
+        "It also says he got baptized while he was still a kid."
+       ],
+       "s": [
+        [
+         "RoseAnn Benson and Robert J. Matthews, “John the Baptist: The Miracle and the Mission,” BYU Religious Studies Center",
+         "https://rsc.byu.edu/vol-10-no-2-2009/john-baptist-miracle-mission"
+        ]
+       ],
+       "r": "dc/84:27-28"
+      }
+     ],
+     [
+      "Joseph Smith said the devil can’t copy one of these. Which one did he say?",
+      [
+       "An angel",
+       "The sign of the dove",
+       "A voice from heaven"
+      ],
+      1,
+      "He said God set that sign up before the world was made. So when John saw it come down on Jesus, he knew.",
+      {
+       "t": [
+        "Nephi saw the dove too, in a vision, about 600 years before it happened."
+       ],
+       "s": [
+        [
+         "Guide to the Scriptures, “Dove, Sign of the”",
+         "https://www.churchofjesuschrist.org/study/scriptures/gs/dove-sign-of-the?lang=eng"
+        ],
+        [
+         "1 Nephi 11:27",
+         "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p27#p27"
+        ]
+       ],
+       "r": "matt/3:16-17"
+      }
+     ]
     ]
    },
    {
     "t": "map",
     "h": "Fun with History",
-    "sub": "Who’s in charge?",
-    "m": 1,
+    "sub": "The water, the river and the jail",
+    "m": 5,
     "say": [
-     "Luke 3 starts with a long list of names that everybody skips. These are the people.",
-     "The colors are rough areas and not real borders."
+     "There are three short stories here. The baths, the river, and how John ends up in jail.",
+     "The jail part happens later. Tell them that, and then we go back to the river for the story.",
+     "If you’re running behind, skip Elijah and Naaman."
     ],
     "sc": [
      {
-      "y": "Herod dies",
-      "x": "Remember Herod? When he died, three of his sons split up the kingdom. Archelaus got the south, Antipas got Galilee and a strip across the river, and Philip got the northeast.",
+      "y": "They were already doing it",
+      "x": "Before John ever showed up, Jewish people were already going all the way under the water. They had special baths for it. They’ve dug up about 40 of them right by the temple, and about 60 more in the houses close by.",
       "cam": [
-       34.0,
-       31.05,
-       36.3,
-       33.35
+       35.05,
+       31.66,
+       35.45,
+       31.9
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "t"
+       ],
+       [
+        "Bethlehem",
+        "b"
+       ],
+       [
+        "Jericho",
+        "t"
+       ]
       ],
       "bl": [
        [
-        35.0,
-        31.8,
-        62,
-        "Archelaus",
+        35.2342,
+        31.7767,
+        4,
+        "",
         0,
         "c"
+       ]
+      ],
+      "more": [
+       "The bath is called a mikvah. You’d walk down the steps, go under, and walk back out clean.",
+       "When Zacharias was working at the temple, he would’ve washed in one first."
+      ],
+      "ms": [
+       [
+        "“Miqvaot: Ritual Immersion Baths in Second Temple Jewish History,” BYU Studies",
+        "https://byustudies.byu.edu/article/miqvaot-ritual-immersion-baths-in-second-temple-intertestamental-jewish-history"
        ],
        [
-        35.35,
-        32.8,
-        24,
-        "Antipas",
-        1,
-        "c"
-       ],
-       [
-        35.72,
-        31.75,
-        26,
-        "Antipas",
-        1,
-        "c"
-       ],
-       [
-        36.0,
-        33.05,
-        30,
-        "Philip",
-        2,
-        "c"
+        "“Tamid: Zacharias and the Second Temple,” Lisle G. Brown, Interpreter, 2021",
+        "https://scholarsarchive.byu.edu/interpreter/vol48/iss1/10"
        ]
       ],
       "s": [
        [
-        "Bible Dictionary, “Herod”",
-        "https://www.churchofjesuschrist.org/study/scriptures/bd/herod?lang=eng"
+        "“Miqvaot: Ritual Immersion Baths in Second Temple Jewish History,” BYU Studies",
+        "https://byustudies.byu.edu/article/miqvaot-ritual-immersion-baths-in-second-temple-intertestamental-jewish-history"
        ]
       ]
      },
      {
-      "y": "When John starts",
-      "x": "Archelaus lasted nine years and then Rome kicked him out and sent its own governors. By now it’s Pontius Pilate. When Luke says “Herod” here, he means Antipas, the son.",
+      "y": "What John changed",
+      "x": "You did that one yourself, and you did it again whenever you needed to. John baptized people himself, out in the river, and he told them they had to repent first.",
       "cam": [
-       34.0,
+       34.9,
+       31.45,
+       35.95,
+       32.1
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ],
+       [
+        "Jericho",
+        "t"
+       ],
+       [
+        "Bethabara",
+        "r",
+        "Bethabara, about here"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Jerusalem",
+         [
+          35.4,
+          31.83
+         ],
+         "Bethabara"
+        ],
+        "n": "The crowds",
+        "c": 1,
+        "f": 3
+       }
+      ],
+      "r": "luke/3:3",
+      "s": [
+       [
+        "S. Kent Brown, The Testimony of Luke, chapter 3, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+       ],
+       [
+        "“Miqvaot: Ritual Immersion Baths in Second Temple Jewish History,” BYU Studies",
+        "https://byustudies.byu.edu/article/miqvaot-ritual-immersion-baths-in-second-temple-intertestamental-jewish-history"
+       ]
+      ]
+     },
+     {
+      "y": "Joshua",
+      "x": "Now the river. This is about where Joshua brought Israel across into the promised land. The priests stepped in carrying the ark, and the water stopped, and everybody walked across on dry ground.",
+      "cam": [
+       34.9,
+       31.45,
+       35.95,
+       32.1
+      ],
+      "pin": [
+       [
+        "Jericho",
+        "l"
+       ],
+       [
+        "Bethabara",
+        "r",
+        "Bethabara, about here"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         [
+          35.72,
+          31.84
+         ],
+         "Bethabara",
+         "Jericho"
+        ],
+        "n": "Joshua and Israel",
+        "c": 2,
+        "f": 3
+       }
+      ],
+      "s": [
+       [
+        "Joshua 3:14–17",
+        "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=eng&id=p14-p17#p14"
+       ],
+       [
+        "“The Jordan River,” For the Strength of Youth, January 2023",
+        "https://www.churchofjesuschrist.org/study/ftsoy/2023/01/16-the-jordan-river?lang=eng"
+       ]
+      ]
+     },
+     {
+      "y": "Elijah",
+      "x": "Elijah came here too. He rolled up his coat and hit the water with it, and the river split. He and Elisha walked across, and then God took Elijah up to heaven.",
+      "cam": [
+       34.9,
+       31.45,
+       35.95,
+       32.1
+      ],
+      "pin": [
+       [
+        "Jericho",
+        "l"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Jericho",
+         [
+          35.55,
+          31.85
+         ],
+         [
+          35.68,
+          31.87
+         ]
+        ],
+        "n": "Elijah and Elisha",
+        "c": 3,
+        "f": 3
+       }
+      ],
+      "s": [
+       [
+        "2 Kings 2:4–11",
+        "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=eng&id=p4-p11#p4"
+       ]
+      ]
+     },
+     {
+      "y": "Naaman",
+      "x": "And there was Naaman. He ran the Syrian army, and he had leprosy. Elisha told him to go wash in the Jordan seven times. He got mad about it and almost went home. Then he did it, and he was healed.",
+      "cam": [
+       34.4,
+       31.5,
+       36.9,
+       33.8
+      ],
+      "pin": [
+       [
+        "Damascus",
+        "r"
+       ],
+       [
+        "Samaria",
+        "l"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Damascus",
+         [
+          35.7,
+          32.9
+         ],
+         "Samaria",
+         [
+          35.55,
+          32.2
+         ]
+        ],
+        "n": "Naaman",
+        "c": 0,
+        "f": 3
+       }
+      ],
+      "s": [
+       [
+        "2 Kings 5:9–14",
+        "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=eng&id=p9-p14#p9"
+       ]
+      ]
+     },
+     {
+      "y": "Herod’s son gets married",
+      "x": "Now the jail. Last week Herod’s son Antipas got Galilee, and he got this land across the river too. He falls in love with Herodias. She was already married to his brother, and he marries her anyway.",
+      "cam": [
+       34.2,
        31.05,
        36.3,
-       33.35
+       33.3
       ],
       "bl": [
-       [
-        35.0,
-        31.8,
-        62,
-        "Pilate",
-        3,
-        "c"
-       ],
        [
         35.35,
         32.8,
         24,
-        "Herod Antipas",
+        "Antipas",
         1,
         "c"
        ],
        [
         35.72,
-        31.75,
-        26,
-        "",
+        31.85,
+        24,
+        "Antipas",
         1,
-        "c"
-       ],
-       [
-        36.0,
-        33.05,
-        30,
-        "Philip",
-        2,
         "c"
        ]
       ],
-      "r": "luke/3:1-3",
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ]
+      ],
+      "more": [
+       "She was his niece too. Her grandpa was Herod the Great.",
+       "Antipas already had a wife, and her dad was a king. She found out and went home to him, and her dad went to war over it."
+      ],
+      "ms": [
+       [
+        "Josephus, Antiquities 18.5.1",
+        "https://penelope.uchicago.edu/josephus/ant-18.html"
+       ],
+       [
+        "“Herod the Great’s Building Program,” BYU Studies",
+        "https://byustudies.byu.edu/article/herod-the-greats-building-program"
+       ]
+      ],
       "s": [
        [
-        "Bible Dictionary, “Herod”",
-        "https://www.churchofjesuschrist.org/study/scriptures/bd/herod?lang=eng"
+        "Josephus, Antiquities 18.5.1",
+        "https://penelope.uchicago.edu/josephus/ant-18.html"
+       ],
+       [
+        "“Herod the Great’s Building Program,” BYU Studies",
+        "https://byustudies.byu.edu/article/herod-the-greats-building-program"
+       ]
+      ]
+     },
+     {
+      "y": "John tells him it’s wrong",
+      "x": "John says it right to him. “It is not lawful for thee to have her.” So Herod locks him up, way out here in a fort by the Dead Sea.",
+      "cam": [
+       34.9,
+       31.25,
+       36.1,
+       32.1
+      ],
+      "pin": [
+       [
+        "Jerusalem",
+        "l"
+       ],
+       [
+        "Bethabara",
+        "r",
+        "Bethabara, about here"
+       ],
+       [
+        "Machaerus",
+        "r"
+       ]
+      ],
+      "rt": [
+       {
+        "p": [
+         "Bethabara",
+         [
+          35.66,
+          31.72
+         ],
+         "Machaerus"
+        ],
+        "n": "John",
+        "c": 0,
+        "f": 3
+       }
+      ],
+      "r": "matt/14:3-4",
+      "more": [
+       "Josephus says Herod was scared too. So many people were listening to John that he thought they might turn on him."
+      ],
+      "ms": [
+       [
+        "Josephus, Antiquities 18.5.2",
+        "https://penelope.uchicago.edu/josephus/ant-18.html"
+       ],
+       [
+        "S. Kent Brown, The Testimony of Luke, chapter 3, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+       ]
+      ],
+      "s": [
+       [
+        "Bible Dictionary, “Machaerus”",
+        "https://www.churchofjesuschrist.org/study/scriptures/bd/machaerus?lang=eng"
+       ],
+       [
+        "RoseAnn Benson and Robert J. Matthews, “John the Baptist: The Miracle and the Mission,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/vol-10-no-2-2009/john-baptist-miracle-mission"
+       ]
+      ]
+     },
+     {
+      "y": "The birthday party",
+      "x": "Herodias hated John. So at Herod’s birthday, her daughter dances, and Herod says she can have anything she wants. Her mom tells her to ask for John’s head. And he does it.",
+      "cam": [
+       35.3,
+       31.35,
+       35.95,
+       31.85
+      ],
+      "pin": [
+       [
+        "Machaerus",
+        "t"
+       ]
+      ],
+      "bl": [
+       [
+        35.6241,
+        31.5674,
+        4,
+        "",
+        0,
+        "c"
+       ]
+      ],
+      "r": "matt/14:6-10",
+      "more": [
+       "Later on Herod’s army got wiped out. Josephus says some of the Jews thought God did that because of what he did to John.",
+       "Then Herodias talked him into asking Caesar for more. Caesar sent them both off to Gaul, same as his brother from last week."
+      ],
+      "ms": [
+       [
+        "Josephus, Antiquities 18.5.2",
+        "https://penelope.uchicago.edu/josephus/ant-18.html"
+       ],
+       [
+        "S. Kent Brown, The Testimony of Luke, chapter 3, BYU Studies",
+        "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+       ]
+      ],
+      "s": [
+       [
+        "RoseAnn Benson and Robert J. Matthews, “John the Baptist: The Miracle and the Mission,” BYU Religious Studies Center",
+        "https://rsc.byu.edu/vol-10-no-2-2009/john-baptist-miracle-mission"
        ]
       ]
      }
@@ -3439,20 +3857,21 @@ var LESSONS = [
    {
     "t": "map",
     "h": "Fun with Maps",
-    "sub": "Who came to the river",
+    "sub": "How far He came",
     "m": 1,
     "say": [
-     "Let it play. The words on the screen tell the story."
+     "So back up. John isn’t in jail yet. He’s at the river, and here comes Jesus.",
+     "If somebody asks, we don’t know the exact spot."
     ],
     "sc": [
      {
-      "y": "Jesus comes too",
-      "x": "People walked out to the river from Jerusalem and all over Judea. Jesus came down from Galilee. If it’s the same spot John 1 talks about, it was at least this far.",
+      "y": "Jesus walks to the river",
+      "x": "Jesus comes all the way down from Galilee to find John. In Hebrew, Jesus and Joshua are the same name. And President Nelson pointed out that this is pretty much the lowest fresh water on the earth.",
       "cam": [
-       34.0,
-       31.05,
+       34.3,
+       31.45,
        36.3,
-       33.35
+       33.0
       ],
       "pin": [
        [
@@ -3472,16 +3891,15 @@ var LESSONS = [
       "rt": [
        {
         "p": [
-         "Jerusalem",
-         "Bethabara"
-        ],
-        "n": "The crowds",
-        "c": 1,
-        "f": 3
-       },
-       {
-        "p": [
          "Nazareth",
+         [
+          35.5,
+          32.55
+         ],
+         [
+          35.54,
+          32.2
+         ],
          "Bethabara"
         ],
         "n": "Jesus",
@@ -3493,143 +3911,323 @@ var LESSONS = [
        "Nazareth",
        "Bethabara"
       ],
-      "r": "matt/3:5-13"
+      "r": "matt/3:13",
+      "s": [
+       [
+        "“The Jordan River,” For the Strength of Youth, January 2023",
+        "https://www.churchofjesuschrist.org/study/ftsoy/2023/01/16-the-jordan-river?lang=eng"
+       ],
+       [
+        "President Russell M. Nelson, in “Symbols in the New Testament,” Ensign, January 2019",
+        "https://www.churchofjesuschrist.org/study/ensign/2019/01/symbols-in-the-new-testament?lang=eng"
+       ]
+      ]
      }
     ]
    },
    {
-    "t": "draw",
-    "m": 6,
-    "h": "Draw what John said",
-    "cards": [
-     [
-      "Crooked road, made straight",
-      "luke/3:5"
-     ],
-     [
-      "Vipers running away",
-      "luke/3:7"
-     ],
-     [
-      "Stones turning into children",
-      "luke/3:8"
-     ],
-     [
-      "An ax at the root of a tree",
-      "luke/3:9"
-     ],
-     [
-      "Baptized with fire",
-      "luke/3:16"
-     ],
-     [
-      "A fan, wheat and chaff",
-      "luke/3:17"
-     ]
-    ],
-    "say": [
-     "Get one person up to draw and show them the card without the class seeing it.",
-     "They get sixty seconds and can’t write any letters.",
-     "Once somebody gets it, everybody looks for the verse.",
-     "For the fan in verse 17, it’s a pitchfork kind of thing.",
-     "You throw the wheat up in the air and the chaff blows away.",
-     "Nobody ever draws that one right."
-    ]
-   },
-   {
-    "t": "cards",
+    "t": "stop",
     "m": 3,
-    "h": "“What shall we do then?”",
-    "cards": [
-     [
-      "The crowd asked",
-      "If you have two coats, give one away. Same with food.",
-      "luke/3:10-11"
-     ],
-     [
-      "The tax collectors asked",
-      "“Exact no more than that which is appointed you.”",
-      "luke/3:12-13"
-     ],
-     [
-      "The soldiers asked",
-      "No violence, no false accusations, “and be content with your wages.”",
-      "luke/3:14"
-     ],
-     [
-      "You asked",
-      "What does he say to a student? To a roommate? To somebody four hours into their phone?",
-      "luke/3:8"
-     ]
+    "h": "John tries to talk Him out of it",
+    "ps": [
+     {
+      "h": "Jesus shows up",
+      "x": "John’s out in the river baptizing people who came to repent. Jesus walks up and asks John to baptize Him too.",
+      "r": "matt/3:13"
+     },
+     {
+      "h": "John says no",
+      "x": "John doesn’t want to do it. He tells Jesus it ought to be the other way around.",
+      "v": "matt/3:14"
+     },
+     {
+      "h": "Jesus says yes",
+      "x": "Jesus tells him to go ahead and do it. He says it’s part of doing everything God asked them to do. So John does it.",
+      "v": "matt/3:15"
+     },
+     {
+      "h": "So why did He do it?",
+      "ask": "Jesus never sinned. Why did He get baptized?",
+      "n": "Nephi asked the same question. He said Jesus was showing His Father that He’d obey Him, and He was showing us the way in.",
+      "r": "2-ne/31:6-9"
+     }
     ],
     "say": [
-     "He doesn’t tell any of them to quit their jobs.",
-     "He tells them to be honest at the job they have.",
-     "Leave the last card up and ask what he’d say to us."
-    ]
+     "Just tell it. There’s nothing to answer until the last screen.",
+     "Let them really try on this one before you show Nephi’s answer.",
+     "Then tap the verse and read 2 Nephi 31:7 and 9 together. Not many people know that’s in there."
+    ],
+    "hear": [
+     "“To be an example.” That’s right, and Nephi has more.",
+     "“Because God asked Him to.” That’s it.",
+     "“To get His sins forgiven.” Be nice about it. Nephi says He was holy."
+    ],
+    "go": "A few people have tried, and you’ve read what Nephi said."
    },
    {
-    "t": "verse",
-    "m": 4,
-    "h": "Jesus gets baptized",
-    "v": "matt/3:13-17",
-    "ask": "Where’s each member of the Godhead in this scene?",
+    "t": "watch",
+    "m": 2,
+    "h": "The Father talks",
+    "who": "The Church of Jesus Christ of Latter-day Saints",
+    "vid": "9_dr9njVzKM",
+    "ref": "matt/3:16-17",
+    "cl": "This is the Church’s Bible video. We’re starting right when John baptizes Him.",
     "say": [
-     "So Jesus is in the water, the Holy Ghost comes down like a dove, and the Father talks from heaven.",
-     "This is a good one to have ready if a friend asks why we don’t believe in the Trinity.",
-     "You can also ask why Jesus needed to be baptized at all.",
-     "John wonders the same thing in verse 14."
+     "It’s about 50 seconds.",
+     "Leave it quiet for a few seconds after it stops.",
+     "I got the times off the Church’s website. YouTube might be a few seconds different, so play it once before Sunday."
     ],
-    "pic": [
-     "jordan.jpg",
-     "A narrow brown river with reeds on both sides",
-     "This is the Jordan River at the traditional spot where Jesus was baptized.",
-     "Photo by Fallaner, CC BY-SA 4.0",
-     "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0577_Jordan_River_Kasr_al-Jahud_site_of_the_baptism_of_Jesus.jpg"
-    ]
+    "parts": [
+     {
+      "h": "The Father talks",
+      "s": 117,
+      "e": 166,
+      "d": "When have you felt like Heavenly Father was happy with you?"
+     }
+    ],
+    "hear": [
+     "It could be something little. That’s great.",
+     "If nobody talks, go first."
+    ],
+    "go": "One or two people have shared. If the video doesn’t work, read Matthew 3:16–17 and ask it anyway."
    },
    {
     "t": "diff",
-    "m": 4,
-    "say": [
-     "Point back at the verses you just read. All three of Them are there.",
-     "A lot of people think we don’t believe in Jesus because of this one, so it’s a good one to be able to explain.",
-     "If somebody asks why Jesus got baptized, read 2 Nephi 31:5–9."
+    "m": 2,
+    "h": "Do you have to be baptized?",
+    "o": "Catholics believe you need it to be saved, if you’ve heard about it and you can ask for it. They also say God can save people without it.",
+    "os": [
+     [
+      "Catechism of the Catholic Church, 1257",
+      "http://www.scborromeo.org/ccc/para/1257.htm"
+     ]
     ],
-    "h": "Are the Father, the Son and the Holy Ghost one being?",
-    "o": "Catholics and most Protestants believe in the Trinity, which is one God in three persons who share the same divine nature.",
-    "ol": "What other Christians believe",
+    "p": "Presbyterians believe it’s a big sin to skip it, but you can still be saved without it.",
+    "ps": [
+     [
+      "Westminster Confession of Faith, chapter 28, part 5 (Presbyterian)",
+      "https://opc.org/wcf.html"
+     ]
+    ],
+    "u": "Everybody needs it. And if somebody never got the chance, we get baptized for them in the temple.",
+    "v": "john/3:5",
+    "x": "Our baptism and confirmation is the gateway into His kingdom.",
+    "who": "Elder Robert D. Hales",
+    "tk": "“The Covenant of Baptism: To Be in the Kingdom and of the Kingdom,” October 2000",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2000/10/the-covenant-of-baptism-to-be-in-the-kingdom-and-of-the-kingdom?lang=eng",
+    "ask": "Who in your family would you want to do this for?",
+    "say": [
+     "This one can be tender. Somebody in there probably lost a person who was never baptized.",
+     "We’re not saying those people are lost. That’s why we have temples.",
+     "The temple part is in Doctrine and Covenants 128."
+    ],
+    "hear": [
+     "Somebody might tell you about a grandma or a dad. Let them.",
+     "“What if they don’t want it?” They still get to choose."
+    ],
+    "go": "One or two people have said somebody."
+   },
+   {
+    "t": "diff",
+    "m": 2,
+    "h": "Who can baptize you?",
+    "o": "For Catholics it’s a bishop, a priest or a deacon. In an emergency anybody can do it, even somebody who was never baptized.",
+    "os": [
+     [
+      "Catechism of the Catholic Church, 1256",
+      "http://www.scborromeo.org/ccc/para/1256.htm"
+     ]
+    ],
+    "p": "For Presbyterians it has to be a minister who’s been called to do it.",
+    "ps": [
+     [
+      "Westminster Confession of Faith, chapter 28, part 2 (Presbyterian)",
+      "https://opc.org/wcf.html"
+     ]
+    ],
+    "u": "It has to be somebody with the priesthood from God. John had it. In 1829 he came back and gave it to Joseph Smith and Oliver Cowdery.",
+    "v": "dc/13:1",
+    "x": "…his name was John, the same that is called John the Baptist in the New Testament",
+    "who": "Joseph Smith",
+    "tk": "Joseph Smith—History 1:72",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p68-p72#p68",
+    "ask": "Who baptized you, and what do you remember about it?",
+    "say": [
+     "This is the same John. The guy who baptized Jesus is the one who brought it back.",
+     "That was May 15, 1829.",
+     "If somebody in class hasn’t been baptized, ask about one they’ve been to."
+    ],
+    "hear": [
+     "“My dad.” “The missionaries.” Ask what they remember.",
+     "If somebody got baptized in another church, ask about that too. It mattered to them."
+    ],
+    "go": "Two or three people have shared."
+   },
+   {
+    "t": "diff",
+    "m": 2,
+    "h": "Who was there that day?",
+    "o": "Catholics believe the Father, the Son and the Holy Ghost are one God in three persons, and they’re all the same substance.",
     "os": [
      [
       "Catechism of the Catholic Church, 253",
       "http://www.scborromeo.org/ccc/para/253.htm"
      ],
      [
-      "Baptist Faith and Message (Southern Baptist)",
-      "https://bfm.sbc.net/bfm2000/"
+      "Catechism of the Catholic Church, 254",
+      "http://www.scborromeo.org/ccc/para/254.htm"
      ]
     ],
-    "u": "They’re three separate beings who are completely united. At the baptism Jesus is in the water, the Father speaks from heaven, and the Holy Ghost comes down like a dove.",
+    "p": "Presbyterians say it almost the same way. Three persons, “of one substance, power, and eternity.”",
+    "ps": [
+     [
+      "Westminster Confession of Faith, chapter 2, part 3 (Presbyterian)",
+      "https://opc.org/wcf.html"
+     ]
+    ],
+    "u": "They’re three separate people who want the same thing. Jesus is in the water, the Holy Ghost comes down, and the Father talks from heaven.",
     "v": "matt/3:16-17",
-    "x": "the Father, the Son, and the Holy Ghost are separate persons, three divine beings",
-    "who": "Elder Jeffrey R. Holland",
-    "tk": "“The Only True God and Jesus Christ Whom He Hath Sent,” October 2007",
-    "url": "https://www.churchofjesuschrist.org/study/general-conference/2007/10/the-only-true-god-and-jesus-christ-whom-he-hath-sent?lang=eng",
-    "ask": "How does it change your prayers to know They’re separate?",
-    "vid": "8B2pqYPAtmM",
-    "s": 363,
-    "e": 396
+    "x": "The Father has a body of flesh and bones as tangible as man’s",
+    "who": "Joseph Smith",
+    "tk": "Doctrine and Covenants 130:22",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng&id=p22#p22",
+    "ask": "When you pray, how does it help to know who you’re talking to?",
+    "say": [
+     "Be fair about this one. They don’t believe it’s one person with three names. They believe it’s three persons and one God.",
+     "The difference is that we believe they’re three separate beings, and the Father and Jesus both have bodies."
+    ],
+    "hear": [
+     "“He’s my real Father.”",
+     "“He looks like us.”",
+     "“So who do I pray to?” The Father, in the name of Jesus Christ."
+    ],
+    "go": "A couple of people have answered."
+   },
+   {
+    "t": "diff",
+    "m": 0,
+    "h": "Should you baptize a baby?",
+    "o": "Catholics baptize babies soon after they’re born. They believe we’re born with original sin, and baptism frees you from it.",
+    "os": [
+     [
+      "Catechism of the Catholic Church, 1250",
+      "http://www.scborromeo.org/ccc/para/1250.htm"
+     ]
+    ],
+    "p": "Presbyterians baptize babies if the mom or dad believes. Baptists don’t. They wait until you believe it yourself.",
+    "ps": [
+     [
+      "Westminster Confession of Faith, chapter 28, part 4 (Presbyterian)",
+      "https://opc.org/wcf.html"
+     ],
+     [
+      "The Baptist Faith and Message, article 7 (Baptist)",
+      "https://mbcpathway.com/?p=44815"
+     ]
+    ],
+    "u": "Little kids can’t sin, so they don’t need it yet. Jesus already took care of them. We wait until they’re eight.",
+    "v": "moro/8:11-12",
+    "x": "…their children shall be baptized for the remission of their sins when eight years old",
+    "who": "The Lord, to Joseph Smith in 1831",
+    "tk": "Doctrine and Covenants 68:27",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/68?lang=eng&id=p25-p28#p25",
+    "ask": "What does it tell you about God, that little kids are already okay with Him?",
+    "say": [
+     "You can trade this one for any of the other three. They’re all about two minutes.",
+     "Be really careful here. Somebody in the room may have lost a baby, and Moroni 8 is good news for them.",
+     "Parents who baptize a baby love that baby. Don’t pick on them."
+    ],
+    "hear": [
+     "“He’s fair.”",
+     "“I don’t have to worry about them.”"
+    ],
+    "go": "A couple of people have answered."
+   },
+   {
+    "t": "verse",
+    "m": 1,
+    "h": "What Jesus said about it",
+    "v": "2-ne/31:12",
+    "ask": "What’s something you’ve seen Jesus do that you’re trying to do too?",
+    "say": [
+     "Nephi heard Jesus say this himself.",
+     "Read it slow. “Follow me, and do the things which ye have seen me do.”"
+    ],
+    "hear": [
+     "“Be patient with people.”",
+     "“Do what God asks, even when I don’t see why.” That’s what He did at the river."
+    ],
+    "go": "One or two people have answered. Then say in your own words what being baptized means to you."
    },
    {
     "t": "close",
-    "m": 2,
-    "h": "This week",
-    "inv": "Pick one thing you want to change, and start before Wednesday.",
-    "v": "luke/3:5-6",
+    "m": 1,
+    "h": "Tell a friend",
+    "inv": "A friend says, “I got baptized when I was a baby. Why would I do it again?” Tell them what you’d say.",
+    "v": "a-of-f/1:5",
     "say": [
-     "Have them pick something small enough that they’ll really do it."
-    ]
+     "Have somebody answer it out loud.",
+     "Nobody’s saying the first one didn’t matter to their family. We’re talking about who has the authority to do it.",
+     "Tell them what we’re reading next week."
+    ],
+    "hear": [
+     "“I’d want it done the way Jesus did it.”",
+     "“I’d just invite them to come see one.” That’s what Philip would do."
+    ],
+    "go": "They know what we’re reading next week.",
+    "do": "This week: tell one person about the day you got baptized. Find a picture if you’ve got one."
    }
+  ],
+  "aims": [
+   "Jesus got baptized to do what His Father asked, and to show us the way in.",
+   "The Jordan River had a big history before Jesus ever walked up to it.",
+   "You can say what we believe about baptism and be kind about what somebody else believes.",
+   "Tell one person this week about the day you got baptized."
+  ],
+  "theme": "When you get baptized, you’re following Jesus into the water and promising to keep following Him.",
+  "more": [
+   [
+    "Elder Robert D. Hales, “The Covenant of Baptism,” October 2000",
+    "https://www.churchofjesuschrist.org/study/general-conference/2000/10/the-covenant-of-baptism-to-be-in-the-kingdom-and-of-the-kingdom?lang=eng"
+   ],
+   [
+    "RoseAnn Benson and Robert J. Matthews, “John the Baptist: The Miracle and the Mission,” BYU Religious Studies Center",
+    "https://rsc.byu.edu/vol-10-no-2-2009/john-baptist-miracle-mission"
+   ],
+   [
+    "“Miqvaot: Ritual Immersion Baths in Second Temple Jewish History,” BYU Studies",
+    "https://byustudies.byu.edu/article/miqvaot-ritual-immersion-baths-in-second-temple-intertestamental-jewish-history"
+   ],
+   [
+    "S. Kent Brown, The Testimony of Luke, chapter 3, BYU Studies",
+    "https://byustudies.byu.edu/online-book/the-testimony-of-luke/luke-chapter-3-104"
+   ],
+   [
+    "President Russell M. Nelson, in “Symbols in the New Testament,” Ensign, January 2019",
+    "https://www.churchofjesuschrist.org/study/ensign/2019/01/symbols-in-the-new-testament?lang=eng"
+   ],
+   [
+    "The Baptism of Jesus, the Church’s Bible video",
+    "https://www.churchofjesuschrist.org/media/video/2011-10-0024-the-baptism-of-jesus?lang=eng"
+   ]
+  ],
+  "asks": [
+   [
+    "Did Jesus need to be forgiven of something?",
+    "No. 2 Nephi 31:7 says He was holy. He did it to obey His Father and to show us how."
+   ],
+   [
+    "Was it a real dove?",
+    "Joseph Smith said the Holy Ghost is a person and doesn’t turn into a dove. The dove was the sign, so John would know."
+   ],
+   [
+    "Moroni 8 sounds really hard on people who baptize babies. Is that fair?",
+    "It is hard. Mormon’s mad at the idea that God would turn a baby away. A mom and dad who baptize their baby love that baby. So say what we believe, and leave the parents out of it."
+   ],
+   [
+    "What about people who never got the chance?",
+    "That’s what baptisms in the temple are for. Paul brings it up in 1 Corinthians 15:29, and Doctrine and Covenants 128 explains it. They still get to choose."
+   ]
   ]
  },
  {
