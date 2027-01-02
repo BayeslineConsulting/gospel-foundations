@@ -2,7 +2,12 @@
 (function(){
 var SB="https://vhbncufczlnqunzissby.supabase.co/rest/v1/rpc/",KEY="sb_publishable_YirfKFUucGoRXQaakxEljQ_0VEmo0qP";
 var QUIZ=window.QUIZ||{},SH=["▲","◆","●","■"],app=document.getElementById("app"),P=new URLSearchParams(location.search);
-function rpc(fn,body){return fetch(SB+fn,{method:"POST",headers:{"apikey":KEY,"Authorization":"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j&&j.message||"error");return j})})}
+// A request that never gets an answer (weak Wi-Fi, or a phone moving between Wi-Fi and cell data) is dropped after a few
+// seconds so the next one can go out. Moving the game along gets longer, because sending that twice would skip a step.
+function limit(go,ms){return new Promise(function(ok,no){var c=window.AbortController?new AbortController():null,t=setTimeout(function(){no(new Error("no answer"));if(c)c.abort()},ms);
+  go(c?c.signal:undefined).then(function(v){clearTimeout(t);ok(v)},function(e){clearTimeout(t);no(e)})})}
+function rpc(fn,body){return limit(function(sig){return send(fn,body,sig)},/^quiz_(next|create)$/.test(fn)?15000:6000)}
+function send(fn,body,sig){return fetch(SB+fn,{signal:sig,method:"POST",headers:{"apikey":KEY,"Authorization":"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j&&j.message||"error");return j})})}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -35,9 +40,11 @@ function host(n){
   function mix(q){var idx=shuf(q.o.map(function(_,i){return i}));return {q:q.q,o:idx.map(function(i){return q.o[i]}),a:idx.indexOf(q.a),n:q.n,r:q.r}}
   function create(){view="";rpc("quiz_create",{p_lesson:+n,p_questions:L.qs.map(mix)}).then(function(g){code=g.code;key=g.host_key;ls(HK,JSON.stringify({code:code,key:key}));poll()}).catch(function(e){app.innerHTML='<p class="pad">Could not start the game: '+esc(e.message)+'</p>'})}
   function start(){var saved=null;try{saved=JSON.parse(ls(HK)||"null")}catch(e){}
-    if(saved&&saved.code){rpc("quiz_state",{p_code:saved.code}).then(function(st){if(st.lesson==+n&&/^(lobby|question|reveal)$/.test(st.state)){code=saved.code;key=saved.key;poll()}else create()}).catch(create)}else create()}
-  function poll(){clearTimeout(timer);rpc("quiz_state",{p_code:code}).then(onState).catch(function(){}).then(function(){timer=setTimeout(poll,700)})}
-  function next(){if(busy)return;busy=true;rpc("quiz_next",{p_code:code,p_key:key}).then(function(){busy=false;poll()}).catch(function(){busy=false})}
+    if(saved&&saved.code){rpc("quiz_state",{p_code:saved.code}).then(function(st){if(st.lesson==+n&&/^(lobby|question|reveal)$/.test(st.state)){code=saved.code;key=saved.key;poll()}else create()}).catch(function(){if(!app.innerHTML)app.innerHTML='<p class="pad">Could not connect. Still trying.</p>';setTimeout(start,2000)})}else create()}
+  var turn=0;
+  function poll(){clearTimeout(timer);var me=++turn;rpc("quiz_state",{p_code:code}).then(function(x){if(me===turn)onState(x)}).catch(function(){}).then(function(){if(me===turn)timer=setTimeout(poll,700)})}
+  window.addEventListener("online",function(){if(code)poll()});
+  function next(){if(busy)return;busy=true;rpc("quiz_next",{p_code:code,p_key:key}).then(function(){busy=false;poll()}).catch(function(){busy=false;var g=$("go");if(g)g.disabled=false})}
   function top(left){return '<div class="top"><span>'+left+'</span><span class="r"><button class="icon" id="snd" title="Sound (M)">'+(muted?"🔇":"🔊")+'</button><button class="icon" id="fs" title="Full screen (F)">⛶</button></span></div>'}
   function qlabel(){return nameOf(n)+' · Question '+(s.q_index+1)+' of '+s.total}
   function tiles(opts,ans,dist){return '<div class="tiles">'+opts.map(function(t,i){var c="tile o"+i;if(ans!=null)c+=i===ans?" right":" dim";return '<div class="'+c+'"><span class="sh">'+SH[i]+'</span><span>'+esc(t)+'</span>'+(dist?'<span class="n">'+dist[i]+'</span>':'')+'</div>'}).join("")+'</div>'}
@@ -145,7 +152,9 @@ function byLesson(n){
 // ================= PLAYER (phones) =================
 function player(code,lesson){
   var pid=ls("gfq-"+code),s=null,view="",viewQ=-2,openAt=0,endAt=0,locked=-1,myPick=null,timer=null,stop=false;
-  function poll(){if(stop)return;clearTimeout(timer);rpc("quiz_state",{p_code:code,p_player:pid}).then(onState).catch(function(){}).then(function(){if(!stop)timer=setTimeout(poll,800)})}
+  var turn=0;
+  function poll(){if(stop||!pid)return;clearTimeout(timer);var me=++turn;rpc("quiz_state",{p_code:code,p_player:pid}).then(function(x){if(me===turn&&!stop)onState(x)}).catch(function(){}).then(function(){if(me===turn&&!stop)timer=setTimeout(poll,800)})}
+  window.addEventListener("online",poll);document.addEventListener("visibilitychange",function(){if(!document.hidden&&pid)poll()});
   function onState(st){s=st;var n=lesson||s.lesson;
     if(s.state==="missing"||s.state==="closed"){stop=true;ls("gfq-"+code,null);if(n)return byLesson(n);app.innerHTML='<div class="ph"><div class="center"><h1>That game has ended</h1><a class="btn" href="index.html">Go to the lessons</a></div></div>';return}
     if(!s.me){stop=true;ls("gfq-"+code,null);if(n)return byLesson(n);return}

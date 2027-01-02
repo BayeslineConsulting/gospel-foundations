@@ -12,7 +12,7 @@ label{font:600 16px/1.3 var(--sans)}input{display:block;width:100%;margin-top:8p
 </style></head><body><header hidden><span id="n"></span><b id="p"></b></header><main id="a" aria-live="polite"><p class="s">One second…</p></main>
 <script src="quizkeys.js"></script><script>
 (function(){
-var A=document.getElementById('a'),H=document.querySelector('header'),P=new URLSearchParams(location.search),day=P.get('d')||'',num=+day.replace(/-/g,''),K='cfmp-'+day,sig='',tm=0,sent=null,T0=0;
+var A=document.getElementById('a'),H=document.querySelector('header'),P=new URLSearchParams(location.search),day=P.get('d')||'',num=+day.replace(/-/g,''),K='cfmp-'+day,sig='',tm=0,sent=null,T0=0,turn=0,tried='';
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function ls(v){try{if(v===undefined)return JSON.parse(localStorage.getItem(K)||'null');localStorage.setItem(K,JSON.stringify(v))}catch(e){if(v)ls.v=v;return ls.v||null}if(v)ls.v=v;return ls.v||null}
 var me=ls();
@@ -24,10 +24,10 @@ function find(){QZ('quiz_current',{p_lesson:num}).then(function(c){
  form(c)}).catch(function(){paint('net','<h1>It couldn’t connect</h1><p>Check your internet. It’ll keep trying.</p>');later(find,3000)})}
 function form(c,msg){H.hidden=true;sig='form';A.innerHTML='<h1>What’s your first name?</h1>'+(msg?'<p>'+esc(msg)+'</p>':'')+'<form><label>First name<input maxlength="24" autocomplete="given-name" autocapitalize="words" value="'+esc(me&&me.name||'')+'"></label><button class="m" style="margin-top:16px">Join the quiz</button></form>';
  A.querySelector('form').onsubmit=function(e){e.preventDefault();var v=A.querySelector('input').value.trim();if(!v)return A.querySelector('input').focus();A.querySelector('button').disabled=true;
-  QZ('quiz_state',{p_code:c}).then(function(x){var used=(x.names||[]).some(function(n){return n.toLowerCase()===v.toLowerCase()});if(used)return form2(c,v);
-   return QZ('quiz_join',{p_code:c,p_name:v}).then(function(id){me={code:c,id:id,name:v,ok:{}};ls(me);sig='';poll()})}).catch(function(){form(c,'That didn’t work. Try it again.')})}}
+  QZ('quiz_state',{p_code:c}).then(function(x){var used=(x.names||[]).some(function(n){return n.toLowerCase()===v.toLowerCase()});if(used&&tried!==c+v)return form2(c,v);
+   tried=c+v;return QZ('quiz_join',{p_code:c,p_name:v}).then(function(id){me={code:c,id:id,name:v,ok:{}};ls(me);sig='';poll()})}).catch(function(){form(c,'That didn’t work. Try it again.')})}}
 function form2(c,v){me={name:v};form(c,'Somebody already has that name. Add your last initial.')}
-function poll(){clearTimeout(tm);QZ('quiz_state',{p_code:me.code,p_player:me.id}).then(draw).catch(function(){}).then(function(){if(me&&me.id)later(poll,1000)})}
+function poll(){clearTimeout(tm);var n=++turn;QZ('quiz_state',{p_code:me.code,p_player:me.id}).then(function(x){if(n===turn)draw(x)}).catch(function(){}).then(function(){if(n===turn&&me&&me.id)later(poll,1000)})}
 function ord(n){var t=n%100;return n+(t>10&&t<14?'th':['th','st','nd','rd'][n%10]||'th')}
 function draw(x){
  if(x.state==='missing'||x.state==='closed'||!x.me){me={name:me.name};sig='';clearTimeout(tm);return setTimeout(find,0)}
@@ -46,5 +46,6 @@ function draw(x){
  if(x.state==='done'){var n=0;for(var k in me.ok)n+=me.ok[k];paint('d','<h1>That’s it, '+esc(m.name)+'</h1><p class="sc">'+m.score.toLocaleString()+'</p><p>You got '+n+' out of '+x.total+' right, and you came in '+ord(m.rank)+' out of '+x.players+'.</p>');me.id&&later(function(){},0)}}
 if(!num)A.innerHTML='<h1>Scan the code on the TV</h1>';else if(me&&me.id&&me.code)poll();else find();
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&me&&me.id)poll()});
+addEventListener('online',function(){if(me&&me.id)poll()});
 })();
 </script></body></html>
