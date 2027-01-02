@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Sunday Class</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Put our Sunday School class on your phone. It opens right to this week’s lesson.">
+<meta property="og:title" content="Our Sunday Class"><meta property="og:description" content="Put it on your phone. It opens right to this week’s lesson.">
+<meta property="og:image" content="https://www.gospel-foundations.com/app-512.png">
+<meta name="theme-color" content="#1B5288">
+<link rel="manifest" href="/app.webmanifest" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="/app-180.png"><link rel="icon" href="/app-icon.svg" type="image/svg+xml">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Sunday Class">
+<style>
+:root{--gold:#E3BC5C;--cream:#FBF6E9;--ink:#13283D;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:#0A2239;color:var(--cream);font:18px/1.5 var(--sans)}
+.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:linear-gradient(#1B5288,#123A60 55%,#0D2C4A);display:flex;flex-direction:column;padding-top:calc(env(safe-area-inset-top) + clamp(18px,6svh,64px))}
+.star{display:block;width:clamp(96px,21svh,190px);height:auto;margin:0 auto clamp(12px,3svh,28px)}
+.top{text-align:center;padding:0 24px}
+.land{display:block;flex:1 1 120px;min-height:110px;width:100%;margin-top:20px;overflow:visible}
+h1{font:600 clamp(34px,9vw,52px)/1.1 var(--serif);margin:0 0 10px;text-wrap:balance}.top p{margin:0 auto;max-width:22em;color:#D5E3F1}
+.do{background:#0A2239;padding:6px 24px calc(env(safe-area-inset-bottom) + 24px)}.do>div{display:grid;gap:12px;max-width:380px;margin:0 auto}
+button,a.b{appearance:none;display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border-radius:14px;border:0;font:600 18px/1.2 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap}
+.go{background:var(--gold);color:var(--ink);box-shadow:0 1px 2px #06182a99,0 10px 24px #06182a66}.line,a.line{background:#0A2239b3;color:var(--cream);border:1px solid #6f95ba!important}
+.txt{background:none;color:#D5E3F1;min-height:44px;font-weight:500;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.star{animation:glow 5s ease-in-out infinite}@keyframes glow{50%{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){.star{animation:none}}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;border-radius:22px 22px 0 0;background:var(--cream);color:var(--ink);box-shadow:0 -2px 6px #06182a33,0 -18px 50px #06182a80}
+dialog::backdrop{background:#06182acc}.in{padding:26px 24px calc(env(safe-area-inset-bottom) + 24px)}
+h2{font:600 27px/1.15 var(--serif);margin:0 0 16px}
+ol{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:14px}li{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:center}
+li span{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#E6EDF4;color:#1F5C99}li svg{width:25px;height:25px}li img{width:46px;height:46px;border-radius:11px;display:block}
+li small{display:block;font-size:15px;color:#4B5F73}.in .line{width:100%;background:#fff;color:var(--ink);border-color:#9DB1C5!important}
+.qr{width:220px;margin:0 auto 18px}.qr svg,.qr img{display:block;width:100%;height:auto}
+@media(min-width:700px){dialog{margin:auto;border-radius:22px}}
+</style></head><body>
+<main class="hero">
+<div class="top"><svg class="star" viewBox="0 0 200 200" aria-hidden="true"><polygon points="100,2 114,86 198,100 114,114 100,198 86,114 2,100 86,86" fill="#E3BC5C"/></svg><h1>Our Sunday class, on your phone</h1><p>It opens right to this week’s lesson.</p></div>
+<svg class="land" viewBox="0 0 400 260" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M-800 70C-500 0 -100 10 130 52S520 90 1200 20H3000V262H-3000V70Z" fill="#2E6CA6"/><path d="M-800 190C-400 110 60 120 210 164S560 190 1200 130H3000V262H-3000V190Z" fill="#0A2239"/><path d="M166 262C176 216 242 200 226 162S160 108 186 62L200 65C196 112 260 122 268 168S216 222 234 262Z" fill="#FBF6E9"/></svg>
+<div class="do"><div><button class="go" id="add">Add it to my phone</button><a class="b line" href="/">Just open it</a><button class="txt" id="send" hidden>Send this to somebody</button></div></div>
+</main>
+<dialog id="how" aria-labelledby="ht"><div class="in"><h2 id="ht"></h2><div id="hb"></div><form method="dialog"><button class="line">Close</button></form></div></dialog>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1),droid=/Android/.test(ua),ask=null;
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){location.replace('/');return}
+var I={share:'<path d="M12 15V3m0 0L8 7m4-4 4 4M6 11H5v10h14V11h-1"/>',plus:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8m-4-4h8"/>',dots:'<path d="M12 5h.01M12 12h.01M12 19h.01" stroke-width="3.4"/>'};
+function li(i,t,s){return '<li><span>'+(I[i]?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[i]+'</svg>':'<img src="/app-180.png" alt="">')+'</span><div>'+t+(s?'<small>'+s+'</small>':'')+'</div></li>'}
+var H=ios?['Three taps','<ol>'+li('share','Tap the Share button','If you don’t see it, tap the three dots first.')+li('plus','Tap Add to Home Screen','You might have to scroll down a little.')+li('','Tap Add','Then look for this on your phone.')+'</ol>']
+ :droid?['Three taps','<ol>'+li('dots','Tap the three dots at the top')+li('plus','Tap Add to Home screen','It might say Install app.')+li('','Tap Add or Install','Then look for this on your phone.')+'</ol>']
+ :['Scan this with your phone','<div class="qr" id="qr"></div>'];
+function open(){$('ht').textContent=H[0];$('hb').innerHTML=H[1];$('how').showModal();var q=$('qr');if(q){var s=document.createElement('script');s.src='/qr.js';s.onload=function(){var c=qrcode(0,'M');c.addData(location.origin+'/app');c.make();q.innerHTML=c.createSvgTag({cellSize:6,margin:12,scalable:true})};document.head.appendChild(s)}}
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();ask=e});
+$('add').onclick=function(){if(ask){ask.prompt();ask.userChoice.then(function(){ask=null})}else open()};
+$('how').onclick=function(e){if(e.target===$('how'))$('how').close()};
+if(navigator.share){$('send').hidden=false;$('send').onclick=function(){navigator.share({title:'Our Sunday Class',url:location.origin+'/app'}).catch(function(){})}}
+})();
+</script></body></html>

@@ -21,6 +21,10 @@ Richard wants unfinished lessons closed and the site out of search: build.js has
 - quizlive.js, assets/quiz-live.js, assets/quiz-live.css: the live quiz (TV: quiz.html?host=N, phones: ?l=N)
 - assets/site.js, assets/site.css: timer, Present mode, scripture panel, on-page quiz, share page
 
+## The phone app
+`/app` (cfm-2027/app.html) helps people put the class site on their Home Screen. The icon and name come from
+app.webmanifest and app-*.png. There is no offline copy on purpose, so everybody always gets the newest lesson.
+
 ## Live quiz database
 Supabase project `gospel-foundations-quiz`. The page only calls the quiz_* functions; the tables are closed to the public.
 THE PAGE AND THE DATABASE MUST SHIP TOGETHER. In December 2026 the database was upgraded and the page was not,
