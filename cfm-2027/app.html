@@ -13,10 +13,10 @@
 <style>
 :root{--gold:#E3BC5C;--cream:#FBF6E9;--ink:#13283D;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
 *{box-sizing:border-box}body{margin:0;background:#171513;color:var(--cream);font:18px/1.5 var(--sans)}
-@font-face{font-family:Come;src:url(/come.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Come;src:url(/come2.woff2) format("woff2");font-weight:500;font-display:swap}
 .hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:#C9CDD3;display:flex;flex-direction:column;padding-top:calc(env(safe-area-inset-top) + clamp(8px,2svh,24px))}
 .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:92% 50%}
-h1{position:relative;margin:0;padding:clamp(14px,3svh,34px) 16px 0;text-align:center;color:#16283A;font:700 clamp(60px,17.5vw,104px)/.84 Come,var(--serif);letter-spacing:-.01em}h1 span{display:block}
+h1{position:relative;margin:0;padding:clamp(26px,8svh,76px) 8px 0;text-align:center;text-transform:uppercase;color:#46546A;font:500 clamp(20px,6.4vw,32px)/1.2 Come,var(--serif);letter-spacing:.2em;text-indent:.2em;white-space:nowrap}
 .do{position:relative;margin-top:auto;background:linear-gradient(#17151300,#171513a6 24%,#171513d9 50%,#171513f2);padding:96px 24px calc(env(safe-area-inset-bottom) + 24px)}.do p{margin:0 0 6px;text-align:center;text-wrap:balance;color:#F7F1E4}.do>div{display:grid;gap:12px;max-width:380px;margin:0 auto}
 button,a.b{appearance:none;display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border-radius:14px;border:0;font:600 18px/1.2 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap}
 .go{background:var(--gold);color:var(--ink);box-shadow:0 1px 2px #06182a99,0 10px 24px #06182a66}.line,a.line{background:#17151380;color:var(--cream);border:1px solid #C9C1B5!important}
@@ -30,11 +30,11 @@ li span{display:grid;place-items:center;width:46px;height:46px;border-radius:12p
 li small{display:block;font-size:15px;color:#4B5F73}.in .line{width:100%;background:#fff;color:var(--ink);border-color:#9DB1C5!important}
 .qr{width:220px;margin:0 auto 18px}.qr svg,.qr img{display:block;width:100%;height:auto}
 @media(min-width:700px){dialog{margin:auto;border-radius:22px}}
-@media(min-width:700px){.pic{object-position:50% 22%}.do{background:none;padding-bottom:40px}.do>div{max-width:430px;padding:22px 26px 14px;border-radius:20px;background:#171513cc}h1{font-size:clamp(84px,9vw,120px)}h1 span{display:inline}}
+@media(min-width:700px){.pic{object-position:50% 22%}.do{background:none;padding-bottom:40px}.do>div{max-width:430px;padding:22px 26px 14px;border-radius:20px;background:#171513cc}h1{font-size:clamp(44px,4.6vw,64px);letter-spacing:.3em;text-indent:.3em}}
 </style></head><body>
 <main class="hero">
 <picture><source media="(min-width:700px)" srcset="/come-square.jpg"><img class="pic" src="/come-tall.jpg" alt="An empty fishing boat on the shore with a net over its side, and three men walking away down the beach"></picture>
-<h1>Come, <span>follow me</span></h1>
+<h1>Come, follow me</h1>
 <div class="do"><div><p>Put our Sunday class on your phone. It opens right to this week’s lesson.</p><button class="go" id="add">Add it to my phone</button><a class="b line" href="/">Just open it</a><button class="txt" id="send" hidden>Send this to somebody</button></div></div>
 </main>
 <dialog id="how" aria-labelledby="ht"><div class="in"><h2 id="ht"></h2><div id="hb"></div><form method="dialog"><button class="line">Close</button></form></div></dialog>
