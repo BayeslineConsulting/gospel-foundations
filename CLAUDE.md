@@ -45,6 +45,8 @@ and phones locked up whenever someone tapped during the get-ready countdown.
 - Quiz: the right answer is never obviously the longest, wrong answers are believable, and the note teaches something.
 
 ## Rules for the look
+- The class timer stays top middle, on top of everything, at any zoom. Richard has asked for this more than once. Nothing
+  may cover it (verse sheets included) and no heading may sit under it. Test it at pinch 1x and 2.5x on every step of a new lesson.
 - Colors come from the variables at the top of site.css. Grays are tinted blue; gold is the only accent.
 - Nothing scrolls sideways on a phone. No text under 14px. Honor prefers-reduced-motion.
 
