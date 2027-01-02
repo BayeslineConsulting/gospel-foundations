@@ -25,6 +25,13 @@ Richard wants unfinished lessons closed and the site out of search: build.js has
 `/app` (cfm-2027/app.html) helps people put the class site on their Home Screen. The icon and name come from
 app.webmanifest and app-*.png. There is no offline copy on purpose, so everybody always gets the newest lesson.
 
+The picture is a made-up photo (not a real place or real people) of Matthew 4:18-22. Richard picked it January 2, 2027.
+
+## The tabs
+Gospel Foundations, New Testament, Book of Mormon, Doctrine and Covenants, Old Testament: the TABS list in build.js.
+This year's class is always the home page, so the phone app opens to it. Swap it every January.
+The years on the later tabs are our guess from the Church's last four years. Check when the Church announces the next one.
+
 ## Live quiz database
 Supabase project `gospel-foundations-quiz`. The page only calls the quiz_* functions; the tables are closed to the public.
 THE PAGE AND THE DATABASE MUST SHIP TOGETHER. In December 2026 the database was upgraded and the page was not,
