@@ -36,6 +36,8 @@ The years on the later tabs are our guess from the Church's last four years. Che
 Supabase project `gospel-foundations-quiz`. The page only calls the quiz_* functions; the tables are closed to the public.
 THE PAGE AND THE DATABASE MUST SHIP TOGETHER. In December 2026 the database was upgraded and the page was not,
 and phones locked up whenever someone tapped during the get-ready countdown.
+The 2027 screen remembers its running quiz for five hours, so a closed tab picks up where it was (Dec 31, 2026).
+db/2026-12-30-protect-running-quiz.sql is NOT live yet: put it in only after the launch-fixes page is live, and not on a Sunday.
 
 ## Rules for the content
 - Never invent a quote, a date, a verse, or a video link. Check scripture word for word at churchofjesuschrist.org.
@@ -55,3 +57,6 @@ and phones locked up whenever someone tapped during the get-ready countdown.
 2. If the quiz changed, play a full game with one TV and two phones.
 3. Push to a branch, send Richard the preview, and wait for him to say "go live" before touching main.
 4. After main: check the Vercel deployment is Ready, then load the live page.
+
+## Every push
+`node scripts/site-check.mjs` must come back clean. It checks the safety items and the "looks AI-made" signs a computer can see. Never loosen it to pass; mark a true exception with `site-check ok: reason` on the line.
